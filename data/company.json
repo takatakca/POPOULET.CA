@@ -1,0 +1,45 @@
+{
+  "brand": "Po Poulet",
+  "publicName": "Groupe TAKATAK",
+  "legal": { "entity": "Quadro Holdings Ltée", "neq": "1176760537" },
+  "domain": "popoulet.ca",
+  "email": "popoulet.ca@gmail.com",
+  "phone": "+1 450-999-4999",
+  "phoneDisplay": "450-999-4999",
+  "description": "Poulet frit, ailes et croquettes, pizza, poutines et plus : Po Poulet à Montréal, à emporter ou en livraison.",
+  "orderLinks": { "doordash": null, "ubereats": null },
+  "locations": [
+    {
+      "id": "saint-leonard",
+      "name": "Po Poulet Saint-Léonard",
+      "street": "5839 rue Jean-Talon E",
+      "city": "Montréal",
+      "region": "QC",
+      "postalCode": "H1S 1M4",
+      "hours": { "label": "Tous les jours, 11:00–23:00", "open": "11:00", "close": "23:00" },
+      "published": true
+    },
+    {
+      "id": "ndg",
+      "name": "Po Poulet NDG",
+      "street": "6280 av. Somerled",
+      "city": "Montréal",
+      "region": "QC",
+      "postalCode": "H3X 2B6",
+      "hours": null,
+      "hoursNote": "CONFLIT-NDG-HEURES: voir docs/BLOCAGES.md",
+      "published": true
+    },
+    {
+      "id": "hochelaga",
+      "name": "Po Poulet Hochelaga",
+      "street": "3583 rue Sainte-Catherine E",
+      "city": "Montréal",
+      "region": "QC",
+      "postalCode": "H1W 2E6",
+      "hours": null,
+      "published": false,
+      "unpublishedReason": "CONFLIT-HOCHELAGA: voir docs/BLOCAGES.md"
+    }
+  ]
+}
