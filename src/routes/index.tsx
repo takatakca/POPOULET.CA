@@ -66,17 +66,17 @@ export const Route = createFileRoute("/")({
 function pppHomeHead() {
   return {
     meta: [
-      { title: "PPP Pizzeria Montreal | Pizza, Chicken & Poutine in NDG" },
+      { title: "Po Poulet | Fried Chicken in NDG & Saint-Léonard" },
       {
         name: "description",
         content:
-          "Order pickup or delivery from PPP Pizzeria Montreal in Notre-Dame-de-Grâce, 6280 Av. Somerled. Pizza, rotisserie chicken, poutine, shawarma and combo deals.",
+          "Order from Po Poulet: fried chicken, wings, nuggets, burgers and the full menu. 6280 Av. Somerled (NDG) and 5839 Jean-Talon E (Saint-Léonard). Open every day 11 a.m. to 11 p.m.",
       },
-      { property: "og:title", content: "PPP Pizzeria NDG | Poulet · Pizza · Poutine" },
+      { property: "og:title", content: "Po Poulet | Poulet frit · NDG · Saint-Léonard" },
       {
         property: "og:description",
         content:
-          "Voice and text food search, pickup or delivery, combos and PPP Rewards — 6280 Av. Somerled, Notre-Dame-de-Grâce.",
+          "Voice and text food search, combos and Po Poulet Rewards — NDG and Saint-Léonard.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -113,7 +113,6 @@ function PPPIndex() {
         <OrderYourWay />
         <Rewards />
         <AccountModule />
-        <AppPreview />
         <GiftCardBlock />
         <LocationsSection />
         <LocationStrip />
@@ -121,7 +120,6 @@ function PPPIndex() {
         <WhatPeopleSay />
         <FreshFromPPP />
         <NeedHelp />
-        <FranchiseCareers />
       </main>
       <PPPFooter />
       <MobileOrderBar />

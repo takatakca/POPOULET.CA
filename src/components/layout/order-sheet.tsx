@@ -17,7 +17,7 @@ export function OrderSheet() {
   const { orderSheetOpen, closeOrderSheet, mode, setMode, openLocationSheet, locationId, t, lang } =
     usePPP();
   const brand = useBrand();
-  // PPP's own store links on popoulet.ca; the brand's live store pages on a franchise domain.
+  // Po Poulet's own store links on popoulet.ca; the brand's live store pages on a franchise domain.
   const orderingChannels = useOrderingChannels(lang);
   const location = useSelectedLocation();
   const navigate = useNavigate();
@@ -132,7 +132,7 @@ export function OrderSheet() {
           >
             <span>
               <span className="block font-display text-2xl uppercase leading-none text-primary-foreground">
-                {t("Order direct with PPP", "Commander direct avec PPP")}
+                {t("Order direct with Po Poulet", "Commander direct avec Po Poulet")}
               </span>
               <span className="mt-1 block text-xs uppercase tracking-widest text-primary-foreground/80">
                 {t("Best price · earn points", "Meilleur prix · gagnez des points")}
@@ -143,8 +143,8 @@ export function OrderSheet() {
           {direct?.href === null && (
             <p className="mt-2 text-xs uppercase tracking-widest text-muted-foreground">
               {t(
-                "Direct checkout opens in the PPP menu below.",
-                "La commande directe s'ouvre dans le menu PPP ci-dessous.",
+                "Direct checkout opens in the Po Poulet menu below.",
+                "La commande directe s'ouvre dans le menu Po Poulet ci-dessous.",
               )}
             </p>
           )}

@@ -66,12 +66,12 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "how-to-order",
     category: "ordering",
-    questionEn: "How do I order from PPP?",
-    questionFr: "Comment commander chez PPP?",
+    questionEn: "How do I order from Po Poulet?",
+    questionFr: "Comment commander chez Po Poulet?",
     answerEn:
-      "Order directly on this site for pickup or delivery from a PPP kitchen, or order through Uber Eats, DoorDash or SkipTheDishes where available. You can also call or walk in to order in person.",
+      "Order directly on this site for pickup or delivery from a Po Poulet kitchen, or order through Uber Eats, DoorDash or SkipTheDishes where available. You can also call or walk in to order in person.",
     answerFr:
-      "Commandez directement sur ce site pour la cueillette ou la livraison depuis une cuisine PPP, ou commandez via Uber Eats, DoorDash ou SkipTheDishes là où c'est offert. Vous pouvez aussi appeler ou vous présenter sur place.",
+      "Commandez directement sur ce site pour la cueillette ou la livraison depuis une cuisine Po Poulet, ou commandez via Uber Eats, DoorDash ou SkipTheDishes là où c'est offert. Vous pouvez aussi appeler ou vous présenter sur place.",
     tags: ["order", "how to order", "start order"],
   },
   {
@@ -91,9 +91,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "How do I change my location?",
     questionFr: "Comment changer d'emplacement?",
     answerEn:
-      "Use the location selector in the header or on the order page to pick the PPP kitchen you want to order from. Only open locations can take an order.",
+      "Use the location selector in the header or on the order page to pick the Po Poulet kitchen you want to order from. Only open locations can take an order.",
     answerFr:
-      "Utilisez le sélecteur d'emplacement dans l'en-tête ou sur la page de commande pour choisir la cuisine PPP voulue. Seuls les emplacements ouverts peuvent traiter une commande.",
+      "Utilisez le sélecteur d'emplacement dans l'en-tête ou sur la page de commande pour choisir la cuisine Po Poulet voulue. Seuls les emplacements ouverts peuvent traiter une commande.",
     tags: ["location", "switch store", "change store"],
   },
   {
@@ -102,9 +102,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "Which delivery apps can I use?",
     questionFr: "Quelles applications de livraison puis-je utiliser?",
     answerEn:
-      "PPP is listed on Uber Eats, DoorDash and SkipTheDishes where a store has an active listing. Availability varies by location — check the order page for the location you want.",
+      "Po Poulet is listed on Uber Eats, DoorDash and SkipTheDishes where a store has an active listing. Availability varies by location — check the order page for the location you want.",
     answerFr:
-      "PPP est présent sur Uber Eats, DoorDash et SkipTheDishes lorsqu'un restaurant y est inscrit. La disponibilité varie selon l'emplacement — vérifiez la page de commande pour l'emplacement voulu.",
+      "Po Poulet est présent sur Uber Eats, DoorDash et SkipTheDishes lorsqu'un restaurant y est inscrit. La disponibilité varie selon l'emplacement — vérifiez la page de commande pour l'emplacement voulu.",
     tags: ["uber eats", "doordash", "skip", "delivery app", "third party"],
   },
   {
@@ -143,8 +143,8 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "direct-order-support",
     category: "ordering",
-    questionEn: "Who do I contact about a PPP Direct order?",
-    questionFr: "Qui contacter pour une commande PPP Direct?",
+    questionEn: "Who do I contact about a Po Poulet Direct order?",
+    questionFr: "Qui contacter pour une commande Po Poulet Direct?",
     answerEn:
       "For an order placed directly on this site, contact the restaurant location you ordered from by phone. Use the support form on the Support page to send the details as well.",
     answerFr:
@@ -157,9 +157,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "How does pickup work?",
     questionFr: "Comment fonctionne la cueillette?",
     answerEn:
-      "Order online or by phone, choose pickup, and pick up your order at the restaurant counter. Pickup time estimates are shown at checkout for locations that support PPP Direct ordering.",
+      "Order online or by phone, choose pickup, and pick up your order at the restaurant counter. Pickup time estimates are shown at checkout for locations that support Po Poulet Direct ordering.",
     answerFr:
-      "Commandez en ligne ou par téléphone, choisissez la cueillette, puis récupérez votre commande au comptoir. Les délais estimés s'affichent au paiement pour les emplacements offrant la commande PPP Direct.",
+      "Commandez en ligne ou par téléphone, choisissez la cueillette, puis récupérez votre commande au comptoir. Les délais estimés s'affichent au paiement pour les emplacements offrant la commande Po Poulet Direct.",
     tags: ["pickup", "takeout", "counter"],
   },
   {
@@ -198,13 +198,13 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "locations-list",
     category: "locations",
-    questionEn: "Where are PPP locations?",
-    questionFr: "Où se trouvent les emplacements PPP?",
-    answerEn: `Open PPP kitchens today are in ${restaurantLocations
+    questionEn: "Where are Po Poulet locations?",
+    questionFr: "Où se trouvent les emplacements Po Poulet?",
+    answerEn: `Open Po Poulet kitchens today are in ${restaurantLocations
       .filter((l) => l.lifecycleStatus === "open")
       .map((l) => l.neighborhood)
       .join(" and ")}. See the Locations section for addresses, phone numbers and directions.`,
-    answerFr: `Les cuisines PPP ouvertes aujourd'hui sont à ${restaurantLocations
+    answerFr: `Les cuisines Po Poulet ouvertes aujourd'hui sont à ${restaurantLocations
       .filter((l) => l.lifecycleStatus === "open")
       .map((l) => l.neighborhood)
       .join(" et ")}. Consultez la section Emplacements pour les adresses, numéros et itinéraires.`,
@@ -215,8 +215,8 @@ export const faqEntries: FaqEntry[] = [
     category: "locations",
     questionEn: "Which locations are coming soon?",
     questionFr: "Quels emplacements ouvriront bientôt?",
-    answerEn: `New PPP kitchens are planned for ${comingSoonNamesEn}. No opening dates are confirmed yet — check back on the Locations page for updates.`,
-    answerFr: `De nouvelles cuisines PPP sont prévues à ${comingSoonNamesFr}. Aucune date d'ouverture n'est confirmée pour le moment — revenez consulter la page Emplacements pour les mises à jour.`,
+    answerEn: `New Po Poulet kitchens are planned for ${comingSoonNamesEn}. No opening dates are confirmed yet — check back on the Locations page for updates.`,
+    answerFr: `De nouvelles cuisines Po Poulet sont prévues à ${comingSoonNamesFr}. Aucune date d'ouverture n'est confirmée pour le moment — revenez consulter la page Emplacements pour les mises à jour.`,
     tags: ["coming soon", "new location", "opening"],
   },
   {
@@ -225,9 +225,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "Is the Montréal-Nord location still open?",
     questionFr: "L'emplacement de Montréal-Nord est-il toujours ouvert?",
     answerEn:
-      "No, the original Montréal-Nord location is closed. Please order from an open PPP kitchen instead — see the Locations page for current addresses and phone numbers.",
+      "No, the original Montréal-Nord location is closed. Please order from an open Po Poulet kitchen instead — see the Locations page for current addresses and phone numbers.",
     answerFr:
-      "Non, l'emplacement d'origine à Montréal-Nord est fermé. Veuillez commander auprès d'une cuisine PPP ouverte — consultez la page Emplacements pour les adresses et numéros actuels.",
+      "Non, l'emplacement d'origine à Montréal-Nord est fermé. Veuillez commander auprès d'une cuisine Po Poulet ouverte — consultez la page Emplacements pour les adresses et numéros actuels.",
     tags: ["montreal-nord", "montréal-nord", "closed", "old location"],
   },
   {
@@ -247,9 +247,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "Can I earn rewards as a guest?",
     questionFr: "Puis-je accumuler des récompenses en tant qu'invité?",
     answerEn:
-      "Rewards and loyalty points are tracked on your PPP account. Create a free account before ordering so any eligible order counts toward your rewards.",
+      "Rewards and loyalty points are tracked on your Po Poulet account. Create a free account before ordering so any eligible order counts toward your rewards.",
     answerFr:
-      "Les récompenses et les points de fidélité sont suivis sur votre compte PPP. Créez un compte gratuit avant de commander pour qu'une commande admissible compte pour vos récompenses.",
+      "Les récompenses et les points de fidélité sont suivis sur votre compte Po Poulet. Créez un compte gratuit avant de commander pour qu'une commande admissible compte pour vos récompenses.",
     tags: ["rewards", "loyalty", "points", "guest"],
   },
   {
@@ -266,19 +266,19 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "franchise-info",
     category: "franchise",
-    questionEn: "How do I ask about a PPP franchise?",
-    questionFr: "Comment me renseigner sur une franchise PPP?",
+    questionEn: "How do I ask about a Po Poulet franchise?",
+    questionFr: "Comment me renseigner sur une franchise Po Poulet?",
     answerEn:
-      "Use the franchise contact option on the Contact or Support page to send a request. A member of the PPP team will follow up with next steps.",
+      "Use the franchise contact option on the Contact or Support page to send a request. A member of the Po Poulet team will follow up with next steps.",
     answerFr:
-      "Utilisez l'option de contact franchise sur la page Contact ou Support pour envoyer une demande. Un membre de l'équipe PPP fera un suivi avec les prochaines étapes.",
+      "Utilisez l'option de contact franchise sur la page Contact ou Support pour envoyer une demande. Un membre de l'équipe Po Poulet fera un suivi avec les prochaines étapes.",
     tags: ["franchise", "own a ppp", "franchising"],
   },
   {
     id: "careers-apply",
     category: "careers",
-    questionEn: "How do I apply for a job at PPP?",
-    questionFr: "Comment postuler pour un emploi chez PPP?",
+    questionEn: "How do I apply for a job at Po Poulet?",
+    questionFr: "Comment postuler pour un emploi chez Po Poulet?",
     answerEn:
       "Use the careers contact option to reach out about kitchen, counter or delivery roles. Mention the location you'd like to work at.",
     answerFr:
@@ -291,9 +291,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "How is my information used?",
     questionFr: "Comment mes renseignements sont-ils utilisés?",
     answerEn:
-      "Account and order information is used to process orders, manage your account and, where applicable, track rewards. Contact PPP support with any privacy question.",
+      "Account and order information is used to process orders, manage your account and, where applicable, track rewards. Contact Po Poulet support with any privacy question.",
     answerFr:
-      "Les renseignements de compte et de commande servent à traiter les commandes, gérer votre compte et, le cas échéant, suivre vos récompenses. Contactez le support PPP pour toute question de confidentialité.",
+      "Les renseignements de compte et de commande servent à traiter les commandes, gérer votre compte et, le cas échéant, suivre vos récompenses. Contactez le support Po Poulet pour toute question de confidentialité.",
     tags: ["privacy", "data", "personal information"],
   },
   {
@@ -310,12 +310,12 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "track-ppp-order",
     category: "ordering",
-    questionEn: "How do I track my PPP order?",
-    questionFr: "Comment suivre ma commande PPP?",
+    questionEn: "How do I track my Po Poulet order?",
+    questionFr: "Comment suivre ma commande Po Poulet?",
     answerEn:
-      "For an order placed directly on this site (PPP Direct), use the Track Order page and choose PPP Direct. For a phone order, choose Phone order on the same page. Orders placed on Uber Eats, DoorDash or SkipTheDishes are tracked inside that app, not on this site.",
+      "For an order placed directly on this site (Po Poulet Direct), use the Track Order page and choose Po Poulet Direct. For a phone order, choose Phone order on the same page. Orders placed on Uber Eats, DoorDash or SkipTheDishes are tracked inside that app, not on this site.",
     answerFr:
-      "Pour une commande passée directement sur ce site (PPP Direct), utilisez la page Suivi de commande et choisissez PPP Direct. Pour une commande par téléphone, choisissez Commande téléphonique sur la même page. Les commandes passées sur Uber Eats, DoorDash ou SkipTheDishes se suivent dans cette application, pas sur ce site.",
+      "Pour une commande passée directement sur ce site (Po Poulet Direct), utilisez la page Suivi de commande et choisissez Po Poulet Direct. Pour une commande par téléphone, choisissez Commande téléphonique sur la même page. Les commandes passées sur Uber Eats, DoorDash ou SkipTheDishes se suivent dans cette application, pas sur ce site.",
     tags: ["track", "tracking", "where is my order", "status"],
     ctaEn: "Go to Support",
     ctaFr: "Aller au Support",
@@ -327,9 +327,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "How do I order by phone?",
     questionFr: "Comment commander par téléphone?",
     answerEn:
-      "Call the PPP location you'd like to order from and place your order with the team. Phone numbers are listed on each location's page — some newer locations don't have a published number yet.",
+      "Call the Po Poulet location you'd like to order from and place your order with the team. Phone numbers are listed on each location's page — some newer locations don't have a published number yet.",
     answerFr:
-      "Appelez l'emplacement PPP où vous souhaitez commander et passez votre commande avec l'équipe. Les numéros sont indiqués sur la page de chaque emplacement — certains nouveaux emplacements n'ont pas encore de numéro publié.",
+      "Appelez l'emplacement Po Poulet où vous souhaitez commander et passez votre commande avec l'équipe. Les numéros sont indiqués sur la page de chaque emplacement — certains nouveaux emplacements n'ont pas encore de numéro publié.",
     tags: ["phone order", "call to order", "order by phone"],
     ctaEn: "Find a location's number",
     ctaFr: "Trouver le numéro d'un emplacement",
@@ -341,9 +341,9 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "Can I request a callback?",
     questionFr: "Puis-je demander un rappel?",
     answerEn:
-      "A dedicated callback request feature is coming. For now, the fastest way to reach a PPP location is to call it directly during open hours — see the Contact page for numbers.",
+      "A dedicated callback request feature is coming. For now, the fastest way to reach a Po Poulet location is to call it directly during open hours — see the Contact page for numbers.",
     answerFr:
-      "Une fonction de demande de rappel dédiée s'en vient. Pour l'instant, le moyen le plus rapide de joindre un emplacement PPP est de l'appeler directement pendant les heures d'ouverture — voir la page Contact pour les numéros.",
+      "Une fonction de demande de rappel dédiée s'en vient. Pour l'instant, le moyen le plus rapide de joindre un emplacement Po Poulet est de l'appeler directement pendant les heures d'ouverture — voir la page Contact pour les numéros.",
     tags: ["callback", "call me back", "request a call"],
     ctaEn: "Go to Contact",
     ctaFr: "Aller à Contact",
@@ -352,23 +352,24 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "marketplace-vs-direct",
     category: "ordering",
-    questionEn: "What's the difference between PPP Direct and ordering through a delivery app?",
-    questionFr: "Quelle est la différence entre PPP Direct et une application de livraison?",
+    questionEn:
+      "What's the difference between Po Poulet Direct and ordering through a delivery app?",
+    questionFr: "Quelle est la différence entre Po Poulet Direct et une application de livraison?",
     answerEn:
-      "PPP Direct means you're ordering straight from this website or by phone — PPP handles the whole order. Uber Eats, DoorDash and SkipTheDishes are separate marketplaces: they own the order, the courier and the refund process for anything placed through them.",
+      "Po Poulet Direct means you're ordering straight from this website or by phone — Po Poulet handles the whole order. Uber Eats, DoorDash and SkipTheDishes are separate marketplaces: they own the order, the courier and the refund process for anything placed through them.",
     answerFr:
-      "PPP Direct signifie que vous commandez directement sur ce site ou par téléphone — PPP gère toute la commande. Uber Eats, DoorDash et SkipTheDishes sont des plateformes distinctes : elles gèrent la commande, le livreur et le remboursement pour tout ce qui y est commandé.",
+      "Po Poulet Direct signifie que vous commandez directement sur ce site ou par téléphone — Po Poulet gère toute la commande. Uber Eats, DoorDash et SkipTheDishes sont des plateformes distinctes : elles gèrent la commande, le livreur et le remboursement pour tout ce qui y est commandé.",
     tags: ["marketplace", "ppp direct", "difference", "third party"],
   },
   {
     id: "refund-ppp-direct",
     category: "payment",
-    questionEn: "How do I get a refund for a PPP Direct order?",
-    questionFr: "Comment obtenir un remboursement pour une commande PPP Direct?",
+    questionEn: "How do I get a refund for a Po Poulet Direct order?",
+    questionFr: "Comment obtenir un remboursement pour une commande Po Poulet Direct?",
     answerEn:
-      "Call the location you ordered from with your order details. For a marketplace order (Uber Eats, DoorDash, Skip), the refund must be requested in that app — PPP cannot issue a refund on an order it doesn't control.",
+      "Call the location you ordered from with your order details. For a marketplace order (Uber Eats, DoorDash, Skip), the refund must be requested in that app — Po Poulet cannot issue a refund on an order it doesn't control.",
     answerFr:
-      "Appelez l'emplacement où vous avez commandé avec les détails de votre commande. Pour une commande sur une plateforme (Uber Eats, DoorDash, Skip), le remboursement doit être demandé dans cette application — PPP ne peut pas rembourser une commande qu'il ne contrôle pas.",
+      "Appelez l'emplacement où vous avez commandé avec les détails de votre commande. Pour une commande sur une plateforme (Uber Eats, DoorDash, Skip), le remboursement doit être demandé dans cette application — Po Poulet ne peut pas rembourser une commande qu'il ne contrôle pas.",
     tags: ["refund", "money back", "payment issue"],
   },
 ];

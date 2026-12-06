@@ -38,7 +38,7 @@ const helpLinks: Array<{ key: TranslationKey; href: string }> = [
   { key: "navigation.myOrders", href: "/orders" },
 ];
 
-/** PPP's footer on popoulet.ca; the franchise footer (its own kitchens and links) on a brand domain. */
+/** Po Poulet's footer on popoulet.ca; the franchise footer (its own kitchens and links) on a brand domain. */
 export function PPPFooter() {
   const brand = useBrand();
   return brand.id === "popoulet" ? <PPPOwnFooter /> : <BrandFooter />;
@@ -142,7 +142,7 @@ function PPPOwnFooter() {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => trackSocialLink(s.id)}
-                      aria-label={`Visit PPP Pizzeria on ${s.name}`}
+                      aria-label={`Visit Po Poulet on ${s.name}`}
                       className="inline-flex items-center gap-1.5 border border-border px-3 py-2 text-[0.6rem] font-bold uppercase tracking-widest text-muted-foreground transition-transform duration-200 hover:scale-[1.08] hover:text-foreground focus-ppp"
                     >
                       <s.Icon className="h-3.5 w-3.5 text-primary" aria-hidden />
@@ -157,7 +157,7 @@ function PPPOwnFooter() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackSocialLink("google")}
-                    aria-label="View PPP Pizzeria on Google"
+                    aria-label="View Po Poulet on Google"
                     className="inline-flex items-center gap-1.5 border border-border px-3 py-2 text-[0.6rem] font-bold uppercase tracking-widest text-muted-foreground transition-transform duration-200 hover:scale-[1.08] hover:text-foreground focus-ppp"
                   >
                     <GoogleGlyph className="h-3.5 w-3.5 text-primary" />
@@ -179,7 +179,7 @@ function PPPOwnFooter() {
                     to="/order"
                     className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
                   >
-                    {t("PPP Direct", "PPP Direct")}
+                    {t("Po Poulet Direct", "Po Poulet Direct")}
                   </Link>
                 </li>
                 {locationChannels.length > 0 ? (
@@ -201,7 +201,11 @@ function PPPOwnFooter() {
                   })
                 ) : (
                   <li className="text-sm text-muted-foreground">
-                    {t("PPP Direct only", "PPP Direct seulement", "Solo PPP Direct")}
+                    {t(
+                      "Po Poulet Direct only",
+                      "Po Poulet Direct seulement",
+                      "Solo Po Poulet Direct",
+                    )}
                   </li>
                 )}
               </ul>
@@ -270,7 +274,7 @@ function PPPOwnFooter() {
           </span>
         </div>
         <p className="mt-4 select-none font-display text-[18vw] uppercase leading-[0.75] text-foreground/8 lg:text-[13vw]">
-          PPP Pizzeria
+          Po Poulet
         </p>
         <div className="mt-4 flex justify-start">
           <LanguageSwitcher variant="compact" />

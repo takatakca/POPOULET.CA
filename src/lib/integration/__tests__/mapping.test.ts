@@ -16,7 +16,7 @@ describe("PPP first-party Food Hub location mapping", () => {
   it("keeps our internal identifiers independent of vendor stores", () => {
     expect(locationIntegrationMappings.length).toBeGreaterThan(0);
     for (const location of locationIntegrationMappings) {
-      expect(location.internalId.startsWith("PPP-")).toBe(true);
+      expect(location.internalId.startsWith("POP-")).toBe(true);
       expect(location.providerLocationId).toBeNull();
       expect(isLocationMapped(location.locationId)).toBe(false);
       expect(mappingForLocation(location.locationId)?.internalId).toBe(location.internalId);

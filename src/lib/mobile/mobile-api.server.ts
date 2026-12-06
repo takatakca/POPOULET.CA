@@ -98,8 +98,8 @@ function brandView(brand: Brand, origin: string) {
     domain: brand.domain,
     url: `https://${brand.domain}`,
     icon: brand.icon,
-    // PPP keeps its own artwork; the other brands use their text-logo mark (the same SVG the website shows).
-    logo: brand.id === "popoulet" ? abs(origin, "/brand/ppp-pizzeria-logo.png") : null,
+    // Po Poulet keeps its own artwork; the other brands use their text-logo mark (the same SVG the website shows).
+    logo: brand.id === "popoulet" ? abs(origin, "/brand/po-poulet-logo.png") : null,
     markSvg: brand.id === "popoulet" ? null : brandMarkSvg(brand),
     colors: {
       primary: brand.primary || "#d61f1f",

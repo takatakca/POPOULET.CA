@@ -13,16 +13,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/locations/")({
   head: () => ({
     meta: [
-      { title: "PPP Pizzeria Locations | Montréal & Area" },
+      { title: "Po Poulet Locations | Montréal & Area" },
       {
         name: "description",
         content:
-          "Every PPP Pizzeria location: open restaurants in Notre-Dame-de-Grâce and Sainte-Catherine E, stores coming soon, and our original Montréal-Nord kitchen.",
+          "Po Poulet locations: Notre-Dame-de-Grâce (6280 Av. Somerled) and Saint-Léonard (5839 Rue Jean-Talon E). Open every day 11 a.m. to 11 p.m.",
       },
-      { property: "og:title", content: "PPP Pizzeria Locations" },
+      { property: "og:title", content: "Po Poulet Locations" },
       {
         property: "og:description",
-        content: "Find an open PPP, see what's coming soon, and read our location history.",
+        content: "Find an open Po Poulet, see what's coming soon, and read our location history.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/locations") },

@@ -13,16 +13,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/phone-order")({
   head: () => ({
     meta: [
-      { title: "Order by phone | PPP Pizzeria Montréal" },
+      { title: "Order by phone | Po Poulet Montréal" },
       {
         name: "description",
         content:
-          "Call your PPP Pizzeria location directly to place an order. See hours, what to have ready and how to request a callback.",
+          "Call your Po Poulet location directly to place an order. See hours, what to have ready and how to request a callback.",
       },
       { property: "og:title", content: "Order by phone" },
       {
         property: "og:description",
-        content: "Everything you need before calling PPP Pizzeria to place an order.",
+        content: "Everything you need before calling Po Poulet to place an order.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -161,7 +161,7 @@ function PhoneOrderPage() {
                   to="/order"
                   className="mt-2 inline-block font-display text-sm uppercase leading-none text-primary hover:underline"
                 >
-                  {t("Go to PPP Direct ordering", "Aller à la commande PPP Direct")}
+                  {t("Go to Po Poulet Direct ordering", "Aller à la commande Po Poulet Direct")}
                 </Link>
               </div>
             </div>

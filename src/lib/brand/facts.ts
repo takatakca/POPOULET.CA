@@ -44,7 +44,7 @@ export function googleMapsUrl(cid: string): string {
   return `https://www.google.com/maps?cid=${cid}`;
 }
 
-/** Brands cooking in one kitchen (PPP first, then A–Z). */
+/** Brands cooking in one kitchen (Po Poulet first, then A–Z). */
 export function brandsInKitchen(kitchen: KitchenId): Brand[] {
   return BRANDS.filter((b) => b.kitchens.some((k) => k.kitchen === kitchen)).sort((a, b) =>
     a.id === "popoulet" ? -1 : b.id === "popoulet" ? 1 : a.name.localeCompare(b.name, "fr"),
@@ -305,7 +305,7 @@ export function llmsTxt(brand: Brand): string {
   return `${lines.join("\n")}\n`;
 }
 
-/** llms.txt on PPP's domain: PPP first, then every brand of the group with its own site. */
+/** llms.txt on Po Poulet's domain: Po Poulet first, then every brand of the group with its own site. */
 export function hubLlmsTxt(): string {
   const ppp = BRANDS.find((b) => b.id === "popoulet")!;
   const lines = [

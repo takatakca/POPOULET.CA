@@ -1,4 +1,7 @@
-# PPPMTL — deployment and verification
+# Po Poulet — deployment and verification
+
+> **Avertissement (Taktak, 2026-12-06).** Ce document vient du dépôt pppmtl. Les détails d'hôte, d'UUID Coolify et de DNS plus bas décrivent le déploiement de PPP, PAS celui de Po Poulet : aucun déploiement Po Poulet n'existe encore. À réécrire avec le développeur de Matt avant toute mise en ligne. Ne rien déployer sans l'accord de Matt.
+
 
 The application is a **server-rendered TanStack Start / Nitro Node application**. Static shared hosting by itself cannot receive Clover signed webhooks or keep checkout secrets.
 

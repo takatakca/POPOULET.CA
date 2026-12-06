@@ -91,7 +91,7 @@ export const pppBusiness = {
       "&output=embed",
   },
 
-  /** No rating until a real Google Business Profile is synced. Never reuse PPP's rating. */
+  /** No rating until a real Google Business Profile is synced. Never reuse Po Poulet's rating. */
   googleProfile: {
     rating: null as number | null,
     reviewCount: null as number | null,
@@ -121,7 +121,7 @@ export const pppBusiness = {
     { id: "delivery", en: "Delivery", fr: "Livraison" },
   ],
 
-  /** No confirmed Po Poulet social accounts yet: PPP's must never appear here. */
+  /** No confirmed Po Poulet social accounts yet: Po Poulet's must never appear here. */
   social: {
     instagram: null as string | null,
     facebook: null as string | null,

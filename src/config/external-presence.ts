@@ -41,12 +41,12 @@ function clean(url: string) {
 
 /**
  * Po Poulet marketplace storefronts: NONE confirmed yet (PP-03 in docs/BLOCAGES.md). The popoulet links (Uber Eats,
- * DoorDash, Skip) belong to PPP and must never appear here. Add a channel only when Matt provides the store URL.
+ * DoorDash, Skip) belong to Po Poulet and must never appear here. Add a channel only when Matt provides the store URL.
  */
 export const orderingChannels: OrderingChannelConfig[] = [];
 
 /**
- * Po Poulet external presence: every field is `null` until Matt confirms it. Never reuse PPP's accounts or pages
+ * Po Poulet external presence: every field is `null` until Matt confirms it. Never reuse Po Poulet's accounts or pages
  * (Facebook, Instagram, TikTok, X, Google, Birdeye, order.online...), and never invent one.
  */
 export const externalPresence = {
@@ -73,7 +73,7 @@ export const externalPresence = {
     birdeye: null as string | null,
     restoEnLigne: null as string | null,
   },
-  /** Old PPP identities (Montréal-Nord / Hochelaga) are not Po Poulet's: none kept. */
+  /** Old Po Poulet identities (Montréal-Nord / Hochelaga) are not Po Poulet's: none kept. */
   legacy: {
     yelpMontrealNord: null as string | null,
     trustindexMontrealNord: null as string | null,

@@ -59,13 +59,8 @@ function PPPFallback({ loading }: { loading: boolean }) {
           loading ? "animate-pulse" : ""
         }`}
       >
-        PPP
+        Po Poulet
       </span>
-      {!loading && (
-        <span className="font-display text-[0.5rem] uppercase tracking-[0.3em] text-muted-foreground">
-          NDG
-        </span>
-      )}
     </span>
   );
 }

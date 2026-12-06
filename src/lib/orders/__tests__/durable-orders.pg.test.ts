@@ -176,7 +176,7 @@ describe.skipIf(!databaseUrl)("durable Clover orders (real PostgreSQL)", () => {
       providerOrderId: session,
       paymentUrl: paymentHref,
     });
-    expect(stored?.orderNumber).toMatch(/^PPP-[A-Z0-9]{5}$/);
+    expect(stored?.orderNumber).toMatch(/^POP-[A-Z0-9]{5}$/);
     expect(stored?.total).toBeGreaterThan(stored?.subtotal ?? 0);
 
     restart();
@@ -202,7 +202,7 @@ describe.skipIf(!databaseUrl)("durable Clover orders (real PostgreSQL)", () => {
       duplicate: false,
       kitchen: { done: 2, retry: 0, manualReview: 0 },
     });
-    expect(title.startsWith("🌐 Site web · PPP-")).toBe(true);
+    expect(title.startsWith("🌐 Site web · POP-")).toBe(true);
     expect(printed).toBe(1);
     expect(await getOrderById(created.id)).toMatchObject({
       paymentStatus: "PAID",

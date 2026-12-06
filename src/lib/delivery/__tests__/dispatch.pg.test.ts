@@ -123,7 +123,7 @@ describe.skipIf(!databaseUrl)("courier dispatch (real PostgreSQL)", () => {
     expect(doc).toMatchObject({
       id: order.id,
       paymentStatus: "PAID",
-      orderNumber: "PPP-AB12C",
+      orderNumber: "POP-AB12C",
       items: [{ name: "Pizza pepperoni (large)" }, { name: "Pepsi" }],
       dispatch: { active: { provider: "doordash", status: "requested", chosenBy: "Sam" } },
     });

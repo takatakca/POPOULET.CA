@@ -49,8 +49,8 @@ export function BrandMark({ brand, className = "" }: { brand: Brand; className?:
   if (brand.id === "popoulet") {
     return (
       <img
-        src="/brand/ppp-pizzeria-logo.png"
-        alt="PPP Pizzeria"
+        src="/brand/po-poulet-logo.png"
+        alt="Po Poulet"
         className={`bg-black object-contain p-1 ${className}`}
         loading="lazy"
       />
@@ -490,7 +490,7 @@ function SameKitchen({ brand }: { brand: Brand }) {
   );
 }
 
-/** Opens a brand inside this site (same cart): its store page, or PPP's full menu. */
+/** Opens a brand inside this site (same cart): its store page, or Po Poulet's full menu. */
 function BrandLink({
   brand,
   className,

@@ -19,7 +19,7 @@ export function websiteDeliveryAt(locationId: string | null | undefined): boolea
   return Boolean(slug && DELIVERY_LOCATION_SLUGS.includes(slug));
 }
 
-/** PPP NDG, 6280 Av. Somerled — OpenStreetMap node 4368685572 (nominatim.openstreetmap.org, 2026-10-31). */
+/** Po Poulet NDG, 6280 Av. Somerled — OpenStreetMap node 4368685572 (nominatim.openstreetmap.org, 2026-10-31). */
 export const RESTAURANT_COORDS = { lat: 45.47059, lng: -73.63531 };
 
 /** Postal-code areas served from NDG (about 6 km). */

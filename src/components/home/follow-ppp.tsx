@@ -22,7 +22,7 @@ const allSocials = [
   { id: "x" as const, name: "X", href: externalPresence.social.x, Icon: XIcon },
 ];
 
-/** Only the Po Poulet accounts Matt has confirmed (none yet: the list stays empty, never PPP's accounts). */
+/** Only the Po Poulet accounts Matt has confirmed (none yet: the list stays empty, never Po Poulet's accounts). */
 export const pppSocials = allSocials.filter((s): s is typeof s & { href: string } => !!s.href);
 
 /** Compact social module — icons only, no third-party timeline embeds. */
@@ -35,15 +35,15 @@ export function FollowPPP() {
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-              {t("PPP after hours", "PPP après les heures")}
+              {t("Po Poulet online", "Po Poulet en ligne")}
             </p>
             <h2 className="mt-1 font-display text-5xl uppercase leading-[0.85] sm:text-6xl">
-              {t("Follow PPP", "Suivez PPP")}
+              {t("Follow Po Poulet", "Suivez Po Poulet")}
             </h2>
             <p className="mt-2 max-w-md text-sm text-muted-foreground">
               {t(
-                "Drops, late-night specials and everything coming out of the NDG kitchen.",
-                "Nouveautés, spéciaux de fin de soirée et tout ce qui sort de la cuisine NDG.",
+                "News and everything coming out of our kitchens.",
+                "Nouveautés et tout ce qui sort de nos cuisines.",
               )}
             </p>
           </div>
@@ -55,7 +55,7 @@ export function FollowPPP() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackSocialLink(s.id)}
-                  aria-label={`Visit PPP Pizzeria on ${s.name}`}
+                  aria-label={`Visit Po Poulet on ${s.name}`}
                   className="group inline-flex flex-col items-center gap-1.5 border border-border px-5 py-4 transition-all duration-200 hover:scale-[1.08] hover:border-primary focus-ppp"
                 >
                   <s.Icon className="h-6 w-6 text-primary transition-colors group-hover:text-foreground" />

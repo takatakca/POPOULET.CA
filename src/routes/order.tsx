@@ -29,17 +29,17 @@ export const Route = createFileRoute("/order")({
   },
   head: () => ({
     meta: [
-      { title: "Order Online | PPP Pizzeria NDG — Pickup & Delivery" },
+      { title: "Order Online | Po Poulet — Pickup" },
       {
         name: "description",
         content:
-          "Build your PPP order from the Notre-Dame-de-Grâce menu: fried chicken, trios, poutine, subs, pitas and pizza. Pickup or delivery from 6280 Av. Somerled.",
+          "Build your Po Poulet order: fried chicken, wings, trios, poutine, subs, pitas and pizza. Pickup at 6280 Av. Somerled (NDG) or 5839 Jean-Talon E (Saint-Léonard).",
       },
-      { property: "og:title", content: "Order Online | PPP Pizzeria NDG" },
+      { property: "og:title", content: "Order Online | Po Poulet" },
       {
         property: "og:description",
         content:
-          "Search the PPP NDG menu by text or voice, build your order and continue by phone or app.",
+          "Search the Po Poulet NDG menu by text or voice, build your order and continue by phone or app.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/order") },

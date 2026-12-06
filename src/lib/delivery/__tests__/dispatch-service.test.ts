@@ -345,7 +345,7 @@ describe("booking, webhooks and cancel", () => {
       data: {
         id: "del_lost",
         status: "pending",
-        external_id: "PPP-AB12C",
+        external_id: "POP-AB12C",
         tracking_url: "https://u/t",
       },
     });
@@ -474,7 +474,7 @@ describe("own driver and Skip", () => {
     });
     const sms = new URLSearchParams(calls[0]!.body ?? "");
     expect(sms.get("To")).toBe("+15145550100");
-    expect(sms.get("Body")).toContain("PPP-AB12C");
+    expect(sms.get("Body")).toContain("POP-AB12C");
     expect(sms.get("Body")).toContain("5555 Av. de Monkland");
     // The driver is now offered on the next order.
     const board = await dispatchBoard();

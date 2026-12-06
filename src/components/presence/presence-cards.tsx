@@ -71,7 +71,7 @@ export function StandardPlatformCard({
 
 /**
  * Muted treatment for records belonging to a closed or superseded identity.
- * Deliberately not a warning colour — this is PPP's history, not an error.
+ * Deliberately not a warning colour — this is Po Poulet's history, not an error.
  */
 export function HistoricalPlatformCard({
   record,

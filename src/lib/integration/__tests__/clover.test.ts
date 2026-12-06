@@ -504,8 +504,8 @@ describe("Clover webhook", () => {
   });
 
   it("titles the order so the Food Hub kitchen tablet knows it is a website order", () => {
-    const title = websiteOrderTitle("PPP-ABC12", "Marie");
-    expect(title).toBe("🌐 Site web · PPP-ABC12 · Marie");
+    const title = websiteOrderTitle("POP-ABC12", "Marie");
+    expect(title).toBe("🌐 Site web · POP-ABC12 · Marie");
     expect(isWebsiteTitled(title)).toBe(true);
   });
 });
@@ -670,7 +670,7 @@ describe("order -> Clover Hosted Checkout -> webhook (fetch mocked)", () => {
       );
     const first = await (await send()).json();
     expect(first).toMatchObject({ received: true, applied: true, titled: true, printed: true });
-    expect(title.startsWith("🌐 Site web · PPP-")).toBe(true);
+    expect(title.startsWith("🌐 Site web · POP-")).toBe(true);
     expect(await getOrderById(created.data.id)).toMatchObject({
       paymentStatus: "PAID",
       status: "ACCEPTED",
@@ -738,7 +738,7 @@ describe("order -> Clover Hosted Checkout -> webhook (fetch mocked)", () => {
         headers: { "clover-signature": sig },
       }),
     );
-    expect(title).toMatch(/^🌐 Site web · PPP-[A-Z0-9]{5} · Marie · LIVRAISON$/);
+    expect(title).toMatch(/^🌐 Site web · POP-[A-Z0-9]{5} · Marie · LIVRAISON$/);
     const titleCall = calls.find(
       (c) => c.url.includes("/orders/ORDER1") && c.init?.method === "POST",
     );
@@ -878,7 +878,7 @@ describe("order -> Clover Hosted Checkout -> webhook (fetch mocked)", () => {
     vi.stubEnv("CLOVER_API_TOKEN", "rest_test");
     const { handleCloverHostedCheckoutWebhook } =
       await import("@/lib/integration/providers/clover/webhook");
-    // Link the signed webhook's session to a real PPP-created Clover order.
+    // Link the signed webhook's session to a real POP-created Clover order.
     // This tests Clover REST failure after linkage, not the new untracked gate.
     const { createOrder } = await import("@/lib/orders/order-service");
     const { updateOrder } = await import("@/lib/orders/order-store.server");
@@ -933,7 +933,7 @@ describe("order -> Clover Hosted Checkout -> webhook (fetch mocked)", () => {
     vi.stubEnv("PUBLIC_SITE_URL", "not a valid URL");
     const { handleCloverHostedCheckoutWebhook } =
       await import("@/lib/integration/providers/clover/webhook");
-    // Link the signed webhook's session to a real PPP-created Clover order.
+    // Link the signed webhook's session to a real POP-created Clover order.
     // This exercises the exception after a legitimately linked checkout.
     const { createOrder } = await import("@/lib/orders/order-service");
     const { updateOrder } = await import("@/lib/orders/order-store.server");

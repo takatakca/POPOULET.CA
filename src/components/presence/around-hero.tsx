@@ -26,19 +26,19 @@ export function AroundHero() {
     <section className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
       <div className="min-w-0">
         <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-          {t("PPP around the web", "PPP partout sur le web")}
+          {t("Po Poulet around the web", "Po Poulet partout sur le web")}
         </p>
         <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] sm:text-7xl">
           {t("Real places.", "Vrais endroits.")}
           <br />
           {t("Real reviews.", "Vrais avis.")}
           <br />
-          <span className="text-flame">{t("Real PPP.", "Vrai PPP.")}</span>
+          <span className="text-flame">{t("Real Po Poulet.", "Vrai Po Poulet.")}</span>
         </h1>
         <p className="mt-4 max-w-lg text-sm text-muted-foreground">
           {t(
-            "People find PPP in more than one place. Here are the profiles, reviews and ordering pages that are actually ours — plus where the very first PPP kitchen lives on in the record.",
-            "On trouve PPP à plus d'un endroit. Voici nos vrais profils, avis et pages de commande — et l'endroit où la toute première cuisine PPP demeure inscrite en ligne.",
+            "People find Po Poulet in more than one place. Here are the profiles, reviews and ordering pages that are actually ours — plus where the very first Po Poulet kitchen lives on in the record.",
+            "On trouve Po Poulet à plus d'un endroit. Voici nos vrais profils, avis et pages de commande — et l'endroit où la toute première cuisine Po Poulet demeure inscrite en ligne.",
           )}
         </p>
 
@@ -63,8 +63,8 @@ export function AroundHero() {
           <img
             src={storefrontNight}
             alt={t(
-              "The PPP Pizzeria storefront in Notre-Dame-de-Grâce at night",
-              "La devanture de PPP Pizzeria à Notre-Dame-de-Grâce, le soir",
+              "The Po Poulet storefront in Notre-Dame-de-Grâce at night",
+              "La devanture de Po Poulet à Notre-Dame-de-Grâce, le soir",
             )}
             loading="eager"
             decoding="async"

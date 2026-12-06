@@ -124,7 +124,7 @@ export const categories: MenuCategory[] = generatedCategories.map((c) => ({ ...c
 /**
  * 175 published NDG items across 17 categories, generated from the restaurant's
  * live ordering menu. Facts (names, prices, promos, option groups) are real;
- * customer-facing wording is PPP's own.
+ * customer-facing wording is Po Poulet's own.
  */
 const popularSet = new Set(mostOrderedItemIds);
 
@@ -196,7 +196,7 @@ export const locations: Location[] = [
   {
     id: NDG,
     slug: "notre-dame-de-grace",
-    name: `PPP ${pppBusiness.shortLocationName}`,
+    name: `Po Poulet ${pppBusiness.shortLocationName}`,
     address: pppBusiness.address.line1,
     city: pppBusiness.address.city,
     province: pppBusiness.address.province,
@@ -205,7 +205,7 @@ export const locations: Location[] = [
     hours: null,
     services: ["Pickup", "Delivery", "Live music", "Sports", "Wi-Fi"],
     channels: [
-      { id: "direct", label: "PPP Direct", kind: "direct" },
+      { id: "direct", label: "Po Poulet Direct", kind: "direct" },
       { id: "ubereats", label: "Uber Eats", kind: "marketplace" },
       { id: "doordash", label: "DoorDash", kind: "marketplace" },
       { id: "skip", label: "SkipTheDishes", kind: "marketplace" },

@@ -50,22 +50,22 @@ export function LocationsSection() {
             <img
               src={storefront}
               alt={t(
-                "PPP Pizzeria on Avenue Somerled in Notre-Dame-de-Grâce at night",
-                "PPP Pizzeria sur l'avenue Somerled à Notre-Dame-de-Grâce, le soir",
+                "Po Poulet on Avenue Somerled in Notre-Dame-de-Grâce at night",
+                "Po Poulet sur l'avenue Somerled à Notre-Dame-de-Grâce, le soir",
               )}
               loading="lazy"
               className="ken-burns h-full w-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/25 to-transparent" />
             <p className="absolute bottom-3 left-4 font-display text-4xl uppercase leading-[0.85] lg:text-6xl">
-              {t("Your PPP", "Votre PPP")}
+              {t("Your Po Poulet", "Votre Po Poulet")}
               <span className="block text-flame">{store.neighborhood}</span>
             </p>
           </div>
           {google.embedUrl && (
             <div className="relative hidden border-t border-border lg:block">
               <iframe
-                title={t("Map to PPP NDG", "Carte vers PPP NDG")}
+                title={t("Map to Po Poulet NDG", "Carte vers Po Poulet NDG")}
                 src={google.embedUrl!}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -84,7 +84,7 @@ export function LocationsSection() {
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div className="min-w-0">
               <h2 className="font-display text-3xl uppercase leading-none lg:text-5xl">
-                {t("PPP Pizzeria", "PPP Pizzeria")}
+                {t("Po Poulet", "Po Poulet")}
               </h2>
               <p className="mt-1 font-display text-lg uppercase tracking-[0.2em] text-accent">
                 {store.neighborhood}
@@ -142,9 +142,7 @@ export function LocationsSection() {
 
           <p className="mt-2 flex items-center gap-2 text-sm text-muted-foreground">
             <Clock className="h-4 w-4 shrink-0 text-primary" />
-            {store.statusNote
-              ? t(`Google listing: ${store.statusNote}`, "Fiche Google : fermé · ouvre à 16 h")
-              : t("Hours available in the ordering experience", "Heures affichées à la commande")}
+            {t("Every day, 11 a.m. – 11 p.m.", "Tous les jours, de 11 h à 23 h")}
           </p>
           {googleProfile.priceRange && (
             <p className="mt-1 text-xs uppercase tracking-widest text-muted-foreground">
@@ -211,7 +209,7 @@ export function LocationsSection() {
                 {t("Show map", "Voir la carte")}
               </summary>
               <iframe
-                title={t("Map to PPP NDG", "Carte vers PPP NDG")}
+                title={t("Map to Po Poulet NDG", "Carte vers Po Poulet NDG")}
                 src={google.embedUrl!}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

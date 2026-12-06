@@ -66,7 +66,7 @@ export function Hero() {
                 {t("Craving", "Envie de")}
               </span>
               <span className="line-rise block" style={{ animationDelay: "170ms" }}>
-                <span className="text-flame">{t("PPP?", "PPP?")}</span>
+                <span className="text-flame">{t("Po Poulet?", "Po Poulet?")}</span>
               </span>
             </h1>
             <p
@@ -74,8 +74,8 @@ export function Hero() {
               style={{ animationDelay: "280ms" }}
             >
               {t(
-                `Chicken · pizza · poutine, from our NDG kitchen — ${itemCount} items, pickup or delivery.`,
-                `Poulet · pizza · poutine, de notre cuisine NDG — ${itemCount} articles, cueillette ou livraison.`,
+                `Fried chicken · wings · poutine, from our NDG and Saint-Léonard kitchens — ${itemCount} items.`,
+                `Poulet frit · ailes · poutine, de nos cuisines NDG et Saint-Léonard — ${itemCount} articles.`,
               )}
             </p>
 

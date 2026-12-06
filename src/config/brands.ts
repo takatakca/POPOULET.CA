@@ -7,12 +7,12 @@
  *
  * The domain a visitor opens picks the brand (`resolveBrandId`). A brand only changes the front of the site:
  * logo, name, colours, the home-page words, its own 10–12 dishes, its kitchen addresses and its store links on the
- * delivery apps. Everything else (menu, order, checkout, gift cards, account) is the shared PPP system.
+ * delivery apps. Everything else (menu, order, checkout, gift cards, account) is the shared Po Poulet system.
  *
  * Rules (owner's orders):
  * - Every brand is a real restaurant in its kitchen (NDG or Saint-Léonard). Never write "ghost", "virtual" or
  *   "delivery-only".
- * - Po Poulet NDG (DoorDash store 27982486) is never linked and never mentioned (the test refuses it).
+ * - The PPP NDG DoorDash storefront is never linked or mentioned (the test refuses it).
  * - `dishes` are Clover item ids (`src/config/clover-item-map.ts`). The same lists are in the owner's
  *   `private/google/MENUS_PAR_MARQUE.md`, so the sites and the Google profiles show the same dishes.
  * - An order link is shown only when `live` is true (the store is visible on that app today).
@@ -141,7 +141,7 @@ export const CLOVER_ONLINE_ORDERING_URL: string | null =
 /**
  * Kitchen facts: canonical copy in the project fact sheet (restaurants/fact-sheet.md).
  * Matt, 2026-12-06: Po Poulet is open 11:00–23:00 every day at both addresses (NDG 6280 Somerled, Saint-Léonard
- * 5839 Jean-Talon E). The 16:00–03:00 NDG exception belongs to PPP only and does not apply here.
+ * 5839 Jean-Talon E). The 16:00–03:00 NDG exception belongs to Po Poulet only and does not apply here.
  */
 export const KITCHENS: Record<KitchenId, Kitchen> = {
   ndg: {

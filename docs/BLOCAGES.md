@@ -15,6 +15,13 @@ Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP 
 | PP-09 | Portée du menu | Le catalogue maître v3 contient 198 fiches (pizza, tacos, sous-marins, etc.) ; DoorDash NDG de référence a 173 items. | Les 198 fiches affichées, comme le flux Merchant Po Poulet. | Matt : confirmer que les 198 vont sur popoulet.ca. |
 | PP-10 | Prix « dès » | Pour les produits avec formats (pizza, poutine…), le catalogue donne un prix de base et des formats d'affiche ; le format du prix de base n'est pas nommé (ex. Pizza Napolitaine : base 10,00 $, puis 10" 13,99 $). | Affichage « dès 10,00 $ » + formats listés. Aucun prix modifié. | Matt : nommer le format du prix de base. |
 | PP-11 | Anomalie du catalogue | L'en-tête « Desserts (17) » ne liste que 16 fiches ; le total reste 198. | Les 16 fiches présentes sont affichées. | Vérifier si une fiche Dessert manque. |
+| PP-12 | Prix du site vs règle v3 | Clover = prix d'affiche. La règle v3 donne plateformes ×1,20 et ramassage app ×1,15 (Matt), mais la règle 3 dit ramassage = affiche. | Le site affiche et facture les prix Clover/affiche. Les multiplicateurs sont codés (`src/lib/price-rules.ts`), non appliqués au paiement. | Matt : le ramassage web est-il à ×1,15 ou à l'affiche ? |
+| PP-13 | Heures NDG (résolution) | Pierre (2026-11-05) : 16 h–3 h ; Matt (2026-12-06) : 11 h–23 h. | Ordre le plus récent de Matt suivi : 11 h–23 h partout. Les fiches Google/Apple affichent encore 16 h–3 h. | Corriger les fiches externes (envoi externe : « oui » de Matt requis). |
+| PP-14 | Livraison par le site | Zones FSA et frais hérités de PPP « à confirmer avec le propriétaire ». | Livraison du site désactivée pour Po Poulet (ramassage seulement) tant que Matt ne confirme pas. | Matt : zones et frais de livraison. |
+| PP-15 | Logo et photos réels | Aucun logo ni photo réelle Po Poulet dans les sources. | Logo provisoire (mot-symbole `public/brand/po-poulet-logo.png`) ; photos PPP remplacées par des plaques neutres « photo à venir ». Photos Clover du groupe dans `public/menu/clover` conservées (Pepsi visible : à vérifier). | Fournir le logo et les photos réels. |
+| PP-16 | 22 articles v3 absents de Clover | Voir `docs/CLOVER_ADD_ITEMS.csv`. | Ces articles sont indisponibles à la commande. | Les ajouter dans Clover. |
+| PP-17 | Application mobile MontrealHub | L'API mobile (`/api/mobile/v1`) vient du clone ; il n'y a pas d'application Po Poulet. `public/app-return.html` retiré. | API conservée telle quelle, non liée depuis le site. | Matt : la garder ou la retirer. |
+| PP-18 | Fraude (issue nº 1) | Composant d'alerte fraude non intégré aux pages connexion/paiement/confirmation. | Non intégré. | À faire (voir TASK_QUEUE). |
 
 ## En attente d'un « oui » de Matt (aucun envoi fait)
 

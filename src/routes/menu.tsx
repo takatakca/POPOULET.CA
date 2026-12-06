@@ -20,13 +20,13 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/menu")({
   head: () => ({
     meta: [
-      { title: "Full Menu — PPP Pizzeria NDG | Chicken, Pizza, Poutine" },
+      { title: "Full Menu — Po Poulet | Fried Chicken, Wings, Poutine" },
       {
         name: "description",
         content:
-          "Browse every PPP Pizzeria NDG category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
+          "Browse every Po Poulet category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
       },
-      { property: "og:title", content: "Full Menu — PPP Pizzeria NDG" },
+      { property: "og:title", content: "Full Menu — Po Poulet" },
       {
         property: "og:description",
         content: "One grid per category. Every product, every option, ready to order.",
@@ -128,7 +128,7 @@ function MenuPage() {
             </p>
             <div className="mt-1 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3">
               <h1 className="min-w-0 font-display text-3xl uppercase leading-none sm:text-6xl">
-                {t("The full PPP menu", "Le menu PPP complet")}
+                {t("The full Po Poulet menu", "Le menu Po Poulet complet")}
               </h1>
               <button
                 onClick={() => openSearch()}
