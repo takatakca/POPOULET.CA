@@ -32,7 +32,7 @@ describe("owner-directed retirement of UrbanPiper", () => {
   it("rejects its legacy public webhook before reading even an enormous body", async () => {
     const body = "x".repeat(4 * 1024 * 1024);
     const response = await route.options.server.handlers.POST({
-      request: new Request("https://pppmtl.com/api/public/webhooks/provider?provider=urbanpiper", {
+      request: new Request("https://popoulet.ca/api/public/webhooks/provider?provider=urbanpiper", {
         method: "POST",
         body,
       }),

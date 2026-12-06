@@ -38,10 +38,10 @@ const helpLinks: Array<{ key: TranslationKey; href: string }> = [
   { key: "navigation.myOrders", href: "/orders" },
 ];
 
-/** PPP's footer on pppmtl.com; the franchise footer (its own kitchens and links) on a brand domain. */
+/** PPP's footer on popoulet.ca; the franchise footer (its own kitchens and links) on a brand domain. */
 export function PPPFooter() {
   const brand = useBrand();
-  return brand.id === "ppp" ? <PPPOwnFooter /> : <BrandFooter />;
+  return brand.id === "popoulet" ? <PPPOwnFooter /> : <BrandFooter />;
 }
 
 function PPPOwnFooter() {

@@ -60,6 +60,8 @@ export interface GeneratedItem {
   aliasesEs?: string[];
   price: number | null;
   compareAtPrice: number | null;
+  /** In-store poster price (catalogue v3). Never displayed; the site price is poster x 1.15 (pickup). */
+  posterPrice?: number | null;
   image: string;
   modifierGroups: ModifierGroup[];
 }

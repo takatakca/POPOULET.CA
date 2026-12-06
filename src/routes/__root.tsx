@@ -133,7 +133,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient; bran
   headers: () => (currentIsPreview() ? { "X-Robots-Tag": "noindex, nofollow" } : undefined),
   head: () => {
     const brand = currentBrand();
-    if (brand.id !== "ppp") return franchiseHead(brand, currentIsPreview());
+    if (brand.id !== "popoulet") return franchiseHead(brand, currentIsPreview());
     return pppHead();
   },
   shellComponent: RootShell,
@@ -189,7 +189,7 @@ function RootShell({ children }: { children: ReactNode }) {
   // French first on the franchise domains (Québec); PPP's site keeps English first.
   const { brandId } = Route.useRouteContext();
   return (
-    <html lang={brandId && brandId !== "ppp" ? "fr-CA" : "en"} suppressHydrationWarning>
+    <html lang={brandId && brandId !== "popoulet" ? "fr-CA" : "en"} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
@@ -206,14 +206,14 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <BrandProvider brandId={brandId ?? "ppp"}>
+      <BrandProvider brandId={brandId ?? "popoulet"}>
         <PPPProvider>
           <CustomerSessionProvider>
             <HtmlLangSync />
             {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
             <Outlet />
             {/* PPP's own sign-up offer: only on PPP's domain. */}
-            {(brandId ?? "ppp") === "ppp" && <AcquisitionPopup />}
+            {(brandId ?? "popoulet") === "popoulet" && <AcquisitionPopup />}
           </CustomerSessionProvider>
         </PPPProvider>
       </BrandProvider>

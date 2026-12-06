@@ -135,19 +135,21 @@ function ConnectPage() {
                 { name: "Google", href: externalPresence.discovery.google },
                 { name: "Birdeye", href: externalPresence.discovery.birdeye },
                 { name: "Restoenligne", href: externalPresence.discovery.restoEnLigne },
-              ].map((d) => (
-                <li key={d.name}>
-                  <a
-                    href={d.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-between border border-border px-4 py-3 text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
-                  >
-                    {d.name}
-                    <ArrowUpRight className="h-4 w-4" />
-                  </a>
-                </li>
-              ))}
+              ]
+                .filter((d): d is { name: string; href: string } => !!d.href)
+                .map((d) => (
+                  <li key={d.name}>
+                    <a
+                      href={d.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between border border-border px-4 py-3 text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
+                    >
+                      {d.name}
+                      <ArrowUpRight className="h-4 w-4" />
+                    </a>
+                  </li>
+                ))}
             </ul>
           </div>
 
@@ -170,16 +172,18 @@ function ConnectPage() {
               </a>
             </address>
             <div className="mt-4 grid gap-2 sm:grid-cols-2">
-              <a
-                href={externalPresence.discovery.google}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackSocialLink("google")}
-                className="flex items-center justify-center gap-2 border border-border px-4 py-3 font-display text-lg uppercase leading-none hover:border-primary focus-ppp"
-              >
-                <GoogleGlyph className="h-4 w-4 text-primary" />
-                {t("View on Google", "Voir sur Google")}
-              </a>
+              {externalPresence.discovery.google && (
+                <a
+                  href={externalPresence.discovery.google}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackSocialLink("google")}
+                  className="flex items-center justify-center gap-2 border border-border px-4 py-3 font-display text-lg uppercase leading-none hover:border-primary focus-ppp"
+                >
+                  <GoogleGlyph className="h-4 w-4 text-primary" />
+                  {t("View on Google", "Voir sur Google")}
+                </a>
+              )}
               <a
                 href={pppBusiness.google.directionsUrl}
                 target="_blank"
@@ -188,14 +192,16 @@ function ConnectPage() {
               >
                 {t("Get directions", "Itinéraire")}
               </a>
-              <a
-                href={pppBusiness.google.reviewsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 border border-border px-4 py-3 font-display text-lg uppercase leading-none hover:border-primary focus-ppp sm:col-span-2"
-              >
-                {t("Read reviews", "Lire les avis")}
-              </a>
+              {pppBusiness.google.reviewsUrl && (
+                <a
+                  href={pppBusiness.google.reviewsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 border border-border px-4 py-3 font-display text-lg uppercase leading-none hover:border-primary focus-ppp sm:col-span-2"
+                >
+                  {t("Read reviews", "Lire les avis")}
+                </a>
+              )}
             </div>
           </div>
         </section>

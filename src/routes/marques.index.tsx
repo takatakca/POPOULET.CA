@@ -9,13 +9,12 @@ import { kitchenListJsonLd } from "@/lib/brand/schema";
 import { canonicalUrl } from "@/config/site";
 import { currentOrigin } from "@/lib/brand/current";
 
-/** Every restaurant of a kitchen in one list (?cuisine=ndg | st-leonard | hochelaga). */
+/** Every restaurant of a kitchen in one list (?cuisine=ndg | st-leonard). */
 export const Route = createFileRoute("/marques/")({
   validateSearch: (search: Record<string, unknown>): { cuisine?: KitchenId | undefined } => ({
     cuisine:
       search["cuisine"] === "st-leonard" ||
-      search["cuisine"] === "ndg" ||
-      search["cuisine"] === "hochelaga"
+      search["cuisine"] === "ndg"
         ? search["cuisine"]
         : undefined,
   }),

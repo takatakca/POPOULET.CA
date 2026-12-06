@@ -17,7 +17,7 @@ export function OrderSheet() {
   const { orderSheetOpen, closeOrderSheet, mode, setMode, openLocationSheet, locationId, t, lang } =
     usePPP();
   const brand = useBrand();
-  // PPP's own store links on pppmtl.com; the brand's live store pages on a franchise domain.
+  // PPP's own store links on popoulet.ca; the brand's live store pages on a franchise domain.
   const orderingChannels = useOrderingChannels(lang);
   const location = useSelectedLocation();
   const navigate = useNavigate();
@@ -29,7 +29,7 @@ export function OrderSheet() {
   const direct = channels.find((c) => c.id === "direct");
   const pppPhone = channels.find((c) => c.id === "phone");
   const phone =
-    brand.id === "ppp" ? pppPhone : { ...pppPhone, href: `tel:${brandPhone(brand).e164}` };
+    brand.id === "popoulet" ? pppPhone : { ...pppPhone, href: `tel:${brandPhone(brand).e164}` };
 
   const beginDirect = () => {
     const result = startOrder({ locationId, mode, channel: "direct" });

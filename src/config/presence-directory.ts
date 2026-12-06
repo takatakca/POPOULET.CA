@@ -1,5 +1,5 @@
 /**
- * Editorial directory of every place PPP can be found online.
+ * Editorial directory of every place Po Poulet can be found online.
  *
  * Strictly derived from `external-presence.ts` and `locations.ts` — no URL,
  * rating or review text is invented here. Records tied to the old
@@ -30,7 +30,10 @@ export type PresenceIconKey =
   | "linktree"
   | "uber-eats"
   | "doordash"
-  | "skip";
+  | "skip"
+  | "yellow-pages"
+  | "cylex"
+  | "apple-maps";
 
 export interface PresenceRecord {
   id: string;
@@ -45,44 +48,18 @@ export interface PresenceRecord {
   iconKey: PresenceIconKey;
 }
 
-const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID)!;
-const montrealNord = restaurantLocations.find((l) => l.id === "loc-montreal-nord")!;
-const sainteCatherine = restaurantLocations.find((l) => l.id === "loc-sainte-catherine-e")!;
-
+/** Verified Po Poulet records only (Drive: « 00 — FICHE MAÎTRE — Po Poulet », 2026-10-26 to 2026-11-06). */
 export const presenceDirectory: PresenceRecord[] = [
-  // ---------------------------------------------------------------- social
-  {
-    id: "social-facebook-brand",
-    name: "Facebook",
-    category: "social",
-    url: externalPresence.social.facebook,
-    locationScope: "brand",
-    status: "active",
-    blurbEn: "PPP's main Facebook page — announcements, promos and kitchen updates.",
-    blurbFr: "La page Facebook principale de PPP — annonces, promos et nouvelles de la cuisine.",
-    iconKey: "facebook",
-  },
   {
     id: "social-facebook-ndg",
-    name: "Facebook — NDG",
+    name: "Facebook (NDG)",
     category: "social",
     url: externalPresence.social.facebookNdg,
     locationScope: NDG_LOCATION_ID,
     status: "active",
-    blurbEn: "The Facebook page for the Notre-Dame-de-Grâce kitchen.",
-    blurbFr: "La page Facebook de la cuisine de Notre-Dame-de-Grâce.",
+    blurbEn: "Po Poulet NDG on Facebook.",
+    blurbFr: "Po Poulet NDG sur Facebook.",
     iconKey: "facebook",
-  },
-  {
-    id: "social-instagram",
-    name: "Instagram",
-    category: "social",
-    url: externalPresence.social.instagram,
-    locationScope: "brand",
-    status: "active",
-    blurbEn: "Food photos, drops and behind-the-counter moments from PPP.",
-    blurbFr: "Photos de plats, nouveautés et coulisses du comptoir PPP.",
-    iconKey: "instagram",
   },
   {
     id: "social-tiktok",
@@ -91,177 +68,108 @@ export const presenceDirectory: PresenceRecord[] = [
     url: externalPresence.social.tiktok,
     locationScope: "brand",
     status: "active",
-    blurbEn:
-      "Short clips from the PPP kitchen — historically posted under the Montréal-Nord handle.",
-    blurbFr:
-      "Courtes vidéos de la cuisine PPP — publiées historiquement sous le compte Montréal-Nord.",
+    blurbEn: "Po Poulet on TikTok (@popouletmontreal).",
+    blurbFr: "Po Poulet sur TikTok (@popouletmontreal).",
     iconKey: "tiktok",
   },
   {
-    id: "social-x",
-    name: "X",
-    category: "social",
-    url: externalPresence.social.x,
-    locationScope: "brand",
-    status: "active",
-    blurbEn: "Quick updates on X — historically the Montréal-Nord handle.",
-    blurbFr: "Mises à jour rapides sur X — historiquement le compte Montréal-Nord.",
-    iconKey: "x",
-  },
-  // --------------------------------------------------------------- reviews
-  {
-    id: "review-google",
-    name: "Google",
+    id: "review-google-ndg",
+    name: "Google Maps (NDG)",
     category: "review",
-    url: pppBusiness.google.listingUrl,
+    url: externalPresence.discovery.google,
     locationScope: NDG_LOCATION_ID,
     status: "active",
-    blurbEn: "Read and leave a Google review for the NDG location — PPP's primary listing.",
-    blurbFr: "Lisez et laissez un avis Google pour l'emplacement NDG — la fiche principale de PPP.",
+    blurbEn: "Po Poulet NDG on Google Maps.",
+    blurbFr: "Po Poulet NDG sur Google Maps.",
     iconKey: "google",
   },
   {
-    id: "review-birdeye",
-    name: "Birdeye",
+    id: "review-tripadvisor-sl",
+    name: "TripAdvisor (Saint-Léonard)",
     category: "review",
-    url: externalPresence.discovery.birdeye,
-    locationScope: NDG_LOCATION_ID,
+    url: "https://www.tripadvisor.com/Restaurant_Review-g155032-d34761150-Reviews-Po_Poulet_Saint_Leonard-Montreal_Quebec.html",
+    locationScope: "loc-saint-leonard",
     status: "active",
-    blurbEn: "An aggregated review profile for the NDG location.",
-    blurbFr: "Un profil d'avis agrégés pour l'emplacement NDG.",
-    iconKey: "birdeye",
+    blurbEn: "Po Poulet Saint-Léonard on TripAdvisor.",
+    blurbFr: "Po Poulet Saint-Léonard sur TripAdvisor.",
+    iconKey: "tripadvisor",
   },
   {
-    id: "review-yelp-legacy",
-    name: "Yelp (Montréal-Nord)",
-    category: "legacy",
-    url: externalPresence.legacy.yelpMontrealNord,
-    locationScope: "loc-montreal-nord",
-    status: "legacy",
-    blurbEn:
-      "A historic Yelp record from the original Montréal-Nord kitchen on Rue Léger — not the current NDG listing.",
-    blurbFr:
-      "Une fiche Yelp historique de la cuisine d'origine à Montréal-Nord, rue Léger — pas la fiche NDG actuelle.",
+    id: "review-yelp-sl",
+    name: "Yelp (Saint-Léonard)",
+    category: "review",
+    url: "https://www.yelp.ca/biz/po-poulet-montréal-2",
+    locationScope: "loc-saint-leonard",
+    status: "unverified",
+    blurbEn: "Po Poulet Saint-Léonard on Yelp (claimed 2026-11-06, pending moderation).",
+    blurbFr: "Po Poulet Saint-Léonard sur Yelp (réclamée le 2026-11-06, en attente de modération).",
     iconKey: "yelp",
   },
   {
-    id: "review-trustindex-legacy",
-    name: "Trustindex (Montréal-Nord)",
-    category: "legacy",
-    url: externalPresence.legacy.trustindexMontrealNord,
-    locationScope: "loc-montreal-nord",
-    status: "legacy",
-    blurbEn: "A historic Trustindex review widget tied to the closed Montréal-Nord address.",
-    blurbFr: "Un ancien widget d'avis Trustindex lié à l'adresse fermée de Montréal-Nord.",
-    iconKey: "trustindex",
+    id: "review-yelp-ndg",
+    name: "Yelp (NDG)",
+    category: "review",
+    url: "https://www.yelp.ca/biz/po-poulet-montréal-3",
+    locationScope: NDG_LOCATION_ID,
+    status: "unverified",
+    blurbEn: "Po Poulet NDG on Yelp (claimed 2026-11-06, pending moderation).",
+    blurbFr: "Po Poulet NDG sur Yelp (réclamée le 2026-11-06, en attente de modération).",
+    iconKey: "yelp",
   },
   {
-    id: "review-tripadvisor-legacy",
-    name: "TripAdvisor (legacy)",
-    category: "legacy",
-    url: externalPresence.legacy.tripadvisorLegacy,
-    locationScope: "loc-montreal-nord",
-    status: "legacy",
-    blurbEn: "A legacy TripAdvisor listing from before the Montréal-Nord kitchen closed.",
-    blurbFr:
-      "Une ancienne fiche TripAdvisor datant d'avant la fermeture de la cuisine de Montréal-Nord.",
-    iconKey: "tripadvisor",
-  },
-  // ------------------------------------------------------------ directory
-  {
-    id: "directory-resto-en-ligne",
-    name: "RestoEnLigne",
+    id: "directory-yellowpages-sl",
+    name: "Yellow Pages (Saint-Léonard)",
     category: "directory",
-    url: externalPresence.discovery.restoEnLigne,
+    url: "https://www.yellowpages.ca/bus/Quebec/Montreal/Po-Poulet-Saint-Leonard/105498607.html",
+    locationScope: "loc-saint-leonard",
+    status: "active",
+    blurbEn: "Po Poulet Saint-Léonard in the Yellow Pages.",
+    blurbFr: "Po Poulet Saint-Léonard dans les Pages Jaunes.",
+    iconKey: "yellow-pages",
+  },
+  {
+    id: "directory-yellowpages-ndg",
+    name: "Yellow Pages (NDG)",
+    category: "directory",
+    url: "https://www.yellowpages.ca/bus/Quebec/Montreal/Po-Poulet-NDG/104652274.html",
     locationScope: NDG_LOCATION_ID,
     status: "active",
-    blurbEn: "PPP's directory entry on RestoEnLigne for the NDG location.",
-    blurbFr: "La fiche de PPP sur RestoEnLigne pour l'emplacement NDG.",
-    iconKey: "resto-en-ligne",
+    blurbEn: "Po Poulet NDG in the Yellow Pages.",
+    blurbFr: "Po Poulet NDG dans les Pages Jaunes.",
+    iconKey: "yellow-pages",
   },
   {
-    id: "directory-linktree-legacy",
-    name: "Linktree (Montréal-Nord)",
-    category: "legacy",
-    url: pppBusiness.legacyExternalMenuUrl,
-    locationScope: "loc-montreal-nord",
-    status: "legacy",
-    blurbEn: "An older Linktree published under the Montréal-Nord name — kept for reference only.",
-    blurbFr:
-      "Un ancien Linktree publié sous le nom Montréal-Nord — conservé pour référence seulement.",
-    iconKey: "linktree",
+    id: "directory-cylex-sl",
+    name: "Cylex (Saint-Léonard)",
+    category: "directory",
+    url: "https://www.cylex-canada.ca/company/po-poulet-25194178.html",
+    locationScope: "loc-saint-leonard",
+    status: "active",
+    blurbEn: "Po Poulet Saint-Léonard on Cylex.",
+    blurbFr: "Po Poulet Saint-Léonard sur Cylex.",
+    iconKey: "cylex",
   },
-  // ------------------------------------------------------------- ordering
   {
-    id: "ordering-uber-eats",
-    name: "Uber Eats",
-    category: "ordering",
-    url: externalPresence.ordering.uberEats,
+    id: "directory-cylex-ndg",
+    name: "Cylex (NDG)",
+    category: "directory",
+    url: "https://www.cylex-canada.ca/company/po-poulet-25194173.html",
     locationScope: NDG_LOCATION_ID,
     status: "active",
-    blurbEn: "Order PPP NDG for delivery or pickup through Uber Eats.",
-    blurbFr: "Commandez PPP NDG en livraison ou cueillette sur Uber Eats.",
-    iconKey: "uber-eats",
+    blurbEn: "Po Poulet NDG on Cylex.",
+    blurbFr: "Po Poulet NDG sur Cylex.",
+    iconKey: "cylex",
   },
   {
-    id: "ordering-doordash",
-    name: "DoorDash",
-    category: "ordering",
-    url: externalPresence.ordering.doorDash,
+    id: "directory-apple-maps-ndg",
+    name: "Apple Maps (NDG)",
+    category: "directory",
+    url: "https://maps.apple.com/place?place-id=I21F114CAD126A22F",
     locationScope: NDG_LOCATION_ID,
     status: "active",
-    blurbEn: "Order PPP NDG for delivery or pickup through DoorDash.",
-    blurbFr: "Commandez PPP NDG en livraison ou cueillette sur DoorDash.",
-    iconKey: "doordash",
-  },
-  {
-    id: "ordering-skip",
-    name: "SkipTheDishes",
-    category: "ordering",
-    url: externalPresence.ordering.skip,
-    locationScope: NDG_LOCATION_ID,
-    status: "active",
-    blurbEn: "Order PPP NDG for delivery or pickup through Skip.",
-    blurbFr: "Commandez PPP NDG en livraison ou cueillette sur Skip.",
-    iconKey: "skip",
-  },
-  {
-    id: "ordering-toogoodtogo-legacy",
-    name: "Too Good To Go (Montréal-Nord)",
-    category: "legacy",
-    url: externalPresence.legacy.tooGoodToGoMontrealNord,
-    locationScope: "loc-montreal-nord",
-    status: "legacy",
-    blurbEn:
-      "A historic Too Good To Go surprise-bag listing from the closed Montréal-Nord kitchen.",
-    blurbFr:
-      "Une ancienne fiche de sac surprise Too Good To Go de la cuisine fermée de Montréal-Nord.",
-    iconKey: "too-good-to-go",
-  },
-  {
-    id: "ordering-order-online-legacy",
-    name: "order.online (Hochelaga)",
-    category: "legacy",
-    url: externalPresence.legacy.orderOnlineHochelaga,
-    locationScope: "loc-sainte-catherine-e",
-    status: "legacy",
-    blurbEn:
-      "An older order.online storefront listed under the Hochelaga name, near the current Sainte-Catherine E kitchen.",
-    blurbFr:
-      "Une ancienne vitrine order.online publiée sous le nom Hochelaga, près de la cuisine actuelle Sainte-Catherine E.",
-    iconKey: "order-online",
-  },
-  {
-    id: "booking-setmore-legacy",
-    name: "Setmore (Montréal-Nord)",
-    category: "legacy",
-    url: externalPresence.legacy.setmoreMontrealNord,
-    locationScope: "loc-montreal-nord",
-    status: "legacy",
-    blurbEn: "A historic Setmore booking page tied to the original Montréal-Nord operation.",
-    blurbFr:
-      "Une ancienne page de réservation Setmore liée à l'exploitation d'origine de Montréal-Nord.",
-    iconKey: "setmore",
+    blurbEn: "Po Poulet NDG on Apple Maps.",
+    blurbFr: "Po Poulet NDG sur Apple Plans.",
+    iconKey: "apple-maps",
   },
 ];
 
@@ -300,5 +208,3 @@ export function presenceLocationLabel(record: PresenceRecord): string | null {
   if (record.locationScope === "brand") return null;
   return restaurantLocations.find((l) => l.id === record.locationScope)?.neighborhood ?? null;
 }
-
-export { ndg, montrealNord, sainteCatherine };

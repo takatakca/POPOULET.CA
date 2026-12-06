@@ -46,7 +46,7 @@ export function PPPHeader() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const brand = useBrand();
-  const isPPP = brand.id === "ppp";
+  const isPPP = brand.id === "popoulet";
   const { lang } = usePPP();
   const orderingChannels = useOrderingChannels(lang);
   const kitchenLabel = isPPP

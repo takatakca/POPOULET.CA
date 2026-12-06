@@ -142,7 +142,7 @@ describe.skipIf(!databaseUrl)("courier dispatch (real PostgreSQL)", () => {
     resetOrderStoreForTests();
 
     const res = await handleDoorDashWebhook(
-      new Request("https://pppmtl.com/api/public/webhooks/doordash", {
+      new Request("https://popoulet.ca/api/public/webhooks/doordash", {
         method: "POST",
         headers: { authorization: DD_WEBHOOK_SECRET },
         body: JSON.stringify({

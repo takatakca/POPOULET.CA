@@ -52,6 +52,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     for (const error of errors) console.error(error);
     process.exitCode = 1;
   } else {
-    console.log("PPPMTL SQL migration structural preflight passed.");
+    console.log("POPOULET SQL migration structural preflight passed.");
   }
 }

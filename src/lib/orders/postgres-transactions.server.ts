@@ -1,5 +1,5 @@
 /**
- * PPPMTL PostgreSQL transaction boundary — SERVER ONLY.
+ * POPOULET PostgreSQL transaction boundary — SERVER ONLY.
  *
  * A database client/pool is injected here so this module does not provision a
  * service, embed credentials, or silently turn on real Clover charges.
@@ -50,7 +50,7 @@ export interface RecordedPayment {
 function validateTenantId(tenantId: string): string {
   // Validation is not authorization; authentication is an external prerequisite.
   if (!/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$/.test(tenantId)) {
-    throw new Error("Invalid verified PPPMTL tenant identifier");
+    throw new Error("Invalid verified POPOULET tenant identifier");
   }
   return tenantId;
 }

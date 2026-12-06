@@ -47,7 +47,7 @@ export function googleMapsUrl(cid: string): string {
 /** Brands cooking in one kitchen (PPP first, then A–Z). */
 export function brandsInKitchen(kitchen: KitchenId): Brand[] {
   return BRANDS.filter((b) => b.kitchens.some((k) => k.kitchen === kitchen)).sort((a, b) =>
-    a.id === "ppp" ? -1 : b.id === "ppp" ? 1 : a.name.localeCompare(b.name, "fr"),
+    a.id === "popoulet" ? -1 : b.id === "popoulet" ? 1 : a.name.localeCompare(b.name, "fr"),
   );
 }
 
@@ -79,7 +79,7 @@ export function extraPrice(item: ExtraItem, lang: "fr" | "en"): string {
     .join(" · ");
 }
 
-/** "NDG, Saint-Léonard et Hochelaga" / "NDG, Saint-Léonard and Hochelaga". */
+/** "NDG et Saint-Léonard" / "NDG and Saint-Léonard". */
 export function kitchenNames(brand: Brand, lang: "fr" | "en"): string {
   const names = brand.kitchens.map((k) =>
     lang === "fr" ? KITCHENS[k.kitchen].labelFr : KITCHENS[k.kitchen].labelEn,
@@ -210,7 +210,6 @@ export const AREA_SERVED: Record<KitchenId, string[]> = {
   ndg: ["Notre-Dame-de-Grâce", "Côte-des-Neiges", "Westmount", "Côte-Saint-Luc"],
   "st-leonard": ["Saint-Léonard", "Anjou", "Montréal-Nord", "Saint-Michel"],
   // Proposed in the project fact sheet (§8b); the owner still confirms the delivery radius.
-  hochelaga: ["Hochelaga-Maisonneuve", "Centre-Sud", "Rosemont", "Mercier-Ouest"],
 };
 
 /** One factual paragraph: real restaurant, addresses, hours, phone, dishes. */
@@ -308,13 +307,13 @@ export function llmsTxt(brand: Brand): string {
 
 /** llms.txt on PPP's domain: PPP first, then every brand of the group with its own site. */
 export function hubLlmsTxt(): string {
-  const ppp = BRANDS.find((b) => b.id === "ppp")!;
+  const ppp = BRANDS.find((b) => b.id === "popoulet")!;
   const lines = [
     llmsTxt(ppp).trimEnd(),
     "",
     "## Les restaurants de nos cuisines (NDG et Saint-Léonard)",
   ];
-  for (const b of BRANDS.filter((x) => x.id !== "ppp")) {
+  for (const b of BRANDS.filter((x) => x.id !== "popoulet")) {
     const where = b.kitchens.map((k) => KITCHENS[k.kitchen].labelFr).join(" et ");
     lines.push(
       `- ${b.name} (${b.cuisine.fr.join(", ")}) · ${where} : ${brandOrigin(b)}/ · ${brandOrigin(b)}/llms.txt`,

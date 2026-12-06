@@ -156,7 +156,7 @@ describe.skipIf(!databaseUrl)("durable Clover orders (real PostgreSQL)", () => {
     const t = Math.floor(Date.now() / 1000);
     const v1 = createHmac("sha256", "whsec_test").update(`${t}.${raw}`).digest("hex");
     return handleCloverHostedCheckoutWebhook(
-      new Request("https://pppmtl.com/api/public/webhooks/clover", {
+      new Request("https://popoulet.ca/api/public/webhooks/clover", {
         method: "POST",
         body: raw,
         headers: { "clover-signature": `t=${t},v1=${v1}` },
@@ -290,7 +290,7 @@ describe.skipIf(!databaseUrl)("durable Clover orders (real PostgreSQL)", () => {
 
   it("refuses before asking Clover when the database cannot be reached", async () => {
     await closePppDatabaseForTests();
-    vi.stubEnv("DATABASE_URL", "postgres://ppp_app:wrong@127.0.0.1:1/pppmtl");
+    vi.stubEnv("DATABASE_URL", "postgres://ppp_app:wrong@127.0.0.1:1/popoulet");
     try {
       const { submitted } = await checkout();
       expect(submitted).toMatchObject({ ok: false, error: { code: "provider_unavailable" } });

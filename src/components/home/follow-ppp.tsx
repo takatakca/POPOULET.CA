@@ -5,7 +5,7 @@ import { trackSocialLink } from "@/lib/analytics";
 import { TikTokIcon, XIcon } from "@/components/brand/social-icons";
 import { Reveal } from "@/components/motion/reveal";
 
-export const pppSocials = [
+const allSocials = [
   {
     id: "instagram" as const,
     name: "Instagram",
@@ -21,6 +21,9 @@ export const pppSocials = [
   },
   { id: "x" as const, name: "X", href: externalPresence.social.x, Icon: XIcon },
 ];
+
+/** Only the Po Poulet accounts Matt has confirmed (none yet: the list stays empty, never PPP's accounts). */
+export const pppSocials = allSocials.filter((s): s is typeof s & { href: string } => !!s.href);
 
 /** Compact social module — icons only, no third-party timeline embeds. */
 export function FollowPPP() {

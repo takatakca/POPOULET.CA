@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { applyHttpSecurityHeaders } from "../http-response-headers.server";
 
 function request(path: string, method = "GET") {
-  return new Request(`https://pppmtl.com${path}`, { method });
+  return new Request(`https://popoulet.ca${path}`, { method });
 }
 
 describe("PPP HTTP security response baseline", () => {
@@ -89,10 +89,10 @@ describe("PPP HTTP security response baseline", () => {
   });
 
   it("retains immutable redirect Location and status without throwing", () => {
-    const response = Response.redirect("https://pppmtl.com/admin/sign-in", 302);
+    const response = Response.redirect("https://popoulet.ca/admin/sign-in", 302);
     const result = applyHttpSecurityHeaders(request("/admin/orders"), response);
     expect(result.status).toBe(302);
-    expect(result.headers.get("location")).toBe("https://pppmtl.com/admin/sign-in");
+    expect(result.headers.get("location")).toBe("https://popoulet.ca/admin/sign-in");
     expect(result.headers.get("cache-control")).toBe("no-store");
     expect(result.headers.get("x-frame-options")).toBe("SAMEORIGIN");
   });

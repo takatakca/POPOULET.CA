@@ -1,4 +1,4 @@
--- PPPMTL provider connection tokens (BMO Instant Payments OAuth), encrypted by the app.
+-- POPOULET provider connection tokens (BMO Instant Payments OAuth), encrypted by the app.
 -- Requires 0001. One row per tenant and provider; the token document is AES-256-GCM
 -- ciphertext made by the application (key derived from PPP_ORDER_ACCESS_SECRET), never
 -- a plain token. After applying, grant the runtime role:

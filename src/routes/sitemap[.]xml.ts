@@ -23,7 +23,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/gift-cards", changefreq: "monthly", priority: "0.4" },
         ];
         const entries: SitemapEntry[] =
-          currentBrand().id !== "ppp"
+          currentBrand().id !== "popoulet"
             ? franchise
             : [
                 { path: "/marques", changefreq: "weekly", priority: "0.8" },

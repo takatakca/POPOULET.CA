@@ -24,7 +24,10 @@ export type PlatformId =
   | "linktree"
   | "uber-eats"
   | "doordash"
-  | "skip";
+  | "skip"
+  | "yellow-pages"
+  | "cylex"
+  | "apple-maps";
 
 /**
  * `asset` = a real local brand file. `glyph` = an in-house/lucide mark we are
@@ -44,6 +47,17 @@ export interface PlatformMeta {
 }
 
 export const platforms: Record<PlatformId, PlatformMeta> = {
+  "yellow-pages": {
+    id: "yellow-pages",
+    name: "Yellow Pages",
+    mark: { kind: "word", short: "YP" },
+  },
+  cylex: { id: "cylex", name: "Cylex", mark: { kind: "word", short: "Cylex" } },
+  "apple-maps": {
+    id: "apple-maps",
+    name: "Apple Maps",
+    mark: { kind: "word", short: "Maps" },
+  },
   facebook: { id: "facebook", name: "Facebook", mark: { kind: "glyph", glyph: "facebook" } },
   instagram: { id: "instagram", name: "Instagram", mark: { kind: "glyph", glyph: "instagram" } },
   tiktok: { id: "tiktok", name: "TikTok", mark: { kind: "glyph", glyph: "tiktok" } },

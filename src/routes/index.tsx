@@ -58,7 +58,7 @@ function franchiseHomeHead(brand: Brand) {
 export const Route = createFileRoute("/")({
   head: () => {
     const brand = currentBrand();
-    return brand.id === "ppp" ? pppHomeHead() : franchiseHomeHead(brand);
+    return brand.id === "popoulet" ? pppHomeHead() : franchiseHomeHead(brand);
   },
   component: Index,
 });
@@ -89,7 +89,7 @@ function pppHomeHead() {
 
 function Index() {
   const brand = useBrand();
-  if (brand.id !== "ppp") {
+  if (brand.id !== "popoulet") {
     return (
       <FranchiseShell>
         <BrandStorePage brand={brand} origin={currentOrigin()} />

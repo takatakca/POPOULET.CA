@@ -9,7 +9,7 @@
  * item: the id is the last part of the page address) and `cloverName` with its exact Clover name, then run
  * `npm run clover:snapshot -- --api` and `npx vitest run` (the test says if an id is wrong or used twice).
  *
- * Generated on 2026-10-08 from the real Clover menu: 175 of 175 site items matched (names compared without accents
+ * Generated on 2026-10-08 from the real Clover menu, re-matched on 2026-12-06 to the Po Poulet catalogue v3 (by id, then by identical name; sub 7" = the Clover sub of the same price). Items of the v3 with no Clover item yet are unavailable (docs/CLOVER_ADD_ITEMS.csv). Matched (names compared without accents
  * and without Clover's staff hints such as "(P. FRITS)").
  */
 export interface CloverSlot {
@@ -22,34 +22,7 @@ export interface CloverSlot {
 }
 
 export const cloverItemMap: CloverSlot[] = [
-  {
-    site: "3-mcx-frites-sauce-salade-de-chou-pepsi",
-    clover: "1Z3Q6Z3XD36J8",
-    cloverName: "3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
-  },
-  {
-    site: "4-mcx-frites-sauce-salade-de-chou-pepsi",
-    clover: "5632F0AR37HG4",
-    cloverName: "4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
-  },
-  { site: "sous-marin-steak", clover: "81JCAM9M1V9QJ", cloverName: "Sous-marin Steak" },
-  {
-    site: "10-mcx-frites-sauce-pepsi",
-    clover: "9M2JQR3HE1VD4",
-    cloverName: "10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
-  },
-  {
-    site: "trio-2-cheeseburger-6-ailes-de-poulet-boisson-gazeus",
-    clover: "TXR37X7C4MFQ2",
-    cloverName: "Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage",
-  },
-  { site: "sous-marin-tacos", clover: "9CJ0N85E1WPNY", cloverName: "Sous-marin Tacos" },
   { site: "poutine-classique", clover: "7BF0CQ2WDEY2R", cloverName: "Poutine classique" },
-  {
-    site: "trio-5-burger-poulet-6-ailes-de-poulet-boisson-gazeu",
-    clover: "K3GJ1FFGXMXH0",
-    cloverName: "Trio #5 — Burger poulet + 6 ailes de poulet + breuvage",
-  },
   {
     site: "assiette-mixte-shish-taouk-shawarma",
     clover: "727Z9F3YVT1HW",
@@ -63,74 +36,14 @@ export const cloverItemMap: CloverSlot[] = [
     cloverName: "Pita / Wrap Viande Tacos",
   },
   {
-    site: "15-mcx-frites-2-sauces-pepsi",
-    clover: "EF46DMNY50B54",
-    cloverName: "15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL)",
-  },
-  {
-    site: "25-mcx-frites-3-sauces-2-pepsi",
-    clover: "GSD85QSS9EY66",
-    cloverName: "25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL)",
-  },
-  {
-    site: "6-mcx-frites-sauce-pepsi",
-    clover: "PQTJ2AABECNZG",
-    cloverName: "6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
-  },
-  {
-    site: "9-mcx-frites-2-sauces-2-salades-de-chou-3-pepsi",
-    clover: "JE8906EWHC53T",
-    cloverName: "9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS)",
-  },
-  {
-    site: "15-mcx-2-frites-3-sauces-2-salades-de-chou-4-pepsi",
-    clover: "J7ANNVEQHJDKE",
-    cloverName: "15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS)",
-  },
-  {
-    site: "trio-6-burger-double-poulet-mozza-rondelles-d-oignon",
-    clover: "1FWV6D7D22ZA8",
-    cloverName: "Trio #6 — Burger double poulet mozza + rondelles d’oignon + breuvage",
-  },
-  {
-    site: "trio-3-cheeseburger-double-rondelles-d-oignon-boisso",
-    clover: "V04ZTAZFAJHER",
-    cloverName: "Trio #3 — Cheeseburger double + rondelles d’oignon + breuvage",
-  },
-  {
     site: "trio-7-2-hot-dogs-vapeur-frite-breuvage",
     clover: "HAB6C0ZVQCY2E",
     cloverName: "Trio #7 — 2 hot-dogs Vapeur + frite + breuvage",
   },
   {
-    site: "trio-9-2-hot-dogs-supremes-fromage-bacon-frites-breu",
-    clover: "XYC8N674P8Q2M",
-    cloverName: "Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage",
-  },
-  {
-    site: "trio-4-2-burgers-poulet-frite-boisson-gazeuse",
-    clover: "ZMJFXFG7DZZJ4",
-    cloverName: "Trio #4 — 2 burgers poulet + frite + breuvage",
-  },
-  {
     site: "trio-8-2-hot-dogs-michigan-frites-breuvage",
     clover: "E98EWT00ES3FP",
     cloverName: "Trio #8 — 2 hot-dogs Michigan + frites + breuvage",
-  },
-  {
-    site: "trio-10-2-pitas-shish-taouk-shawarma-ou-gyros-2-mini",
-    clover: "4ZTKJ0YEVXXYP",
-    cloverName: "Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",
-  },
-  {
-    site: "trio-11-2-assiettes-shish-taouk-shawarma-ou-gyros-2-",
-    clover: "A9J45QQ10ZFD8",
-    cloverName: "Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",
-  },
-  {
-    site: "trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2",
-    clover: "H5QAG8XDM7KC0",
-    cloverName: "Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages",
   },
   { site: "trio-13-pizza-ghetti", clover: "Z44M6DE5VS7PE", cloverName: "Trio #13 — Pizza-Ghetti" },
   { site: "trio-14-pizza-cesar", clover: "BR3EP9BV0MKZR", cloverName: "Trio #14 — Pizza César" },
@@ -153,11 +66,6 @@ export const cloverItemMap: CloverSlot[] = [
     site: "trio-18-deux-salades-proteinees-2-breuvages",
     clover: "KHQHQGJ4A8RH8",
     cloverName: "Trio #18 — Deux salades protéinées + 2 breuvages",
-  },
-  {
-    site: "trio-1-2-hamburgers-frite-boisson-gazeuse",
-    clover: "ZR4DKS7XCBB06",
-    cloverName: "Trio #1 — 2 hamburgers + frite + breuvage",
   },
   { site: "tacos-trio-familiale", clover: "MT73HS8BAH52C", cloverName: "Tacos Trio Familiale" },
   {
@@ -212,48 +120,6 @@ export const cloverItemMap: CloverSlot[] = [
     cloverName: 'Combo C — Pizza Large 14" + grande poutine',
   },
   {
-    site: "combo-1-pizza-bambino-2-pilons-frit-salade-et-sauce-",
-    clover: "5DJ702E4C6GGE",
-    cloverName: "Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi",
-  },
-  {
-    site: "combo-2-pizza-petite-3-pilons-frit-salade-et-sauce-f",
-    clover: "26YJMPP5AB5D0",
-    cloverName: "Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi",
-  },
-  {
-    site: "combo-3-pizza-moyenne-4-pilons-frit-salade-et-sauce-",
-    clover: "K594K709BHENC",
-    cloverName:
-      "Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
-  },
-  {
-    site: "combo-4-pizza-large-5-pilons-frit-salade-et-sauce-fr",
-    clover: "WSB1KXAEQKEBT",
-    cloverName:
-      "Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
-  },
-  {
-    site: "combo-5-pizza-bambino-10-ailes-ou-12-croquettes-1-pe",
-    clover: "3AB89W14AEZ1W",
-    cloverName: "Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi",
-  },
-  {
-    site: "combo-6-pizza-petite-12-ailes-ou-15-croquettes-2-pep",
-    clover: "9RRZNJ8HDF1QT",
-    cloverName: "Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi",
-  },
-  {
-    site: "combo-7-pizza-moyenne-15-ailes-ou-18-croquettes-4-ca",
-    clover: "61C09E56D4CD0",
-    cloverName: "Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi",
-  },
-  {
-    site: "combo-8-pizza-large-20-ailes-ou-25-croquettes-4-cane",
-    clover: "T7RZ6YCXJ1R2A",
-    cloverName: "Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi",
-  },
-  {
     site: "2-pizzas-combo-deluxe-2x-bambino",
     clover: "XD4QV32907P9P",
     cloverName: "2 Pizzas COMBO DELUXE — 2x Bambino",
@@ -283,16 +149,6 @@ export const cloverItemMap: CloverSlot[] = [
     clover: "AAY56YXMZ1S3E",
     cloverName: "Combo #10 — Pizza Petite + sous-marin + Pepsi",
   },
-  { site: "sous-marin-poulet", clover: "0Z5KZ937VXPGW", cloverName: "Sous-marin Poulet" },
-  { site: "sous-marin-shish-taouk", clover: "8QY1VZ96HGJKR", cloverName: "Sous-marin Shish Taouk" },
-  { site: "sous-marin-gyros", clover: "YVZKRHA5SZWCP", cloverName: "Sous-marin Gyros" },
-  {
-    site: "sous-marin-vegetarienne",
-    clover: "Z2T5680QW33EA",
-    cloverName: "Sous-marin Végétarienne",
-  },
-  { site: "sous-marin-pepperoni", clover: "X2501K0GG3NEM", cloverName: "Sous-marin Pepperoni" },
-  { site: "sous-marin-shawarma", clover: "DMXXWSMB26250", cloverName: "Sous-marin Shawarma" },
   { site: "poutine-tacos", clover: "BGMKG4QVXZXV2", cloverName: "Poutine Tacos" },
   { site: "frites-maison", clover: "N27C2RAXVV4Y8", cloverName: "Frites Maison" },
   { site: "poutine-toute-garnie", clover: "JJRB835A5C4V2", cloverName: "Poutine Toute Garnie" },
@@ -403,11 +259,6 @@ export const cloverItemMap: CloverSlot[] = [
   { site: "gateau-red-velvet", clover: "Z68DXWMMA7B6W", cloverName: "Gâteau Red Velvet" },
   { site: "cheesecake-fraise", clover: "7BD48QYNE30F6", cloverName: "Cheesecake Fraise" },
   { site: "cheesecake-oreo", clover: "9BH4C37D32D98", cloverName: "Cheesecake Oreo" },
-  {
-    site: "cheesecake-chocolat-chips",
-    clover: "XKXMJ1EQ0XT9T",
-    cloverName: "Cheesecake CHOCOLAT CHIPS",
-  },
   { site: "cheesecake-amaretto", clover: "CN917JJCM514Y", cloverName: "Cheesecake Amaretto" },
   { site: "cheesecake-pistache", clover: "6JV0JDXBMS79A", cloverName: "Cheesecake Pistache" },
   { site: "crepe", clover: "FM3GRQBRXJT5M", cloverName: "Crêpe" },
@@ -425,6 +276,168 @@ export const cloverItemMap: CloverSlot[] = [
   { site: "1-pilon-de-poulet", clover: "DMC178ED7GTPC", cloverName: "(1) PILON DE POULET" },
   { site: "1-ail-de-poulet", clover: "9YX4SG4B5KGPC", cloverName: "(1) AIL DE POULET" },
   { site: "salade-de-choux", clover: "YR956YC5NHQQG", cloverName: "SALADE DE CHOUX" },
-  { site: "clean-water", clover: "6W5G1JHJB5P8P", cloverName: "CLEAN WATER" },
   { site: "2-fromage-feta", clover: "SH6288Z189A7W", cloverName: "(2) FROMAGE FETA" },
+  {
+    site: "trio-9-2-hot-dogs-supremes-fromage-bacon-frites-breuvage",
+    clover: "XYC8N674P8Q2M",
+    cloverName: "Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage",
+  },
+  {
+    site: "trio-5-burger-poulet-6-ailes-de-poulet-breuvage",
+    clover: "K3GJ1FFGXMXH0",
+    cloverName: "Trio #5 — Burger poulet + 6 ailes de poulet + breuvage",
+  },
+  {
+    site: "trio-4-2-burgers-poulet-frite-breuvage",
+    clover: "ZMJFXFG7DZZJ4",
+    cloverName: "Trio #4 — 2 burgers poulet + frite + breuvage",
+  },
+  {
+    site: "trio-2-cheeseburger-6-ailes-de-poulet-breuvage",
+    clover: "TXR37X7C4MFQ2",
+    cloverName: "Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage",
+  },
+  {
+    site: "trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2-breuvages",
+    clover: "H5QAG8XDM7KC0",
+    cloverName: "Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages",
+  },
+  {
+    site: "trio-11-2-assiettes-shish-taouk-shawarma-ou-gyros-2-breuvages",
+    clover: "A9J45QQ10ZFD8",
+    cloverName: "Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",
+  },
+  {
+    site: "trio-10-2-pitas-shish-taouk-shawarma-ou-gyros-2-mini-poutines-2-breuvages",
+    clover: "4ZTKJ0YEVXXYP",
+    cloverName: "Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",
+  },
+  {
+    site: "trio-1-2-hamburgers-frite-breuvage",
+    clover: "ZR4DKS7XCBB06",
+    cloverName: "Trio #1 — 2 hamburgers + frite + breuvage",
+  },
+  {
+    site: "combo-8-pizza-large-20-ailes-ou-25-croquettes-4-canettes-de-pepsi",
+    clover: "T7RZ6YCXJ1R2A",
+    cloverName: "Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi",
+  },
+  {
+    site: "combo-7-pizza-moyenne-15-ailes-ou-18-croquettes-4-canettes-de-pepsi",
+    clover: "61C09E56D4CD0",
+    cloverName: "Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi",
+  },
+  {
+    site: "combo-6-pizza-petite-12-ailes-ou-15-croquettes-2-pepsi",
+    clover: "9RRZNJ8HDF1QT",
+    cloverName: "Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi",
+  },
+  {
+    site: "combo-5-pizza-bambino-10-ailes-ou-12-croquettes-1-pepsi",
+    clover: "3AB89W14AEZ1W",
+    cloverName: "Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi",
+  },
+  {
+    site: "combo-4-pizza-large-5-pilons-frit-salade-et-sauce-frite-4-canettes-de-pepsi",
+    clover: "WSB1KXAEQKEBT",
+    cloverName:
+      "Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+  },
+  {
+    site: "combo-3-pizza-moyenne-4-pilons-frit-salade-et-sauce-frite-4-canettes-de-pepsi",
+    clover: "K594K709BHENC",
+    cloverName:
+      "Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+  },
+  {
+    site: "combo-2-pizza-petite-3-pilons-frit-salade-et-sauce-frite-2-pepsi",
+    clover: "26YJMPP5AB5D0",
+    cloverName: "Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi",
+  },
+  {
+    site: "combo-1-pizza-bambino-2-pilons-frit-salade-et-sauce-frite-pepsi",
+    clover: "5DJ702E4C6GGE",
+    cloverName: "Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi",
+  },
+  {
+    site: "bol-choix-du-chef-salade-reguliere",
+    clover: "GC1HT080BVSXA",
+    cloverName: "Bol Choix du Chef — Salade régulière",
+  },
+  {
+    site: "bol-choix-du-chef-salade-grecque",
+    clover: "S4ER0SF250TRM",
+    cloverName: "Bol Choix du Chef — Salade grecque",
+  },
+  {
+    site: "bol-choix-du-chef-salade-cesar",
+    clover: "GK36S0FD949R4",
+    cloverName: "Bol Choix du Chef — Salade César",
+  },
+  {
+    site: "9-mcx-frites-2-sauces-2-salades-de-chou-3-pepsi-p-frits",
+    clover: "JE8906EWHC53T",
+    cloverName: "9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS)",
+  },
+  {
+    site: "6-mcx-frites-sauce-pepsi-croq-ou-ail",
+    clover: "PQTJ2AABECNZG",
+    cloverName: "6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+  },
+  {
+    site: "4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits",
+    clover: "5632F0AR37HG4",
+    cloverName: "4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+  },
+  {
+    site: "3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits",
+    clover: "1Z3Q6Z3XD36J8",
+    cloverName: "3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+  },
+  {
+    site: "25-mcx-frites-3-sauces-2-pepsi-croq-ou-ail",
+    clover: "GSD85QSS9EY66",
+    cloverName: "25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL)",
+  },
+  {
+    site: "15-mcx-frites-2-sauces-pepsi-croq-ou-ail",
+    clover: "EF46DMNY50B54",
+    cloverName: "15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL)",
+  },
+  {
+    site: "15-mcx-2-frites-3-sauces-2-salades-de-chou-4-pepsi-p-frits",
+    clover: "J7ANNVEQHJDKE",
+    cloverName: "15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS)",
+  },
+  {
+    site: "10-mcx-frites-sauce-pepsi-croq-ou-ail",
+    clover: "9M2JQR3HE1VD4",
+    cloverName: "10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+  },
+  {
+    site: "trio-6-burger-double-poulet-mozza-rondelles-d-oignon-breuvage",
+    clover: "1FWV6D7D22ZA8",
+    cloverName: "Trio #6 — Burger double poulet mozza + rondelles d’oignon + breuvage",
+  },
+  {
+    site: "trio-3-cheeseburger-double-rondelles-d-oignon-breuvage",
+    clover: "V04ZTAZFAJHER",
+    cloverName: "Trio #3 — Cheeseburger double + rondelles d’oignon + breuvage",
+  },
+  { site: "sous-marin-pepperoni-7", clover: "X2501K0GG3NEM", cloverName: "Sous-marin Pepperoni" },
+  { site: "sous-marin-shawarma-7", clover: "DMXXWSMB26250", cloverName: "Sous-marin Shawarma" },
+  {
+    site: "sous-marin-shish-taouk-7",
+    clover: "8QY1VZ96HGJKR",
+    cloverName: "Sous-marin Shish Taouk",
+  },
+  { site: "sous-marin-steak-7", clover: "81JCAM9M1V9QJ", cloverName: "Sous-marin Steak" },
+  { site: "sous-marin-poulet-7", clover: "0Z5KZ937VXPGW", cloverName: "Sous-marin Poulet" },
+  { site: "sous-marin-gyros-7", clover: "YVZKRHA5SZWCP", cloverName: "Sous-marin Gyros" },
+  { site: "sous-marin-tacos-7", clover: "9CJ0N85E1WPNY", cloverName: "Sous-marin Tacos" },
+  {
+    site: "sous-marin-vegetarienne-7",
+    clover: "Z2T5680QW33EA",
+    cloverName: "Sous-marin Végétarienne",
+  },
 ];

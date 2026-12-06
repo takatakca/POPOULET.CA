@@ -100,7 +100,7 @@ function dbFixture(
 beforeEach(() => {
   vi.clearAllMocks();
   vi.mocked(printWebOrders).mockReturnValue(true);
-  vi.mocked(siteBaseUrl).mockReturnValue("https://pppmtl.com");
+  vi.mocked(siteBaseUrl).mockReturnValue("https://popoulet.ca");
   vi.mocked(orderForPayment).mockResolvedValue({
     orderId: "CLOVER_ORDER1",
     title: "🌐 Site web · PPP-ABC12 · Marie",

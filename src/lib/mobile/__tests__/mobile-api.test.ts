@@ -12,24 +12,24 @@ const KEY = "k".repeat(40);
 const OTHER = "o".repeat(40);
 
 describe("MontrealHub app catalog", () => {
-  const catalog = mobileCatalog("https://pppmtl.com", { onlineOrdering: true, interac: false });
+  const catalog = mobileCatalog("https://popoulet.ca", { onlineOrdering: true, interac: false });
 
   it("lists the real menu with absolute photo links", () => {
     expect(catalog.items.length).toBeGreaterThan(100);
     for (const item of catalog.items) {
-      expect(item.image.startsWith("https://pppmtl.com/")).toBe(true);
+      if (item.image) expect(item.image.startsWith("https://popoulet.ca/")).toBe(true);
       expect(item.name.fr.length).toBeGreaterThan(0);
     }
     expect(catalog.categories.every((c) => c.count > 0)).toBe(true);
   });
 
-  it("shows every brand, PPP first, with rails pointing to menu items", () => {
-    expect(catalog.brands[0]?.id).toBe("ppp");
-    expect(catalog.brands.length).toBe(17);
+  it("shows the Po Poulet brand with rails pointing to menu items", () => {
+    expect(catalog.brands[0]?.id).toBe("popoulet");
+    expect(catalog.brands.length).toBe(1);
     const ids = new Set(catalog.items.map((i) => i.id));
     for (const brand of catalog.brands) {
       for (const rail of brand.rails) for (const id of rail.itemIds) expect(ids.has(id)).toBe(true);
-      if (brand.id !== "ppp") expect(brand.markSvg).toContain("<svg");
+      expect(brand.id).toBe("popoulet");
     }
   });
 
@@ -39,7 +39,7 @@ describe("MontrealHub app catalog", () => {
   });
 
   it("turns Interac off when online ordering is off", () => {
-    const off = mobileCatalog("https://pppmtl.com", { onlineOrdering: false, interac: true });
+    const off = mobileCatalog("https://popoulet.ca", { onlineOrdering: false, interac: true });
     expect(off.checkout.interac).toBe(false);
     expect(off.checkout.card).toBe(false);
   });
@@ -81,8 +81,8 @@ describe("MontrealHub app receipts", () => {
   });
 
   it("sends app payments back to the app page, never to the web receipt", () => {
-    const urls = appReturnUrls("https://pppmtl.com", "ord_abc12345");
-    expect(urls.success).toBe("https://pppmtl.com/app-return.html?order=ord_abc12345&paid=1");
+    const urls = appReturnUrls("https://popoulet.ca", "ord_abc12345");
+    expect(urls.success).toBe("https://popoulet.ca/app-return.html?order=ord_abc12345&paid=1");
     expect(urls.cancel).toContain("payment=cancelled");
   });
 });

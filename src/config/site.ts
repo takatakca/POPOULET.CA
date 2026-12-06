@@ -1,11 +1,11 @@
 import { currentOrigin } from "@/lib/brand/current";
 
-/** PPP's own address (the default brand). Other brands: `src/config/brands.ts`. */
-export const SITE_URL = "https://pppmtl.com";
+/** Po Poulet address (the default and only brand): `src/config/brands.ts`. */
+export const SITE_URL = "https://popoulet.ca";
 
 /**
  * Absolute URL on the site the visitor is on: the brand picked by the domain (`src/config/brands.ts`), e.g.
- * "/menu" -> "https://pppmtl.com/menu" on pppmtl.com, "https://ooeuf.ca/menu" on ooeuf.ca.
+ * "/menu" -> "https://popoulet.ca/menu" on popoulet.ca.
  */
 export function canonicalUrl(path: string): string {
   const origin = currentOrigin();

@@ -35,7 +35,7 @@ export function PPPLogo({
   withWordmark?: boolean;
 }) {
   const brand = useBrand();
-  const isPPP = brand.id === "ppp";
+  const isPPP = brand.id === "popoulet";
   return (
     <span className="flex items-center gap-2">
       {isPPP ? (

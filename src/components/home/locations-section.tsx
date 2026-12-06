@@ -90,28 +90,29 @@ export function LocationsSection() {
                 {store.neighborhood}
               </p>
             </div>
-            {googleProfile.rating != null && (
-              <a
-                href={store.google.reviewsUrl ?? externalPresence.discovery.google}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="shrink-0 border border-border px-3 py-2 text-right focus-ppp hover:border-primary"
-              >
-                <span className="block text-[0.55rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
-                  Google
-                </span>
-                <span className="mt-0.5 flex items-center gap-1 font-display text-2xl leading-none">
-                  {googleProfile.rating?.toFixed(1)}
-                  <Star className="h-4 w-4 fill-accent text-accent" />
-                </span>
-                <span className="block text-[0.6rem] uppercase tracking-widest text-muted-foreground">
-                  {googleProfile.reviewCount} {t("Google reviews", "avis Google")}
-                </span>
-                <span className="block text-[0.5rem] uppercase tracking-widest text-muted-foreground/60">
-                  {t("synced", "màj")} {googleProfile.lastSyncedAt}
-                </span>
-              </a>
-            )}
+            {googleProfile.rating != null &&
+              (store.google.reviewsUrl ?? externalPresence.discovery.google) && (
+                <a
+                  href={(store.google.reviewsUrl ?? externalPresence.discovery.google) as string}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="shrink-0 border border-border px-3 py-2 text-right focus-ppp hover:border-primary"
+                >
+                  <span className="block text-[0.55rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
+                    Google
+                  </span>
+                  <span className="mt-0.5 flex items-center gap-1 font-display text-2xl leading-none">
+                    {googleProfile.rating?.toFixed(1)}
+                    <Star className="h-4 w-4 fill-accent text-accent" />
+                  </span>
+                  <span className="block text-[0.6rem] uppercase tracking-widest text-muted-foreground">
+                    {googleProfile.reviewCount} {t("Google reviews", "avis Google")}
+                  </span>
+                  <span className="block text-[0.5rem] uppercase tracking-widest text-muted-foreground/60">
+                    {t("synced", "màj")} {googleProfile.lastSyncedAt}
+                  </span>
+                </a>
+              )}
           </div>
 
           <address className="mt-5 not-italic">

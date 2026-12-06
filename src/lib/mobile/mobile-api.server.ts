@@ -99,8 +99,8 @@ function brandView(brand: Brand, origin: string) {
     url: `https://${brand.domain}`,
     icon: brand.icon,
     // PPP keeps its own artwork; the other brands use their text-logo mark (the same SVG the website shows).
-    logo: brand.id === "ppp" ? abs(origin, "/brand/ppp-pizzeria-logo.png") : null,
-    markSvg: brand.id === "ppp" ? null : brandMarkSvg(brand),
+    logo: brand.id === "popoulet" ? abs(origin, "/brand/ppp-pizzeria-logo.png") : null,
+    markSvg: brand.id === "popoulet" ? null : brandMarkSvg(brand),
     colors: {
       primary: brand.primary || "#d61f1f",
       accent: brand.accent || "#ffc93c",
@@ -210,7 +210,7 @@ export function mobileCatalog(
     })),
     brands: [...BRANDS]
       .sort((a, b) =>
-        a.id === "ppp" ? -1 : b.id === "ppp" ? 1 : a.name.localeCompare(b.name, "fr"),
+        a.id === "popoulet" ? -1 : b.id === "popoulet" ? 1 : a.name.localeCompare(b.name, "fr"),
       )
       .map((b) => brandView(b, origin))
       .map((b) => ({
@@ -302,7 +302,7 @@ export function requestOrigin(request: Request): string {
     const proto = request.headers.get("x-forwarded-proto") ?? url.protocol.replace(":", "");
     return `${proto === "http" && !/^(localhost|127\.)/.test(host) ? "https" : proto}://${host}`;
   } catch {
-    return "https://pppmtl.com";
+    return "https://popoulet.ca";
   }
 }
 

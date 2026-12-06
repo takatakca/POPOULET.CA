@@ -1,4 +1,4 @@
--- Transactional PostgreSQL repository operations for PPPMTL (NOT APPLIED).
+-- Transactional PostgreSQL repository operations for POPOULET (NOT APPLIED).
 -- Use only from a trusted server with a verified tenant and a dedicated application role.
 -- Every call MUST occur inside a DB transaction after SET LOCAL ppp.tenant_id.
 -- The SQL does not authenticate customers or verify a Clover signature; those checks

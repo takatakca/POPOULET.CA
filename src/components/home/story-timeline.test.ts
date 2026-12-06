@@ -2,21 +2,12 @@ import { describe, expect, it } from "vitest";
 import { restaurantLocations } from "@/config/locations";
 import { buildStoryTimeline } from "./story-timeline";
 
-describe("PPP franchise story timeline", () => {
-  it("uses the same store statuses as the public locations registry", () => {
+describe("Po Poulet story timeline", () => {
+  it("shows the two Po Poulet kitchens with the registry's statuses", () => {
     const timeline = buildStoryTimeline(restaurantLocations);
-    expect(timeline.map(({ status }) => status)).toEqual([
-      "past",
-      "present",
-      "paused",
-      "present",
-      "next",
-      "next",
-    ]);
-    expect(timeline.find((entry) => entry.place.en === "Sainte-Catherine E")?.note.en).toBe(
-      "Temporarily closed",
-    );
-    expect(timeline.find((entry) => entry.place.en === "Saint-Léonard")?.note.en).toBe("Open now");
+    expect(timeline.map(({ place }) => place.en)).toEqual(["NDG", "Saint-Léonard"]);
+    expect(timeline.map(({ status }) => status)).toEqual(["present", "present"]);
+    expect(timeline.find((entry) => entry.place.en === "NDG")?.note.en).toBe("Open now");
   });
 
   it("reacts to future lifecycle changes without changing the page copy", () => {
@@ -25,14 +16,13 @@ describe("PPP franchise story timeline", () => {
         ? { ...entry, lifecycleStatus: "temporarily_closed" as const }
         : entry,
     );
-    const timeline = buildStoryTimeline(changed);
-    expect(timeline.find((entry) => entry.place.en === "Saint-Léonard")).toMatchObject({
+    expect(buildStoryTimeline(changed).find((e) => e.place.en === "Saint-Léonard")).toMatchObject({
       status: "paused",
       note: { en: "Temporarily closed", fr: "Fermé temporairement" },
     });
   });
 
   it("fails instead of silently inventing a milestone when location data is missing", () => {
-    expect(() => buildStoryTimeline([])).toThrow("Missing PPP story location");
+    expect(() => buildStoryTimeline([])).toThrow("Missing Po Poulet story location");
   });
 });

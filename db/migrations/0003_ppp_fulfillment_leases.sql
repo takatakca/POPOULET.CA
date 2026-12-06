@@ -1,4 +1,4 @@
--- PPPMTL durable fulfillment worker leasing (NOT APPLIED).
+-- POPOULET durable fulfillment worker leasing (NOT APPLIED).
 -- Requires 0001 + 0002. No live workers, printer, tenant credentials or pool are
 -- activated by this migration. Apply only to a reviewed, authorized database.
 BEGIN;

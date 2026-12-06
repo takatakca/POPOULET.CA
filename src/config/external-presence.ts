@@ -1,5 +1,5 @@
 /**
- * Single customer-facing registry of every external PPP destination.
+ * Single customer-facing registry of every external Po Poulet destination.
  *
  * Canonical business truth (address / phone / brand) lives in
  * `src/config/business.ts`. Nothing here may override it: marketplaces and
@@ -39,85 +39,56 @@ function clean(url: string) {
   }
 }
 
-export const orderingChannels: OrderingChannelConfig[] = [
-  {
-    id: "uber_eats",
-    name: "Uber Eats",
-    orderingUrl: clean(
-      "https://www.ubereats.com/ca/store/ppp-pizzeria-ndg/3Ek_uhIPUpylCMrvapJt6Q?srsltid=AfmBOoqNFJmEOTNhfhIsmjqGmN7LomjbmipFI7KLPdHpQRT-WlOUzqNN",
-    ),
-    supportUrl: "https://help.uber.com/ubereats",
-    trackingUrl: "https://www.ubereats.com/orders",
-    logo: "/brands/uber-eats.svg",
-    labelEn: "Order on Uber Eats",
-    labelFr: "Commander sur Uber Eats",
-  },
-  {
-    id: "doordash",
-    name: "DoorDash",
-    orderingUrl: clean(
-      "https://www.doordash.com/en-CA/store/ppp-pizzeria-montr%C3%A9al-28040070/112031546/?srsltid=AfmBOoqojNGmDjaRfibExpfxYCx1T7_LCVAKWw0zeN3oS9FAAFp9kIXm",
-    ),
-    supportUrl: "https://help.doordash.com/en-ca/consumers",
-    trackingUrl: "https://www.doordash.com/orders/",
-    logo: "/brands/doordash.svg",
-    labelEn: "Order on DoorDash",
-    labelFr: "Commander sur DoorDash",
-  },
-  {
-    id: "skip",
-    name: "SkipTheDishes",
-    orderingUrl: "https://www.skipthedishes.com/ppp-somerled",
-    supportUrl: "https://www.skipthedishes.com/contact-us",
-    trackingUrl: "https://www.skipthedishes.com/account/orders",
-    logo: "/brands/skip.svg",
-    labelEn: "Order on Skip",
-    labelFr: "Commander sur Skip",
-  },
-];
+/**
+ * Po Poulet marketplace storefronts: NONE confirmed yet (PP-03 in docs/BLOCAGES.md). The popoulet links (Uber Eats,
+ * DoorDash, Skip) belong to PPP and must never appear here. Add a channel only when Matt provides the store URL.
+ */
+export const orderingChannels: OrderingChannelConfig[] = [];
 
+/**
+ * Po Poulet external presence: every field is `null` until Matt confirms it. Never reuse PPP's accounts or pages
+ * (Facebook, Instagram, TikTok, X, Google, Birdeye, order.online...), and never invent one.
+ */
 export const externalPresence = {
   ordering: {
     direct: null as string | null,
-    uberEats: orderingChannels[0]!.orderingUrl,
-    doorDash: orderingChannels[1]!.orderingUrl,
-    skip: orderingChannels[2]!.orderingUrl,
+    uberEats: null as string | null,
+    doorDash: null as string | null,
+    skip: null as string | null,
   },
   social: {
-    facebook: clean("https://www.facebook.com/pppmtl.com1?mibextid=ZbWKwL"),
-    facebookNdg: "https://www.facebook.com/pppmtlndg/",
-    instagram: "https://www.instagram.com/ppp_pizzeria/",
-    tiktok: clean("https://www.tiktok.com/@ppp.montralnord?_t=8k3XdsH9KxZ&_r=1"),
-    x: clean("https://x.com/pppmtlnord?t=0ECqmxBgyFs-cuqJ2NcEtg&s=09"),
+    facebook: null as string | null,
+    /** Page NDG (id 110497128431808, fiche maître 2026-10-26). */
+    facebookNdg: "https://www.facebook.com/110497128431808" as string | null,
+    instagram: null as string | null,
+    /** @popouletmontreal, created 2026-10-26 (fiche maître). */
+    tiktok: "https://www.tiktok.com/@popouletmontreal" as string | null,
+    x: null as string | null,
   },
   discovery: {
-    google: "https://share.google/HFn24inA7Rv5e5KPP",
-    birdeye:
-      "https://reviews.birdeye.com/ppp-pizzeria-montreal-notre-dame-de-grace-178422350318628",
-    restoEnLigne:
-      "https://restoenligne.com/en/restaurants/home/ppp-pizzeria-montreal-notre-dame-de-grace",
+    /** Google Maps, NDG listing (fiche maître, balayage 2026-11-05). Saint-Léonard has no listing yet. */
+    google:
+      "https://www.google.com/maps/place/Po+Poulet+Montreal+(Notre+Dame+De+Grace)/@45.4706363,-73.6353467,17z" as
+        string | null,
+    birdeye: null as string | null,
+    restoEnLigne: null as string | null,
   },
-  /**
-   * Owner-supplied URLs that describe older Montréal-Nord / Hochelaga
-   * identities. Retained on purpose, never shown as NDG ordering or NDG truth.
-   */
+  /** Old PPP identities (Montréal-Nord / Hochelaga) are not Po Poulet's: none kept. */
   legacy: {
-    yelpMontrealNord: "https://www.yelp.ca/biz/ppp-mtl-montr%C3%A9al",
-    trustindexMontrealNord: "https://www.trustindex.io/reviews/pppmtl.com",
-    tripadvisorLegacy:
-      "https://www.tripadvisor.com/Restaurant_Review-g155032-d27418420-Reviews-PPP_PIZZERIA_Montreal-Montreal_Quebec.html",
-    tooGoodToGoMontrealNord:
-      "https://www.toogoodtogo.com/fr-ca/find/montreal/ppppizzeriamontrealnord/other/75sacsurprise-143507182468351041",
-    orderOnlineHochelaga: "https://order.online/store/ppp-pizzeria-hochelaga-33598081",
-    setmoreMontrealNord: "https://pppmtl.setmore.com/",
+    yelpMontrealNord: null as string | null,
+    trustindexMontrealNord: null as string | null,
+    tripadvisorLegacy: null as string | null,
+    tooGoodToGoMontrealNord: null as string | null,
+    orderOnlineHochelaga: null as string | null,
+    setmoreMontrealNord: null as string | null,
   },
-} as const;
+};
 
-/** Brand social profiles safe to publish in NDG structured data. */
-export const currentBrandSameAs = [
+/** Brand social profiles safe to publish in structured data (confirmed ones only). */
+export const currentBrandSameAs: string[] = [
   externalPresence.social.facebook,
   externalPresence.social.facebookNdg,
   externalPresence.social.instagram,
   externalPresence.social.tiktok,
   externalPresence.social.x,
-];
+].filter((u): u is string => !!u);
