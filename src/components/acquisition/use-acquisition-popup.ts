@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { usePPP } from "@/context/ppp-store";
+import { useCustomerSession } from "@/lib/customer/session";
 import { backendEnabled } from "@/lib/customer/repositories";
 
 const DISMISSED_KEY = "ppp.welcome.dismissed.v1";
@@ -12,6 +13,8 @@ const SUPPRESSED = [
   "/account/sign-in",
   "/account/sign-up",
   "/account/forgot-password",
+  "/checkout",
+  "/orders",
   "/dev",
   "/admin",
 ];
@@ -43,6 +46,7 @@ function isReturningVisitor() {
 
 export function useAcquisitionPopup() {
   const { searchOpen, locationSheetOpen, orderSheetOpen, cartOpen } = usePPP();
+  const { status } = useCustomerSession();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [open, setOpen] = useState(false);
   const [navCount, setNavCount] = useState(0);
@@ -54,6 +58,7 @@ export function useAcquisitionPopup() {
 
   const blocked =
     !backendEnabled ||
+    status !== "signed_out" ||
     isSuppressed(pathname) ||
     searchOpen ||
     locationSheetOpen ||
