@@ -3,7 +3,7 @@ import { useRef } from "react";
 import { Minus, Phone, Plus, ShoppingBag, Trash2, X } from "lucide-react";
 import { usePPP, useSelectedLocation } from "@/context/ppp-store";
 import { menuRepository } from "@/lib/menu-repository";
-import { cartTotals, selectionLabels } from "@/lib/cart";
+import { cartTotals, channelUnitPrice, selectionLabels } from "@/lib/cart";
 import { marketplaceChannels } from "@/lib/channels";
 import { track } from "@/lib/analytics";
 import { useDialogKeyboard } from "@/lib/use-dialog-keyboard";
@@ -18,7 +18,7 @@ export function CartPanel() {
     usePPP();
   const navigate = useNavigate();
   const location = useSelectedLocation();
-  const totals = cartTotals(cart);
+  const totals = cartTotals(cart, mode);
   const marketplaces = marketplaceChannels(location, mode).filter((c) => c.href);
   const dialogRef = useRef<HTMLElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -72,6 +72,7 @@ export function CartPanel() {
               {cart.map((line, i) => {
                 const item = menuRepository.getItem(line.itemId);
                 const name = item ? (lang === "fr" ? item.nameFr : item.nameEn) : line.itemId;
+                const channelPrice = channelUnitPrice(line, mode);
                 const options = selectionLabels(item, line.selections ?? {}, lang === "fr");
                 return (
                   <li
@@ -94,9 +95,9 @@ export function CartPanel() {
                         )}
                       </div>
                       <span className="shrink-0 font-display text-lg leading-none text-accent">
-                        {line.unitPrice === null
+                        {channelPrice === null
                           ? t("See price", "Voir le prix")
-                          : `$${(line.unitPrice * line.quantity).toFixed(2)}`}
+                          : `$${(channelPrice * line.quantity).toFixed(2)}`}
                       </span>
                     </div>
                     <div className="mt-3 flex items-center gap-2">
