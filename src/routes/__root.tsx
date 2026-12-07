@@ -213,6 +213,9 @@ function RootComponent() {
             <PrivacyControls />
             {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
             <Outlet />
+            <div className="mx-auto flex max-w-5xl justify-end px-4 pb-24 pt-3 sm:pb-6">
+              <HelpLink />
+            </div>
             {/* Po Poulet's own sign-up offer: only on Po Poulet's domain. */}
             {(brandId ?? "popoulet") === "popoulet" && <AcquisitionPopup />}
           </CustomerSessionProvider>
@@ -269,4 +272,9 @@ function PrivacyControls() {
       {choice === "unavailable" && <p role="status">{t("Analytics disabled; preferences could not be saved.", "Statistiques désactivées ; préférences non enregistrées.", "Estadísticas desactivadas; preferencias no guardadas.")}</p>}
     </section>
   );
+}
+
+function HelpLink() {
+  const { t } = usePPP();
+  return <Link to="/help" className="rounded-full border px-4 py-2 text-sm focus-ppp">{t("Help", "Aide", "Ayuda")}</Link>;
 }
