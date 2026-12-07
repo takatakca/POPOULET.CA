@@ -40,6 +40,12 @@ export type PPPEvent =
   | "reorder_added";
 
 export function track(event: PPPEvent, payload: Record<string, unknown> = {}) {
+  if (typeof window === "undefined") return;
+  try {
+    if (window.localStorage.getItem("popoulet.analytics.consent.v1") !== "granted") return;
+  } catch {
+    return;
+  }
   if (import.meta.env.DEV) {
     console.debug("[ppp:event]", event, payload);
   }
