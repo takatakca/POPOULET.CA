@@ -1,3 +1,4 @@
+2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | active | privacy/mobile follow-up | CI 287 passed; inspect popup and help
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | panier/checkout/serveur 7bb4d301..48d517ce, tests c9664913 | exécuter tests/build, vérifier rapprochement, Excel et Drive
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | prix serveur Clover 8c60a4b5 et 4fe21aee | aligner panier, tests, Excel v3, pas de LIVE
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | ES privacy 651e5e22; popup 9c62ff52 | aligner prix UI/serveur/Clover et corriger Excel; voir AGENT_HANDOFF
