@@ -33,7 +33,7 @@ import {
   type CustomerSessionView,
 } from "@/lib/security/takatak-auth.functions";
 import { getInteracOption } from "@/lib/payments/interac.functions";
-import { cartTotals, selectionLabels } from "@/lib/cart";
+import { cartTotals, channelUnitPrice, selectionLabels } from "@/lib/cart";
 import { menuRepository } from "@/lib/menu-repository";
 import {
   DELIVERY_FEE_CENTS,
@@ -124,7 +124,7 @@ function CheckoutPage() {
   const delivery = mode === "delivery";
   const deliveryOpen = websiteDeliveryAt(location?.id);
   const area = deliveryAreaStatus(address);
-  const subtotalCents = Math.round(cartTotals(cart).knownSubtotal * 100);
+  const subtotalCents = Math.round(cartTotals(cart, mode).knownSubtotal * 100);
   const totals = checkoutTotals({
     subtotal: subtotalCents,
     deliveryFee: delivery ? DELIVERY_FEE_CENTS : 0,
@@ -359,7 +359,7 @@ function CheckoutPage() {
           name: item ? (lang === "fr" ? item.nameFr : item.nameEn) : line.itemId,
           options: selectionLabels(item, line.selections ?? {}, lang === "fr"),
           instructions: line.instructions ?? "",
-          price: line.unitPrice === null ? null : line.unitPrice * line.quantity,
+          price: channelUnitPrice(line, mode) === null ? null : channelUnitPrice(line, mode)! * line.quantity,
         };
       }),
     [cart, lang],
@@ -708,7 +708,7 @@ function CheckoutPage() {
               lines={lines}
               totals={totals}
               delivery={delivery}
-              hasUnpriced={cart.some((l) => l.unitPrice === null)}
+              hasUnpriced={cart.some((l) => channelUnitPrice(l, mode) === null)}
             >
               {placeButton()}
               {orderNumber && (
