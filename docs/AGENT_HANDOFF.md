@@ -18,3 +18,6 @@
 
 ## Reprise 04:42 — 2026-12-07 — ChatGPT
 - 8c60a4b5 : priceCloverCart accepte un canal, applique priceFor au prix de base en cents et garde options fixes. 4fe21aee : devis, Hosted Checkout et Interac passent delivery/pickup. Non testé, non déployé. Ne pas activer paiement avant alignement panier, affichage, prix initiaux et rapprochement. Excel v3 et 22 articles toujours ouverts. Hochelaga non publié ; aucune clé LIVE ni transaction. Tous les autres gates précédents restent ouverts.
+
+## Reprise 05:05 — ChatGPT
+- 7bb4d301, fa1ca198, 7bebb0e2, 48d517ce : panier et checkout affichent prix par canal, prix initial serveur aligné. Tests de règles ajoutés, non exécutés. Vérifier autres consommateurs cartTotals/formatPrice, éventuels cycles imports, rapprochement et tests existants avant activation. Excel v3, 22 articles, autres gates et Drive restent ouverts. Aucun LIVE ni fusion.
