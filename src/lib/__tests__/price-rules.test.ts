@@ -16,6 +16,13 @@ describe("price rules (catalogue v3 + Matt)", () => {
     expect(priceWithSupplement(10, "store", "duo")).toBe(12.5);
   });
 
+  it("keeps fixed supplements across both web channels", () => {
+    expect(priceWithSupplement(14.99, "pickup", "duo")).toBe(19.74);
+    expect(priceWithSupplement(14.99, "delivery", "duo")).toBe(20.49);
+    expect(priceWithSupplement(14.99, "pickup", "trio")).toBe(22.24);
+    expect(priceWithSupplement(14.99, "delivery", "combo")).toBe(24.99);
+  });
+
   it("keeps the 198 v3 sheets, the poster price, and the word « breuvage »", () => {
     expect(generatedItems).toHaveLength(198);
     expect(generatedItems.every((i) => i.price === i.posterPrice)).toBe(true);
