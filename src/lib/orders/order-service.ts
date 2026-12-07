@@ -21,6 +21,7 @@ import type { IntegrationProviderId } from "@/lib/integration/core/contracts";
 import { logIntegrationEvent } from "@/lib/integration/core/logging";
 import { cloverCheckoutConfigured } from "@/lib/integration/providers/clover/config.server";
 import { DELIVERY_FEE_CENTS, deliversTo, postalCodeOf, websiteDeliveryAt } from "@/config/delivery";
+import { priceFor } from "@/lib/price-rules";
 import { isValidTip } from "@/lib/pricing";
 import { interacRequestsEnabled } from "@/lib/payments/interac-config.server";
 import { durableOrderStoreConfigured } from "./database.server";
@@ -169,7 +170,7 @@ function buildItems(request: CheckoutRequest): {
       providerProductId: item.cloverItemId ?? null,
       name: item.nameEn,
       quantity: line.quantity,
-      unitPrice: toCents(item.price),
+      unitPrice: toCents(item.price === null ? null : priceFor(item.price, request.orderType === "DELIVERY" ? "delivery" : "pickup")),
       modifiers,
       notes: (line.notes ?? "").slice(0, 240),
     });
