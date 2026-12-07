@@ -13,6 +13,7 @@
  */
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { checkSelections, chosenOptions, type LineSelections } from "@/lib/modifiers";
+import { priceFor, type PriceChannel } from "@/lib/price-rules";
 import type { CloverTaxRate } from "@/lib/pricing";
 import type { CloverInventory } from "./catalog";
 import { siteGroupsFor } from "./site-groups";
@@ -57,6 +58,7 @@ export function priceCloverCart(
   lines: CheckoutLineInput[],
   inventory: CloverInventory,
   slotFor: (siteItemId: string) => string | undefined,
+  channel: PriceChannel = "store",
 ): CloverPriceResult {
   if (!lines.length) return { ok: false, code: "empty_cart", detail: "no lines" };
   const items = new Map(inventory.items.map((i) => [i.id, i]));
@@ -88,13 +90,14 @@ export function priceCloverCart(
         return { groupId: group.id, slug: c.id, name: m?.name ?? c.labelFr, price: m?.price ?? 0 };
       }),
     );
-    const unitPrice = item.price + options.reduce((s, o) => s + o.price, 0);
+    const basePrice = Math.round(priceFor(item.price / 100, channel) * 100);
+    const unitPrice = basePrice + options.reduce((s, o) => s + o.price, 0);
     priced.push({
       siteItemId: line.siteItemId,
       cloverItemId: item.id,
       name: item.name,
       quantity,
-      basePrice: item.price,
+      basePrice,
       unitPrice,
       options,
       notes: (line.notes ?? "").trim().slice(0, 200),
