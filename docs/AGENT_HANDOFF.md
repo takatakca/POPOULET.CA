@@ -11,3 +11,7 @@
 - Vérification textuelle : zéro occurrence boisson(s) dans data/menu.json, src/data/catalog.generated.ts, src/data/clover/inventory.snapshot.json, src/i18n/fr.ts. Excel Clover v3 Drive reste à corriger en conservant format et identifiants.
 - Prix 1,20 livraison / 1,15 ramassage web confirmés par Matt ; intégration serveur et client à faire sans divergence Clover. GA4 absent du module analytics lu ; consentement à implémenter. Pop-up hook ne vérifie pas explicitement le compte inscrit ; à corriger. Rabais non confirmé.
 - Restent : photos/logo réels, langues et mobile, droits confidentialité et espagnol, antifraude, SMTP, PostgreSQL LIVE, 22 articles Clover, concurrent, commandes/paiements, déploiement. Cibles Coolify PPP héritées à ne pas utiliser pour Po Poulet. Aucun paiement ni courriel final envoyé. Ne pas déclarer terminé.
+
+## Suite — ChatGPT, 2026-12-07
+- 651e5e22 : politique espagnole ajoutée avec Pierre Lévesque et contact pour droits. 9c62ff52 : pop-up bloqué si session non signed_out et sur checkout/orders. Pas de build ni preuve LIVE ; reconnaissance après déconnexion non résolue.
+- Audit paiement : priceCloverCart dans providers/clover/checkout.ts additionne prix Clover et options ; buildHostedCheckoutRequest transmet unitPrice. order-service.ts construit aussi un prix initial. Il faut harmoniser UI, prix serveur, Interac et rapprochement avant activation ; ne pas modifier seulement le total. Excel v3 et 22 articles restent ouverts. Aucun secret ni transaction. Hochelaga non publié. Pas de fusion/déploiement ni courriel final.
