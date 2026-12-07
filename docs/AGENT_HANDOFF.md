@@ -5,3 +5,9 @@
 - Non vérifié : Clover LIVE, PostgreSQL, déploiement, logo/photos réels, livraison, alerte fraude, GA4.
 - Prochaine action exacte : réponses de Matt (docs/BLOCAGES.md PP-12, PP-14, PP-15), puis l'analyse concurrentielle et l'alerte fraude (docs/TASK_QUEUE.md).
 - Règles : bun seulement ; pas de force push ; ne jamais éditer src/routeTree.gen.ts ; aucun secret ; aucun déploiement ni envoi externe sans « oui » de Matt.
+
+## Reprise 2026-12-07 — ChatGPT
+- WORKLOG reprise commit 3381fddd ; politique FR/EN nomme Pierre Lévesque, commit 9cc6fd347. Non déployé.
+- Vérification textuelle : zéro occurrence boisson(s) dans data/menu.json, src/data/catalog.generated.ts, src/data/clover/inventory.snapshot.json, src/i18n/fr.ts. Excel Clover v3 Drive reste à corriger en conservant format et identifiants.
+- Prix 1,20 livraison / 1,15 ramassage web confirmés par Matt ; intégration serveur et client à faire sans divergence Clover. GA4 absent du module analytics lu ; consentement à implémenter. Pop-up hook ne vérifie pas explicitement le compte inscrit ; à corriger. Rabais non confirmé.
+- Restent : photos/logo réels, langues et mobile, droits confidentialité et espagnol, antifraude, SMTP, PostgreSQL LIVE, 22 articles Clover, concurrent, commandes/paiements, déploiement. Cibles Coolify PPP héritées à ne pas utiliser pour Po Poulet. Aucun paiement ni courriel final envoyé. Ne pas déclarer terminé.
