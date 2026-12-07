@@ -15,3 +15,6 @@
 ## Suite — ChatGPT, 2026-12-07
 - 651e5e22 : politique espagnole ajoutée avec Pierre Lévesque et contact pour droits. 9c62ff52 : pop-up bloqué si session non signed_out et sur checkout/orders. Pas de build ni preuve LIVE ; reconnaissance après déconnexion non résolue.
 - Audit paiement : priceCloverCart dans providers/clover/checkout.ts additionne prix Clover et options ; buildHostedCheckoutRequest transmet unitPrice. order-service.ts construit aussi un prix initial. Il faut harmoniser UI, prix serveur, Interac et rapprochement avant activation ; ne pas modifier seulement le total. Excel v3 et 22 articles restent ouverts. Aucun secret ni transaction. Hochelaga non publié. Pas de fusion/déploiement ni courriel final.
+
+## Reprise 04:42 — 2026-12-07 — ChatGPT
+- 8c60a4b5 : priceCloverCart accepte un canal, applique priceFor au prix de base en cents et garde options fixes. 4fe21aee : devis, Hosted Checkout et Interac passent delivery/pickup. Non testé, non déployé. Ne pas activer paiement avant alignement panier, affichage, prix initiaux et rapprochement. Excel v3 et 22 articles toujours ouverts. Hochelaga non publié ; aucune clé LIVE ni transaction. Tous les autres gates précédents restent ouverts.
