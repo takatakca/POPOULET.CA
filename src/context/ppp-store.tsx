@@ -145,6 +145,8 @@ export function PPPProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     try {
+      const browserLang = navigator.languages.map((tag) => tag.toLowerCase().split("-")[0]).find(isLang);
+      if (browserLang) setState((s) => ({ ...s, lang: browserLang }));
       const raw = window.localStorage.getItem(KEY);
       if (raw) {
         const stored = JSON.parse(raw) as Partial<Persisted>;
@@ -184,7 +186,7 @@ export function PPPProvider({ children }: { children: ReactNode }) {
             /* storage unavailable */
           }
         }
-        setState((s) => ({ ...s, ...stored }));
+        setState((s) => ({ ...s, ...stored, lang: stored.preferredLanguage ?? browserLang ?? s.lang }));
       }
     } catch {
       /* ignore unreadable storage */
