@@ -1,2 +1,3 @@
+2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | ES privacy 651e5e22; popup 9c62ff52 | aligner prix UI/serveur/Clover et corriger Excel; voir AGENT_HANDOFF
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | blocked: finalisation non vérifiée | politique FR/EN Pierre Lévesque 9cc6fd347, catalogue site sans boisson | Excel v3, paiement, consentement et autres gates dans AGENT_HANDOFF
 2026-12-06 | Taktak (Claude) | taktak/site-v1 → PR #2 | active (draft) | clone pppmtl rebrandé Po Poulet, commit aef7a76 | analyse concurrent, alerte fraude, réponses de Matt (BLOCAGES PP-12..18)
