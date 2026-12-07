@@ -1,3 +1,5 @@
+import { priceFor } from "@/lib/price-rules";
+import { menuRepository } from "@/lib/menu-repository";
 import type { MenuItem, OrderMode } from "@/data/menu";
 import {
   checkSelections,
@@ -156,14 +158,22 @@ export function selectionLabels(item: MenuItem | null, selections: LineSelection
  * Totals are derived only from published prices. Taxes are added on Clover's payment page; the site never shows
  * a number it cannot justify.
  */
-export function cartTotals(lines: CartLine[]): CartTotals {
+export function channelUnitPrice(line: CartLine, mode?: OrderMode): number | null {
+  if (!mode || line.unitPrice === null) return line.unitPrice;
+  const item = menuRepository.getItem(line.itemId);
+  if (!item || item.price === null) return null;
+  return Math.round((priceFor(item.price, mode) + optionsTotal(item.modifierGroups ?? [], line.selections)) * 100) / 100;
+}
+
+export function cartTotals(lines: CartLine[], mode?: OrderMode): CartTotals {
   let knownSubtotal = 0;
   let unpricedLines = 0;
   let itemCount = 0;
   for (const line of lines) {
     itemCount += line.quantity;
-    if (line.unitPrice === null) unpricedLines += 1;
-    else knownSubtotal += line.unitPrice * line.quantity;
+    const price = channelUnitPrice(line, mode);
+    if (price === null) unpricedLines += 1;
+    else knownSubtotal += price * line.quantity;
   }
   return { knownSubtotal, unpricedLines, itemCount };
 }
