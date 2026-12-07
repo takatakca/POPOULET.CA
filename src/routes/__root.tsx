@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -275,6 +276,9 @@ function PrivacyControls() {
 }
 
 function HelpLink() {
-  const { t } = usePPP();
-  return <Link to="/help" className="rounded-full border px-4 py-2 text-sm focus-ppp">{t("Help", "Aide", "Ayuda")}</Link>;
+  const { t, cartOpen, orderSheetOpen, searchOpen, locationSheetOpen } = usePPP();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const safe = pathname === "/" || pathname === "/about" || pathname === "/faq";
+  const floating = safe && !cartOpen && !orderSheetOpen && !searchOpen && !locationSheetOpen;
+  return <Link to="/help" className={`rounded-full border bg-background px-4 py-2 text-sm focus-ppp ${floating ? "lg:fixed lg:bottom-5 lg:right-5 lg:z-30 lg:shadow-md" : ""}`}>{t("Help", "Aide", "Ayuda")}</Link>;
 }
