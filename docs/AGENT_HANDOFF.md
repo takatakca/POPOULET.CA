@@ -21,3 +21,7 @@
 
 ## Reprise 05:05 — ChatGPT
 - 7bb4d301, fa1ca198, 7bebb0e2, 48d517ce : panier et checkout affichent prix par canal, prix initial serveur aligné. Tests de règles ajoutés, non exécutés. Vérifier autres consommateurs cartTotals/formatPrice, éventuels cycles imports, rapprochement et tests existants avant activation. Excel v3, 22 articles, autres gates et Drive restent ouverts. Aucun LIVE ni fusion.
+
+
+## Reprise 14:36
+Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success, 287 tests, 14 ignorés, build OK (preuve rotation 14h17). PR #2 tête bdbaac0c confirmée, aucun run push/pull_request retourné pour ce SHA. Correctif aide 2bee4a38 : flottante desktop uniquement sur accueil/about/faq sans panneau ouvert, mobile dans le flux pour préserver dock commandes ; pas de recette mobile, directive flottante mobile non satisfaite. Droits Loi 25, consentement navigateur et tests popup restent ouverts. DoorDash NDG 27982486 bloqué, aucun tarif LIVE certifié. Aucun prix, déploiement ou courriel.
