@@ -9,10 +9,58 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: popoulet_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d popoulet_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      PPP_TEST_DATABASE_URL: postgres://ppp_app:ppp_ci_password@127.0.0.1:5432/popoulet_test
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - run: bun install --frozen-lockfile
+      - name: Wait for PostgreSQL
+        run: |
+          for attempt in {1..30}; do
+            pg_isready -h 127.0.0.1 -U postgres -d popoulet_test && break
+            sleep 2
+          done
+      - name: Apply PostgreSQL migrations and provision least-privilege role
+        env:
+          PGPASSWORD: postgres
+        run: |
+          set -euo pipefail
+          psql "postgres://postgres:postgres@127.0.0.1:5432/popoulet_test" -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE ROLE ppp_app LOGIN PASSWORD 'ppp_ci_password' NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOREPLICATION NOBYPASSRLS;
+          SQL
+          for migration in db/migrations/0001_ppp_orders.sql db/migrations/0002_ppp_atomic_payments.sql db/migrations/0003_ppp_fulfillment_leases.sql db/migrations/0004_ppp_integration_tokens.sql; do
+            psql "postgres://postgres:postgres@127.0.0.1:5432/popoulet_test" -v ON_ERROR_STOP=1 -f "$migration"
+          done
+          psql "postgres://postgres:postgres@127.0.0.1:5432/popoulet_test" -v ON_ERROR_STOP=1 <<'SQL'
+          GRANT USAGE ON SCHEMA ppp TO ppp_app;
+          GRANT SELECT, INSERT, UPDATE ON ALL TABLES IN SCHEMA ppp TO ppp_app;
+          GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA ppp TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.create_order_once(text,text,text,text,jsonb,text) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.record_verified_clover_payment(text,text,text,text,text) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.claim_due_fulfillment(integer,integer) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.finish_fulfillment(bigint,uuid,boolean,boolean,text,boolean) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.quarantine_expired_prints() TO ppp_app;
+          SQL
       - run: bun run typecheck
       - run: bun run test
+      - name: Run durable-order integration tests against PostgreSQL
+        run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts
       - run: bun run build
