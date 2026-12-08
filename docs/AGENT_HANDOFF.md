@@ -38,3 +38,11 @@ Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success,
 - Bloqueurs Matt/externe : clés Clover LIVE dans Coolify + feu vert recette ; cible Coolify Po Poulet réelle ; logo/photos officiels ; liens DoorDash/Uber Eats vérifiés ; 22 articles à ajouter dans Clover ; zones/frais livraison ; snippet fraude officiel Po Poulet ; décision GA4 oui/non ; éventuelle rétention et droits Loi 25 via contrat master ; tests navigateur mobile et restauration PostgreSQL réelle.
 - Analyse concurrentielle terminée : `docs/CONCURRENT_JACK-LE-COQ-2026-12-08.md`.
 - Prochaine action : certifier le run exact #35 ; corriger ses échecs s'il y en a ; ensuite traiter uniquement les éléments techniques indépendants des décisions de Matt. Ne pas envoyer « TERMINÉ » tant que les gates LIVE et owner restent ouverts.
+
+
+## Dernier relevé de tête — 2026-12-08
+- HEAD PR #2 : 53773476f573061f5c9d7dea2d6ff36831d17603 (dernier commit de passation/worklog), branche taktak/site-v1, PR toujours DRAFT et non fusionnée.
+- CI exacte push : run 48009756322 (#38) QUEUED ; CI exacte pull_request : run 48009767448 (#39) QUEUED. Aucun résultat pour ce HEAD au moment du relevé. Ne pas réutiliser la réussite de a2279cd4 comme preuve du nouveau HEAD.
+- Dernier code fonctionnel commit : a7d64db5 (descriptions SEO ramassage seulement) ; tests de confidentialité ajoutés en 8541c671 ; documentation et passation ensuite.
+- Vérification TAKATAK V1 main 5aadf092957d6aacc59284afadabccea9286b338 : il existe une page /data-deletion, mais aucune API de demande d'accès/rectification/suppression ni endpoint public dédié n'a été trouvé dans src/app/api. Le portail automatisé doit donc rester déclaré non disponible ; ne pas persister une seconde identité ni détourner /api/public/website-requests.
+- Les politiques publiques corrigées restent un guide de contact manuel, pas une preuve de traitement opérationnel ni une validation juridique.
