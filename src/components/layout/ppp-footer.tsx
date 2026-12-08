@@ -116,21 +116,13 @@ function PPPOwnFooter() {
               </Link>
             )}
 
-            <form
-              className="mt-6 flex max-w-sm border border-border"
-              onSubmit={(e) => e.preventDefault()}
-            >
-              <input
-                type="email"
-                required
-                placeholder={t("Get our offers", "Recevez nos offres", "Recibe nuestras ofertas")}
-                aria-label={t("Email address", "Adresse courriel", "Correo electrónico")}
-                className="w-full bg-secondary px-3 py-3 text-sm outline-none placeholder:text-muted-foreground"
-              />
-              <button className="bg-primary px-5 text-xs font-bold uppercase tracking-widest text-primary-foreground focus-ppp">
-                {t("Subscribe", "S'abonner", "Suscribirse")}
-              </button>
-            </form>
+            <p className="mt-6 max-w-sm text-sm text-muted-foreground">
+              {t(
+                "Offer emails are not active yet. We will ask for your separate consent before sending marketing messages.",
+                "Les courriels d’offres ne sont pas encore actifs. Nous demanderons votre consentement distinct avant tout message marketing.",
+                "Los correos de ofertas aún no están activos. Pediremos su consentimiento por separado antes de enviar mensajes comerciales.",
+              )}
+            </p>
 
             <ul className="mt-6 flex flex-wrap gap-2">
               {pppSocials
@@ -279,7 +271,15 @@ function PPPOwnFooter() {
         <div className="mt-4 flex justify-start">
           <LanguageSwitcher variant="compact" />
         </div>
-        <p className="border-t border-border py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
+        <nav aria-label={t("Legal information", "Renseignements juridiques", "Información legal")} className="flex flex-wrap gap-x-5 gap-y-2 border-t border-border pt-5 text-sm text-muted-foreground">
+          <a href="/privacy.html" className="underline underline-offset-4 hover:text-foreground focus-ppp">
+            {t("Privacy policy", "Politique de confidentialité", "Política de privacidad")}
+          </a>
+          <a href="/data-deletion.html" className="underline underline-offset-4 hover:text-foreground focus-ppp">
+            {t("Privacy requests and data deletion", "Demandes relatives aux renseignements et suppression", "Solicitudes de privacidad y eliminación de datos")}
+          </a>
+        </nav>
+        <p className="py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
           © {new Date().getFullYear()} {pppBusiness.displayName}
         </p>
       </div>
