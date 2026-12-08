@@ -8,7 +8,7 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -212,7 +212,6 @@ function RootComponent() {
         <PPPProvider>
           <CustomerSessionProvider>
             <HtmlLangSync />
-            <PrivacyControls />
             {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
             <Outlet />
             {(brandId ?? "popoulet") === "popoulet" && <FloatingHelpBubble />}
@@ -249,32 +248,6 @@ function HtmlLangSync() {
   }, [lang]);
 
   return null;
-}
-
-/** Optional analytics stays disabled until a visitor explicitly opts in. */
-function PrivacyControls() {
-  const { t } = usePPP();
-  const [choice, setChoice] = useState<string | null>(null);
-  useEffect(() => {
-    try { setChoice(window.localStorage.getItem("popoulet.analytics.consent.v1") ?? "unset"); }
-    catch { setChoice("unavailable"); }
-  }, []);
-  function choose(value: string) {
-    try {
-      window.localStorage.setItem("popoulet.analytics.consent.v1", value);
-      setChoice(value);
-    } catch { setChoice("unavailable"); }
-  }
-  return (
-    <section className="mx-auto max-w-5xl p-4 text-sm" aria-label={t("Privacy preferences", "Préférences de confidentialité", "Preferencias de privacidad")}>
-      <p>{t("Optional analytics measure site usage. You can refuse or withdraw at any time.", "Les statistiques facultatives mesurent l’utilisation du site. Vous pouvez refuser ou retirer votre consentement à tout moment.", "Las estadísticas opcionales miden el uso del sitio. Puede rechazar o retirar su consentimiento en cualquier momento.")}</p>
-      <div className="flex flex-wrap gap-3 py-2">
-        <button type="button" className="border px-3 py-2" aria-pressed={choice === "granted"} onClick={() => choose("granted")}>{t("Accept analytics", "Accepter les statistiques", "Aceptar estadísticas")}</button>
-        <button type="button" className="border px-3 py-2" aria-pressed={choice === "denied"} onClick={() => choose("denied")}>{t("Refuse / withdraw", "Refuser / retirer", "Rechazar / retirar")}</button>
-      </div>
-      {choice === "unavailable" && <p role="status">{t("Analytics disabled; preferences could not be saved.", "Statistiques désactivées ; préférences non enregistrées.", "Estadísticas desactivadas; preferencias no guardadas.")}</p>}
-    </section>
-  );
 }
 
 function HelpLink() {
