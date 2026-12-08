@@ -46,3 +46,12 @@ Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success,
 - Dernier code fonctionnel commit : a7d64db5 (descriptions SEO ramassage seulement) ; tests de confidentialité ajoutés en 8541c671 ; documentation et passation ensuite.
 - Vérification TAKATAK V1 main 5aadf092957d6aacc59284afadabccea9286b338 : il existe une page /data-deletion, mais aucune API de demande d'accès/rectification/suppression ni endpoint public dédié n'a été trouvé dans src/app/api. Le portail automatisé doit donc rester déclaré non disponible ; ne pas persister une seconde identité ni détourner /api/public/website-requests.
 - Les politiques publiques corrigées restent un guide de contact manuel, pas une preuve de traitement opérationnel ni une validation juridique.
+
+
+## Snapshot final de cette rotation — 2026-12-08
+- Dernier HEAD avant ce commit documentaire : 60a3e618116ad3024fb94e2a3b83ec91aa5f7f23 ; PR #2 DRAFT, non fusionnée.
+- Dernier HEAD de code à valider : a7d64db5f107a0a8d76cc0bcfb8945fd91986aa1. Les modifications code privacy/footer/test ont été ajoutées avant ce commit ; le commit courant et celui-ci sont de la documentation.
+- CI exacte de la tête pré-doc : push run 48009996334 (#40) QUEUED ; pull_request run 48010004270 (#41) QUEUED. Les précédentes exécutions ont également été mises en file d'attente. Résultat exact du nouveau code non disponible à la fin de la rotation.
+- Le HEAD a2279cd4 demeure le dernier HEAD avec CI complète explicitement réussie (301 tests, typecheck/build, 14 tests PostgreSQL réels, migrations temporaires). Ne pas attribuer cette preuve à a7d64db5.
+- TAKATAK V1 main 5aadf092957d6aacc59284afadabccea9286b338 : page data-deletion informative seulement, aucune API master de droits trouvée. Droits automatisés non faits.
+- État global : NON TERMINÉ. Aucun merge, déploiement, paiement LIVE, envoi externe ni courriel TERMINÉ.
