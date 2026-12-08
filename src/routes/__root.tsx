@@ -15,6 +15,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { PPPProvider, usePPP } from "../context/ppp-store";
 import { CustomerSessionProvider } from "../lib/customer/session";
 import { AcquisitionPopup } from "../components/acquisition/acquisition-popup";
+import { FloatingHelpBubble } from "../components/layout/floating-help-bubble";
 import { htmlLangFor } from "../i18n/types";
 import { BrandProvider } from "../context/brand";
 import { currentBrand, currentBrandId, currentIsPreview } from "../lib/brand/current";
@@ -214,6 +215,7 @@ function RootComponent() {
             <PrivacyControls />
             {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
             <Outlet />
+            {(brandId ?? "popoulet") === "popoulet" && <FloatingHelpBubble />}
             <div className="mx-auto flex max-w-5xl justify-end px-4 pb-24 pt-3 sm:pb-6">
               <HelpLink />
             </div>
