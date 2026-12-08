@@ -157,9 +157,9 @@ export const restaurantLocations: RestaurantLocation[] = [
       titleEn: "Po Poulet NDG — 6280 Av. Somerled, Montréal",
       titleFr: "Po Poulet NDG — 6280 av. Somerled, Montréal",
       descriptionEn:
-        "Order fried chicken, wings, nuggets and chicken burgers for pickup or delivery from Po Poulet in Notre-Dame-de-Grâce. Open 11 a.m. to 11 p.m.",
+        "Order fried chicken, wings, nuggets and chicken burgers for pickup from Po Poulet in Notre-Dame-de-Grâce. Open 11 a.m. to 11 p.m.",
       descriptionFr:
-        "Commandez poulet frit, ailes, croquettes et burgers au poulet pour emporter ou en livraison chez Po Poulet à Notre-Dame-de-Grâce. Ouvert de 11 h à 23 h.",
+        "Commandez poulet frit, ailes, croquettes et burgers au poulet pour emporter chez Po Poulet à Notre-Dame-de-Grâce. Ouvert de 11 h à 23 h.",
     },
     storyEn: null,
     storyFr: null,
@@ -209,9 +209,9 @@ export const restaurantLocations: RestaurantLocation[] = [
       titleEn: "Po Poulet Saint-Léonard — 5839 Rue Jean-Talon E",
       titleFr: "Po Poulet Saint-Léonard — 5839 rue Jean-Talon E",
       descriptionEn:
-        "Order fried chicken, wings, nuggets and chicken burgers for pickup or delivery from Po Poulet in Saint-Léonard. Open 11 a.m. to 11 p.m.",
+        "Order fried chicken, wings, nuggets and chicken burgers for pickup from Po Poulet in Saint-Léonard. Open 11 a.m. to 11 p.m.",
       descriptionFr:
-        "Commandez poulet frit, ailes, croquettes et burgers au poulet pour emporter ou en livraison chez Po Poulet à Saint-Léonard. Ouvert de 11 h à 23 h.",
+        "Commandez poulet frit, ailes, croquettes et burgers au poulet pour emporter chez Po Poulet à Saint-Léonard. Ouvert de 11 h à 23 h.",
     },
     storyEn: null,
     storyFr: null,
