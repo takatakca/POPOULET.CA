@@ -8,7 +8,7 @@
 | Paiement Clover LIVE | code hérité | NON vérifié (clés absentes) |
 | Base PostgreSQL | code hérité | NON vérifié (aucun déploiement) |
 | Déploiement Coolify/Contabo | non | NON (délégué au développeur de Matt) |
-| Logo et photos réels | non (provisoires) | — |
+| Logo et photos réels | logo candidat dans Drive, marqué « suggestion » ; photos web approuvées non confirmées | logo non intégré ; photos non publiées, approbation Matt requise |
 
 Le projet n'est pas « complété à 100 % » : voir docs/BLOCAGES.md.
 
@@ -42,3 +42,5 @@ Le nouveau code après le HEAD a2279cd4 (privacy disclosures, footer, SEO pickup
 - Consentement GA4 : activation dépend du oui de Matt ; aucun tracker facultatif n'est actuellement chargé.
 - Vérification visuelle mobile, test des parcours navigateur FR/EN/ES, recette serveur et restauration réelle à faire.
 - PR #2 reste brouillon ; aucune fusion, aucun déploiement, aucun courriel TERMINÉ.
+
+- 2026-12-08 : le fichier Drive « Logo Po-Poulet suggestion.png » a été ouvert et inspecté visuellement ; il reste candidat et n'a pas été publié sans approbation explicite.
