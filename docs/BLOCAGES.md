@@ -41,3 +41,11 @@ Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP 
 - Correctif sur taktak/site-v1 : commit 578b7af8936869c67d8560cfa376522f351a1168, assertion rendue insensible à la casse avec toLowerCase(), le contenu exact reste vérifié. Après push, aucun run push/pull_request n'était encore retourné ; PR #2 DRAFT, mergeable=false lors du contrôle. CI verte non acquise.
 - À faire : vérifier le déclenchement/retour CI exact du commit 578b7af ; réparer tout échec, certifier test PostgreSQL durable + build. Ensuite contrôler catalogue/22 articles Clover, prix par canal et parcours commande ; aucun changement de prix ni activation LIVE sans preuve et approbation propriétaire.
 - Aucune fusion, aucun déploiement, aucun paiement ou envoi externe. Interdiction DoorDash Po Poulet NDG respectée. — signé : ChatGPT @ ChatGPT · 2026-12-09 13:17 EST
+
+
+## Vérification CI et reprise — 2026-12-09 17:15 EST
+- PR #2 tête vérifiée : a8f2966309c0deb3193c381f734e4780a34f8937, branche taktak/site-v1, DRAFT, ouverte, non fusionnée. Elle inclut le correctif de test 578b7af8936869c67d8560cfa376522f351a1168.
+- Run #52 push 48372326847 / job 148547600537 : SUCCESS. Run #53 pull_request 48372339046 / job 148547646150 : SUCCESS. Logs des deux jobs relus : bun install, PostgreSQL/migrations, typecheck, 38 fichiers tests (305/305 PASS), tests commandes durables PostgreSQL (7/7 PASS), build client/SSR/Nitro PASS. Aucun log d'erreur.
+- Audit code : data/menu.json compte 198 articles, catégorie Desserts déclarée 17 / présente 16 ; docs/CLOVER_ADD_ITEMS.csv contient 22 lignes à traiter dans Clover. Images produit null. Benchmark Jack Le Coq déjà documenté.
+- Blocages persistants : comparer dessert manquant à la source maître et aux identifiants Clover ; créer les 22 articles nécessite accès marchand autorisé ; photos plats et logo final nécessitent assets et approbation ; liens Uber Eats/Skip à vérifier ; PostgreSQL et clés Clover LIVE, compte marchand, cible hébergement et recette client à certifier. Pas de preuve de production.
+- Aucun changement Clover, paiement, transaction, fusion, déploiement ou envoi externe. La PR reste DRAFT. Interdiction DoorDash Po Poulet NDG strictement respectée. — signé : ChatGPT @ ChatGPT · 2026-12-09 17:15 EST
