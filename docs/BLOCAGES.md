@@ -34,3 +34,10 @@ Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP 
 - Modifications en cours de certification sur la tête ultérieure : politiques de confidentialité FR/EN/ES, page de demandes, liens de pied de page, suppression du formulaire d'inscription marketing inerte, retrait de la bannière analytique trompeuse, test de régression des disclosures et descriptions SEO ramassage seulement.
 - Benchmark concurrent Jack Le Coq documenté dans docs/CONCURRENT_JACK-LE-COQ-2026-12-08.md.
 - Aucun déploiement ni paiement LIVE ; les clés, la recette, le snippet fraude officiel, les photos/logo officiels et 22 articles Clover restent des dépendances externes.
+
+
+## Suivi technique — 2026-12-09 13:17 EST
+- CI du HEAD précédent fc83888a : push 48010679715 et PR 48010688845 FAILURE. Diagnostic du job 147287604886 : installation, PostgreSQL/migrations et typecheck PASS ; tests 304/305 PASS, échec unique dans src/lib/__tests__/privacy-pages.test.ts : assertion de casse « l'identité… » contre HTML « L'identité… » ; intégration PostgreSQL durable et build ignorés après échec.
+- Correctif sur taktak/site-v1 : commit 578b7af8936869c67d8560cfa376522f351a1168, assertion rendue insensible à la casse avec toLowerCase(), le contenu exact reste vérifié. Après push, aucun run push/pull_request n'était encore retourné ; PR #2 DRAFT, mergeable=false lors du contrôle. CI verte non acquise.
+- À faire : vérifier le déclenchement/retour CI exact du commit 578b7af ; réparer tout échec, certifier test PostgreSQL durable + build. Ensuite contrôler catalogue/22 articles Clover, prix par canal et parcours commande ; aucun changement de prix ni activation LIVE sans preuve et approbation propriétaire.
+- Aucune fusion, aucun déploiement, aucun paiement ou envoi externe. Interdiction DoorDash Po Poulet NDG respectée. — signé : ChatGPT @ ChatGPT · 2026-12-09 13:17 EST
