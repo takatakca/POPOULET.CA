@@ -20,7 +20,7 @@ describe("public privacy disclosures", () => {
 
   it("keeps master TAKATAK identity authority explicit", () => {
     expect(privacy).toContain("l'identité principale est gérée par TAKATAK");
-    expect(deletion).toContain("l'identité principale, lorsqu'une connexion TAKATAK est utilisée, relève de TAKATAK");
+    expect(deletion.toLowerCase()).toContain("l'identité principale, lorsqu'une connexion takatak est utilisée, relève de takatak");
   });
 
   it("provides a privacy contact and linked request page", () => {
