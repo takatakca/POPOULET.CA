@@ -701,7 +701,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 63.99,
     compareAtPrice: null,
     posterPrice: 63.99,
-    image: "",
+    image: "/menu/popoulet/4-assiettes-libanais-au-choix.webp",
     modifierGroups: [],
   },
   {
