@@ -64,6 +64,7 @@ export function cloverInventoryToUniversalMenu(
             priceDelta: c.priceDelta === null ? null : Math.round(c.priceDelta * 100),
             available: true,
             isDefault: false,
+            ...(c.image && { image: { url: c.image, altEn: c.labelEn, altFr: c.labelFr } }),
           })),
         })),
       };

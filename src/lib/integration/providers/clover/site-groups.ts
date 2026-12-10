@@ -2,8 +2,16 @@
  * Clover option groups as the site's modifier groups. Pure: the overlay uses it with the committed snapshot,
  * the server with the live Clover inventory, so the browser and the server always agree on ids and rules.
  */
+import choiceImageRows from "../../../../../data/menu-choice-images.json";
 import type { ModifierGroup } from "@/data/catalog-types";
 import { displayGroupName, displayName, groupNameEn, type CloverInventory } from "./catalog";
+
+const choiceImages = new Map(
+  choiceImageRows.map(({ itemId, groupId, modifierId, image }) => [
+    `${itemId}/${groupId}/${modifierId}`,
+    image,
+  ]),
+);
 
 /**
  * Clover's cross-sell groups ("Accompagnements suggérés", "Boissons suggérées", "Desserts suggérés").
@@ -53,12 +61,16 @@ export function siteGroupsFor(inventory: CloverInventory, cloverItemId: string):
     if (!g || SUGGESTED.test(g.name)) return [];
     const choices = g.modifiers
       .filter((m) => m.available)
-      .map((m) => ({
-        id: m.slug,
-        labelFr: displayName(m.name),
-        labelEn: displayName(m.name),
-        priceDelta: m.price / 100,
-      }));
+      .map((m) => {
+        const image = choiceImages.get(`${item.id}/${g.id}/${m.id}`);
+        return {
+          id: m.slug,
+          labelFr: displayName(m.name),
+          labelEn: displayName(m.name),
+          priceDelta: m.price / 100,
+          ...(image && { image }),
+        };
+      });
     if (!choices.length) return [];
     const labelFr = displayGroupName(g.name);
     if (SUGGESTED.test(labelFr)) return [];

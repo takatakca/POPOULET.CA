@@ -90,7 +90,7 @@ export function AnalyticsConsentBanner() {
     <div
       role="dialog"
       aria-label={t("Cookies and analytics", "Témoins et analytique", "Cookies y analítica")}
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-card p-4 shadow-lg sm:p-5"
+      className="fixed inset-x-0 bottom-0 z-[65] border-t border-border bg-card p-4 shadow-lg sm:p-5"
     >
       <p className="text-sm font-semibold">
         {t(

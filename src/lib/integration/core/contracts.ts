@@ -59,6 +59,7 @@ export interface UniversalCategory {
 }
 
 export interface UniversalModifierChoice {
+  image?: UniversalImage;
   id: string;
   externalId: string | null;
   nameEn: string;

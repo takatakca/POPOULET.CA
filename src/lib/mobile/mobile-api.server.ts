@@ -83,7 +83,12 @@ function toMobileItem(item: MenuItem, origin: string): MobileItem {
     thumb: abs(origin, thumbOf(item.image)),
     badges: item.badges,
     orderable: item.isAvailable && item.price !== null && item.cloverItemId !== null,
-    modifierGroups: item.modifierGroups ?? [],
+    modifierGroups: (item.modifierGroups ?? []).map((group) => ({
+      ...group,
+      choices: group.choices.map((choice) =>
+        choice.image ? { ...choice, image: abs(origin, choice.image) } : choice,
+      ),
+    })),
     search: [item.nameEn, item.nameFr, ...item.aliasesEn, ...item.aliasesFr]
       .join(" ")
       .toLowerCase(),

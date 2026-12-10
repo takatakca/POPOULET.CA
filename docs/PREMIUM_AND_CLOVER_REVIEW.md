@@ -1,5 +1,24 @@
 # Relevé premium et préparation Clover — Po Poulet
 
+## Contrôle du 10 décembre 2026 à 13 h 13 HNE
+
+134 fiches sur 198 disposent d’une photo principale. Quatre autres montrent un visuel sur le bouton Gâteau Complet de leur fiche personnalisable. La photo principale et le choix 1 MCX restent en réserve sur ces quatre fiches. Cela porte à 138 le nombre de fiches avec au moins un visuel validé, dont 60 entièrement à illustrer et 64 sans visuel principal.
+
+| Fiche | ID article Clover | Rendu Canva, page 1 | SHA-256 du PNG source |
+|---|---|---|---|
+| Fraise | `7BD48QYNE30F6` | [DAGeHugMnnc](https://www.canva.com/design/DAGeHugMnnc/view) | `40c2372c932b839edbd9321a7eae077f935a6e671a01c742e6dd8add08585c47` |
+| Pistache | `6JV0JDXBMS79A` | [DAGeH2voHW8](https://www.canva.com/design/DAGeH2voHW8/view) | `cc9167892c05d9372cb75c51e5f0e7c622e2b8503821b55cc1a985734726c2cc` |
+| Oreo | `9BH4C37D32D98` | [DAGeH9elGJE](https://www.canva.com/design/DAGeH9elGJE/view) | `105f73492962a889f1e4b3a042db1a89907538c15247a4c5af17f6dc5fc5eea5` |
+| Amaretto | `CN917JJCM514Y` | [DAGeHue3CPI](https://www.canva.com/design/DAGeHue3CPI/view) | `f97f242f926ced1a72b01e1d869b1f0305f2bccaa2dd26d00885f8cdd9d6cc29` |
+
+Les quatre rendus montrent un cheesecake entier de la saveur indiquée, sur fond jaune avec titre et sans prix. Le [relais du marchand On2GO.ca](https://pppmtl.com/api/public/clover-menu) rattache chacun des quatre articles au groupe obligatoire à choix unique Grandeur cheesecake (`78WHGYVS6KC46`). Les deux formats disponibles sont 1 MCX (`568038Q09Q01M`) et Gâteau Complet (`HMFQK4T7NH4E2`). Le catalogue n’attribue l’image qu’à la combinaison exacte article, groupe et choix. Les quatre WebP ont été ouverts dans les fiches sur Chromium mobile et récupérés par l’API mobile du build local.
+
+Le [maître v3](https://drive.google.com/file/d/1ge1qSMsteDoOkhwZL5BKeH34U7-dCFww/view) donne les prix d’affiche et de plateforme des [13 variantes des cinq articles](CLOVER_VARIANTES_13.csv). Dans le relevé du marchand généré le 10 décembre à 13 h 13 HNE (`2026-12-10T18:13:07.126Z`, 195 articles, 226 groupes, SHA-256 `71f4cba7838adcbac893f87dd7e8cbfc5031221e2d74ae2ec9ffa3003e6d39a8`), chacun de ces cinq articles a zéro groupe rattaché. La colonne du prix marchand attesté reste vide pour les 13 lignes. Le CSV identifie les suppléments similaires propres au Trio nº 12 et aux doubles pizzas pour éviter de les attribuer aux articles autonomes. Le rapprochement des 19 articles de base reste documenté ci-dessous. Certification de production Po Poulet, 0/19.
+
+Le [flux de la marque](https://drive.google.com/file/d/1mpYEMi_ZDjeKfuwAIbosnSsBre522TYM/view) renvoie à 45 JPG distincts récupérés dans les paquets d’hébergement pour 46 des 64 fiches sans photo principale. Chaque JPG a été examiné. Aucun ne porte de bandeau de titre. Le Combo nº 5 montre une petite pizza, une canette et des morceaux qui se chevauchent. Leur nombre et le format de la pizza restent indéterminés. Le [suivi individuel](PHOTO_MAPPING_REVIEW.csv) conserve les chemins exacts.
+
+La [récolte partielle](PHOTO_RECOLTE_23_OCTOBRE_PARTIEL.csv) compte 19 noms sur 73 et neuf copies JPG. Les huit copies de Pi Pita, Café Bolon et OOEUF concordent octet pour octet avec les ZIP de sites du 24 octobre. La neuvième est `images/produits/tacos-trio-familiale-scene_taco.jpg`, présente à l’identique dans les ZIP ultérieurs de Pi Pita et Café Bolon. Le SHA-256 de cette copie optimisée (1 200 × 800, 177 468 octets) est `13f0ce28c552f8fc3fd527ba043a5642c3e6dffc75cb017955940c4fbae6fab6`. Le [ZIP cumulatif de neuf JPG](https://drive.google.com/file/d/1uOwUZcxWVVxZ6PERWzlPLQI7WC7dlOQs/view) a été relu après dépôt, 2 575 468 octets, SHA-256 `5c52080e0a57c3e76fadd9967c8e0e7b4c6b38858dc0e4c801e044c0ccf392d9`. Le lot de 11 visuels Uber Eats de novembre est postérieur. Le manifeste original des 73 plats, les dix originaux Po Poulet et les huit affiches d’octobre restent à retrouver.
+
 ## Relevé marchand du 10 décembre 2026 à 12 h 19 HNE
 
 Les 19 articles de la liste v3 existent dans l’inventaire courant du marchand commun On2GO.ca. La [table des 19 identifiants](CLOVER_LIVE_19.csv) donne le nom exact, la catégorie, le prix de base en cents, la disponibilité et les formats restant à vérifier. Le relevé porte sur les articles du marchand. La vitrine de commande et les variantes ont été contrôlées séparément.

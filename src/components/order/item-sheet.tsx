@@ -176,6 +176,14 @@ export function ItemSheet({
                                 />
                               )}
                             </span>
+                            {choice.image && (
+                              <MenuImage
+                                src={choice.image}
+                                alt=""
+                                variant="thumbnail"
+                                fit="contain"
+                              />
+                            )}
                             <span className="min-w-0 flex-1 text-sm font-medium">
                               {lang === "fr" ? choice.labelFr : choice.labelEn}
                             </span>

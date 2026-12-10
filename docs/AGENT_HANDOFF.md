@@ -1,5 +1,11 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Reprise après 24df7f1f, 10 décembre 2026, après 13 h 05 HNE
+
+134 photos principales et quatre autres fiches illustrées uniquement au choix Gâteau Complet donnent 138/198 fiches avec un visuel vérifié. Les quatre formats 1 MCX attendent leur propre visuel. Le [contrôle des photos, de l’archive et des variantes](PREMIUM_AND_CLOVER_REVIEW.md) fournit les identifiants, sources et empreintes. Le parcours Chromium mobile a permis de refuser les traceurs puis de vérifier le choix et la livraison du bon WebP pour les quatre saveurs.
+
+19/73 chemins historiques identifiés, neuf JPG récupérés. Le prochain fichier recherché est le manifeste intégral ou une sauvegarde d’octobre de `photos-premium/` ou de `google-profils/`. Les JPG sans bandeau des ZIP Pi Pita et Bolon sont déjà examinés. Restent 60 fiches entièrement à illustrer et quatre photos principales de cheesecake à trouver, dix originaux Po Poulet et huit affiches historiques. Le [CSV des 13 prix](CLOVER_VARIANTES_13.csv) donne les valeurs v3 et documente l’absence de rattachement marchand pour cinq articles. Aucun des 19 articles n’est certifié en production Po Poulet. Cible Coolify et SHA servi toujours à établir avant la recette. La PR nº 2 reste en brouillon. Le commentaire de fin de passe de la PR consigne le SHA poussé et les deux résultats CI.
+
 ## Récupération partielle du 23 octobre, après le commit dc6086d5
 
 19/73 noms historiques documentés, 8/73 copies JPG récupérées et vérifiées sur les sites Pi Pita, Café Bolon et OOEUF. Le [CSV de provenance](PHOTO_RECOLTE_23_OCTOBRE_PARTIEL.csv) et le [ZIP vérifié sur Drive](https://drive.google.com/file/d/1u4RbHeL9LdubdKya_YapmjZJdipY46Yv/view) conservent les URL, tailles et empreintes. Le manifeste intégral, les dix fichiers Po Poulet et les huit affiches restent à retrouver dans la sauvegarde du répertoire `photos-premium` ou du lot de profils Google d’octobre. Aucun de ces huit fichiers ne justifie une attribution aux 64 fiches ouvertes.

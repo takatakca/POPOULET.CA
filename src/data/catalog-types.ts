@@ -1,6 +1,8 @@
 /** Shapes shared by the generated NDG catalog and the hand-written menu module. */
 
 export interface ModifierChoice {
+  /** Reviewed photo of this specific option on this item. */
+  image?: string;
   id: string;
   labelEn: string;
   labelFr: string;

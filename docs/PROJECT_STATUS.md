@@ -1,5 +1,9 @@
 # État du projet — 2026-12-06
 
+## État du 10 décembre après 13 h 05 HNE
+
+138/198 fiches avec une illustration vérifiée dans le brouillon, dont 134 photos principales et quatre visuels spécifiques au choix Gâteau Complet. 60 fiches restent entièrement à illustrer. Les [prix des 13 variantes](CLOVER_VARIANTES_13.csv) sont transcrits du maître, leur application chez le marchand reste à confirmer. [Neuf JPG historiques](PHOTO_RECOLTE_23_OCTOBRE_PARTIEL.csv) ont été récupérés. Les 10 originaux Po Poulet et les huit affiches du 23 octobre restent recherchés. Clover 0/19 certifié en production, attribution Coolify et révision servie encore ouvertes. [Preuves et état des contrôles](PREMIUM_AND_CLOVER_REVIEW.md).
+
 ## État au 10 décembre après 12 h 19 HNE
 
 134/198 photos vérifiées. Le [relevé Clover](CLOVER_LIVE_19.csv) confirme 19/19 articles au prix de base et les huit paires de sous-marins 7/14 po. Les variantes de cinq articles et leur publication dans la vitrine restent ouvertes. Le 10 décembre, la route publique de Po Poulet `/healthz` a renvoyé HTTP 404. La cible Coolify, la révision servie et la recette de production restent à confirmer. Les états ci-dessous sont historiques.
