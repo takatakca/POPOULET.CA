@@ -1,6 +1,6 @@
 /**
  * Real Clover data on the site's own items. The site keeps its ids, categories, rails, names and wording; each
- * slot gets the price, the options, the availability and the photo of the Clover item named in
+ * slot gets the price, options, availability and fallback photo of the Clover item named in
  * `src/config/clover-item-map.ts`. Isomorphic (no secrets): the snapshot is the public menu.
  */
 import snapshotJson from "./inventory.snapshot.json";
@@ -46,7 +46,7 @@ export interface CloverMenuFields {
   isAvailable: boolean;
 }
 
-/** One site item with its Clover price, options, photo and availability. */
+/** Keep approved catalog photos and use the Clover photo when a slot has none. */
 export function withClover<T extends GeneratedItem>(item: T): T & CloverMenuFields {
   const clover = cloverItemForSite(item.id);
   if (!clover) return { ...item, cloverItemId: null, isAvailable: false };
@@ -56,7 +56,7 @@ export function withClover<T extends GeneratedItem>(item: T): T & CloverMenuFiel
     compareAtPrice: null,
     descriptionFr: clover.description ?? item.descriptionFr.replace(PRICED_BY_KITCHEN, ""),
     descriptionEn: item.descriptionEn.replace(PRICED_BY_KITCHEN, ""),
-    image: cloverPhotoUrl(clover.id) ?? item.image,
+    image: item.image || cloverPhotoUrl(clover.id) || "",
     modifierGroups: siteModifierGroups(clover.id),
     cloverItemId: clover.id,
     isAvailable: clover.available,
