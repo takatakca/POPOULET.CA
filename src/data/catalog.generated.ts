@@ -382,7 +382,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "/menu/popoulet/trio-1-2-hamburgers-frite-breuvage.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -416,7 +416,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "/menu/popoulet/trio-3-cheeseburger-double-rondelles-d-oignon-breuvage.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -433,7 +433,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 20.99,
     compareAtPrice: null,
     posterPrice: 20.99,
-    image: "/menu/popoulet/trio-4-2-burgers-poulet-frite-breuvage.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -569,7 +569,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 39.99,
     compareAtPrice: null,
     posterPrice: 39.99,
-    image: "/menu/popoulet/trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2-breuvages.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -633,7 +633,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 22.99,
     compareAtPrice: null,
     posterPrice: 22.99,
-    image: "/menu/popoulet/trio-16-lasagne-salade-du-chef-breuvage.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -650,7 +650,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 21.99,
     compareAtPrice: null,
     posterPrice: 21.99,
-    image: "/menu/popoulet/trio-17-spaghetti-salade-du-chef-breuvage.webp",
+    image: "",
     modifierGroups: [],
   },
   {

@@ -88,3 +88,7 @@ CI #79 (48554856685) et #80 (48554869667) SUCCESS sur a66bf1636af9eaa64d8d505244
 ### Priorité des photos dans le menu
 
 CI #81 et #82 SUCCESS sur b380d0b8ac250455464bcc14859ea25dcd49dae4. Les 44 actifs officiels sont présents sur GitHub et concordent avec les 44 références du catalogue. Le commit 24086e025dc22181824e2a053874164d1d648967 fait passer les photos approuvées avant le secours Clover sur les fiches du menu. CI #83 et #84 ont échoué sur une assertion qui exigeait toujours le visuel Clover. Le test mis à jour contrôle la priorité officielle, le secours Clover et le cas sans photo ; typecheck déjà réussi sur 24086e025dc22181824e2a053874164d1d648967. La CI de la tête avec le test ajusté doit être confirmée dans la PR #2.
+
+### Contrôle du format officiel
+
+Le manifeste Drive « Pack bonnes versions images Canva » (1yjnRDswmghQAhRgZnL8rHWj6rZTlFPKi) impose le fond jaune et la bannière titre pour tous les sites. Les versions Drive et variantes des Trios 1, 3, 4, 12, 16 et 17 sont plaines : retraits de la branche brouillon et motifs reportés au CSV. Total 38/198 exports officiels concordants, sans prix imprimé. Prochaine reprise : parcourir le manifeste et la table CSV pour ouvrir et contrôler les autres exports ; localiser le lot premium de dix fichiers et confirmer son usage pour le site.

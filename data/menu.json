@@ -186,7 +186,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Trio hamburger : 2 hamburgers, frites et breuvage. Combo burger avec frites.",
-   "image": "/menu/popoulet/trio-1-2-hamburgers-frite-breuvage.webp",
+   "image": null,
    "visual_ref": "« Trio #1 — 2 hamburgers + frite + breuvage » (DAHMp5Yo98I)"
   },
   {
@@ -206,7 +206,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Trio cheeseburger double : cheeseburger double, rondelles d'oignon et breuvage. Combo burger double avec rondelles d'oignon.",
-   "image": "/menu/popoulet/trio-3-cheeseburger-double-rondelles-d-oignon-breuvage.webp",
+   "image": null,
    "visual_ref": "« Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage » (DAHMp7DdEro)"
   },
   {
@@ -216,7 +216,7 @@
    "price": 20.99,
    "formats": [],
    "description": "Trio burgers poulet : 2 burgers au poulet, frites et breuvage. Combo burger poulet avec frites.",
-   "image": "/menu/popoulet/trio-4-2-burgers-poulet-frite-breuvage.webp",
+   "image": null,
    "visual_ref": "« Trio #4 — 2 burgers poulet + frite + breuvage » (DAHMp0ZWJ1s)"
   },
   {
@@ -296,7 +296,7 @@
    "price": 39.99,
    "formats": [],
    "description": "Trio brochettes : 2 assiettes de deux brochettes grillées, poulet ou porc, et 2 breuvages. Combo brochettes grillées pour deux.",
-   "image": "/menu/popoulet/trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2-breuvages.webp",
+   "image": null,
    "visual_ref": "« Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages » (DAHMtPznjZk)"
   },
   {
@@ -336,7 +336,7 @@
    "price": 22.99,
    "formats": [],
    "description": "Trio lasagne : lasagne gratinée, salade du chef et breuvage. Combo lasagne avec salade.",
-   "image": "/menu/popoulet/trio-16-lasagne-salade-du-chef-breuvage.webp",
+   "image": null,
    "visual_ref": "« Trio #16 — Lasagne + salade du chef + breuvage » (DAHMtQfs-p4)"
   },
   {
@@ -346,7 +346,7 @@
    "price": 21.99,
    "formats": [],
    "description": "Trio spaghetti : spaghetti, salade du chef et breuvage. Combo pâtes italiennes avec salade.",
-   "image": "/menu/popoulet/trio-17-spaghetti-salade-du-chef-breuvage.webp",
+   "image": null,
    "visual_ref": "« Trio #17 — Spaghetti + salade du chef + breuvage » (DAHMtZmA_4c)"
   },
   {
