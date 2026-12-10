@@ -1,5 +1,18 @@
 # Po Poulet — recette de mise en ligne
 
+## Vérification de production — 2026-12-10 17:36 EST
+
+**Résultat : NON LIVE.** Une lecture publique de `https://popoulet.ca/` affiche encore « Notre nouveau site arrive bientôt » et renvoie le client vers On2Go. Aucun SHA de l'application Po Poulet servie n'est vérifié. Les routes `/healthz` et `/menu` n'ont pas renvoyé de preuve exploitable lors du contrôle de cette reprise; les notes précédentes consignent un HTTP 404 pour `/healthz`. Aucune preuve ne permet de déclarer l'application déployée.
+
+La PR #2 sur `taktak/site-v1` est encore **OPEN / DRAFT**, tête observée avant l'actualisation documentaire : `dbf0ce09ae05e5db94a2a5a793762b8d5f5e5bf2`. Les runs pré-audit `48640383466` (pull request) et `48640369306` (push) sont SUCCESS; ils valident tests, typecheck, migrations éphémères, build et smoke test isolé. Un contrôle CI du nouvel état documentaire est nécessaire après ce commit.
+
+**Gate bloquant :** pas d'identifiant d'application Coolify propre à Po Poulet dans les notes accessibles. Les notes confirment que le développeur de Matt est propriétaire du déploiement; ne pas employer les cibles PPP héritées. Aucun PostgreSQL de production ni marqueur de sauvegarde/restauration/rollback n'est établi. Les variables de production Clover et `DATABASE_URL` ne sont pas vérifiées et doivent être configurées par le propriétaire directement dans l'application sécurisée, sans les copier dans GitHub/chat. La connexion Clover a déjà buté sur un code MFA appartenant à Matt; aucune opération de marchand n'a eu lieu.
+
+**Procédure autorisée à conserver :** identifier l'application et son domaine, la base et la sauvegarde de retour; faire approuver le SHA candidat et la méthode de rollback par le développeur responsable; après déploiement seulement, appliquer les contrôles en lecture seule définis ci-dessus (`/healthz` HTTP 200 sans redirection, `status=ok`, `service=popoulet`, SHA complet exact, puis `/menu` et `/api/mobile/v1/catalog`). Les paiements, webhooks et impressions exigent des recettes distinctes et une autorisation explicite; aucun achat, paiement ni vraie commande n'est permis dans cette reprise.
+
+La PR ne doit pas être fusionnée ou publiée simplement parce que la CI candidate est verte.
+
+
 ## État de production
 
 La PR [nº 2](https://github.com/takatakca/POPOULET.CA/pull/2) porte la branche `taktak/site-v1` du dépôt `takatakca/POPOULET.CA`. Au 10 décembre 2026, `popoulet.ca` affichait une page d’attente et aucun SHA du site public n’était vérifiable. Les notes du projet ne renseignent toujours aucun identifiant d’application Coolify Po Poulet. Le développeur de Matt prend en charge la cible et la mise en ligne.

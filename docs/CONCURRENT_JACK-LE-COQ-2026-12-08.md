@@ -89,3 +89,14 @@ Ce que les notes prouvent : Verdun est confirmée aux deux dates. Villeray et Mi
 Ce qu'elles ne prouvent PAS : (1) que les deux listes se contredisent — ce sont des sources différentes (pages de succursales vs accueil), une chaîne peut avoir les cinq ; (2) que Laval ou Châteauguay est ouverte (le texte « officiellement ouverte » vient d'une publication Instagram non datée, citée par la relecture) ; (3) que Villeray ou Mile End est encore ouverte à ce jour.
 Décision : ne retenir comme fait que Verdun. Les quatre autres restent « à confirmer ». Aucun nombre de succursales du concurrent n'est avancé. Cela n'affecte ni le code ni le catalogue de Po Poulet.
 Pour trancher plus tard : relire la page `jacklecoq.com/succursales/` (liste complète) — non fait ici, car la consigne limitait la réconciliation aux notes.
+
+
+## Revalidation publique — 2026-12-10
+
+Relecture du site officiel et des parcours publics de Jack Le Coq, sans commande ni transaction :
+- Le site officiel expose les menus, le parcours « commander », des pages en français et en anglais et des liens de succursales : https://jacklecoq.com/ et https://jacklecoq.com/en/.
+- Les parcours de commande publics repérés pour Jarry distinguent emporter et livraison; les montants visibles dépendent de la succursale et du canal. Référence observée : https://order.online/fr-CA/store/jack-le-coq-montr%C3%A9al-34064993.
+- Une page allergènes structurée permet de consulter les produits par allergène : https://jacklecoq.com/allergenes/ (confirmer l'URL si le site redirige).
+- Le formulaire de contact oriente les clients ayant commandé via une application tierce vers cette application, au lieu de traiter leur remboursement directement : https://jacklecoq.com/contact-2/.
+
+Écart actuel : Po Poulet possède une page `/allergens` prudente qui indique d'appeler la cuisine, mais ne dispose toujours pas d'une matrice d'allergènes vérifiée. La recommandation reste de fournir une matrice alimentée et approuvée par la cuisine, puis de structurer l'aide par canal de commande. Ne recopier ni les produits ni les prix de Jack Le Coq dans le catalogue Po Poulet. Aucun classement de ventes ou de qualité n'est déduit.

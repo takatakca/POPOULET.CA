@@ -1,5 +1,28 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Audit de finalisation — 2026-12-10 17:36 EST (ChatGPT)
+
+**Verdict : NON LIVE / NON FINALISÉ.** Le dépôt exact est `takatakca/POPOULET.CA`. `main` ne contient que `README.md` et `COMPANY-INFORMATION.md`. Le site applicatif est sur `taktak/site-v1`, PR #2 ouverte et en brouillon. Au début de cette reprise, la tête de PR était `dbf0ce09ae05e5db94a2a5a793762b8d5f5e5bf2`; la prise en charge documentaire a été inscrite dans `WORKLOG.md` au commit `19533e482d31c7abd0068e39c99ebee3f083b756`. Les mises à jour documentaires de cette reprise sont un changement sans modification applicative.
+
+**CI candidate pré-audit :** workflow `Verify draft branch`, run PR #144 / GitHub Actions `48640383466` SUCCESS et run push `48640369306` SUCCESS sur le SHA de tête indiqué ci-dessus. Le job `verify` a passé l’installation Bun, les quatre migrations sur PostgreSQL 16 éphémère, le typecheck, les tests, les tests de commandes durables sur PostgreSQL, le build Nitro/Node et le smoke test du serveur compilé. Ces contrôles prouvent la révision testée, pas un déploiement ni des parcours de production. Les nouvelles modifications documentaires doivent encore obtenir leur propre CI.
+
+**État public :** la lecture HTTP de `https://popoulet.ca/` le 10 décembre affiche « Notre nouveau site arrive bientôt » et un lien vers On2Go. Les routes `/healthz` et `/menu` n'ont pas fourni de réponse exploitable dans la vérification publique de cette reprise; l'historique du projet consigne également un `/healthz` 404. Aucun SHA applicatif servi n'est établi. La PR reste DRAFT; aucune fusion, bascule DNS ou publication n'a été effectuée.
+
+**Marchand et exploitation :** 19 articles Clover (fiches v3 4 à 22) ont des identifiants et prix de base dans l'inventaire marchand, mais les 19 identifiants restent absents de la vitrine publique et leurs groupes de variantes ne sont pas rattachés. Treize tarifs de variantes de cinq articles restent non attestés. La vitrine montre des associations fiscales TPS/TVQ pour 179/198 fiches; 19 affectations sont encore sans preuve. Huit prix Uber NDG sont en écart du maître v3; la correction passe par le portail marchand. Le magasin Skip NDG n'est pas identifié avec certitude.
+
+**Contenu :** 138/198 fiches ont au moins un visuel contrôlé (134 visuels principaux + quatre visuels de gâteau entier seulement); 60 fiches restent sans visuel et quatre fiches de gâteau attendent encore leur photo principale. Le manifeste nominatif et les originaux Po Poulet du lot du 23 octobre ne sont pas retrouvés. Le logo officiel est présent dans l'arbre de la branche (`public/brand/po-poulet-logo.png`), mais son affichage en production n'est pas vérifiable.
+
+**Benchmark :** Jack Le Coq reste le concurrent documentaire retenu. Le relevé du 8 décembre et la relecture publique du 10 décembre confirment une offre web en français/anglais, un parcours de commande, des options emporter/livraison par canal, des formats familiaux et une page allergènes structurée. Voir `docs/CONCURRENT_JACK-LE-COQ-2026-12-08.md`. Le tableau allergènes Po Poulet ne peut pas être inventé : les données doivent venir de la cuisine.
+
+**Blocage dur :** aucun identifiant de cible/application Coolify Po Poulet n'est consigné dans les notes accessibles; le déploiement est explicitement délégué au développeur de Matt. Le compte Clover exige une authentification à deux facteurs que cette session ne peut pas fournir; aucune opération de marchand n'a été faite. Les secrets Clover/DB doivent rester saisis par le propriétaire directement dans le gestionnaire sécurisé, jamais dans GitHub ni dans le chat. Il faut aussi des preuves de PostgreSQL de production, sauvegarde/restauration et rollback, puis une recette contrôlée autorisée.
+
+**Autres décisions/données non résolues :** PP-02 statut/adresse d'Hochelaga; PP-09 périmètre exact des 198 fiches; PP-10 format associé au prix de base « dès »; PP-11 catégorie Desserts déclarée 17 avec 16 fiches; PP-17 API mobile héritée à garder ou retirer; recettes/portions après rapprochement des factures Sysco; tableau allergènes réel; correction des fiches Google/Apple. La fiche Google NDG montrait encore 16 h–3 h lors du dernier contrôle; le code Po Poulet prévoit 11 h–23 h. Aucune modification externe de fiches n'est effectuée ici.
+
+**Drive :** aucune connexion Google Drive n'est disponible dans cette session; aucune pièce Drive n'a été lue. Les notes GitHub ont servi de source de travail.
+
+**Périmètre de sécurité :** aucune clé ou valeur secrète consultée/cop iée, aucun achat, paiement, essai, commande réelle, mutation du marchand, fusion, déploiement ou courriel envoyé. Le seul courriel de clôture est à préparer en brouillon, puis à laisser en attente de l'autorisation distincte de Matt.
+
+
 ## Reprise du 10 décembre 2026 depuis 4e2ffe82
 
 Le contrôle porte sur Po Poulet NDG, 6280 avenue Somerled. Le [registre de taxes par article](CLOVER_TAXES_VITRINE_2026-12-10.csv) couvre les 198 références. La vitrine Clover renvoie individuellement les identifiants de TPS et de TVQ pour 179 articles, dont 50 des 60 fiches à illustrer. L’export d’inventaire Clover et l’onglet Tax Rates du classeur v3 donnent séparément les mêmes noms et taux, TPS 5 % et TVQ 9,975 %. Chaque article affiché renvoie uniquement ces deux identifiants. Les 19 autres références existent dans l’inventaire marchand et leur affectation fiscale reste à vérifier au tableau de bord. Une case vide indique une preuve manquante. Le prélèvement effectif à la caisse exige un reçu ventilé.

@@ -1,5 +1,23 @@
 # État du projet — 2026-12-06
 
+## État de finalisation — vérifié le 2026-12-10 à 17:36 EST
+
+| Domaine | État | Preuve / réserve |
+|---|---|---|
+| Identité du dépôt | confirmé | `takatakca/POPOULET.CA`; `main` ne contient que deux fichiers; l'application est sur `taktak/site-v1`. |
+| Revue de code | non finalisée | PR #2 ouverte, en brouillon, aucune approbation de déploiement. |
+| CI candidate | verte avant cet audit | runs `48640383466` et `48640369306` SUCCESS sur le SHA `dbf0ce09ae05e5db94a2a5a793762b8d5f5e5bf2`; le nouveau commit documentaire doit repasser ses contrôles. |
+| Site public | pas le nouveau site | `popoulet.ca` affiche toujours la page d'attente et le lien On2Go; SHA de production inconnu. |
+| Clover catalogue | partiel | 19 nouveaux identifiants existent dans l'inventaire, mais aucun des 19 n'est dans la vitrine observée; 13 variantes sans prix marchand attesté; 19 associations fiscales sans preuve. |
+| Paiement / stockage | non certifié en production | migrations et tests en PostgreSQL éphémère dans CI; aucune base live ni paiement réel attesté. |
+| Visuels | incomplet | 138/198 ont au moins un visuel contrôlé; 60 sans visuel, quatre photos principales de gâteau à compléter; originaux premium absents. |
+| Localisation / plateformes | incomplet | Google NDG montre encore les horaires 16 h–3 h; les boutiques publiques DoorDash/Uber/Skip ne sont pas authentifiées pour les liens voulus; aucune fiche Apple trouvée. |
+| Sécurité/analytics | code prêt, prod non vérifiée | snippet fraude de marque et GA4 conditionné à un consentement distinct sont intégrés selon le suivi technique; recette publique après déploiement. |
+| Concurrence | benchmark fait | Jack Le Coq (commande, bilinguisme, formats familiaux et allergènes) documenté et relu. |
+
+**À retenir :** le code candidat a progressé et la CI de son SHA était verte, mais l'état public n'est pas la nouvelle application. Le projet ne peut pas être déclaré 100 % LIVE. Les points résiduels nécessitent l'accès marchand et la décision d'hébergement du propriétaire/développeur, des données de cuisine et plusieurs décisions métier.
+
+
 ## État du 10 décembre après 13 h 05 HNE
 
 138/198 fiches avec une illustration vérifiée dans le brouillon, dont 134 photos principales et quatre visuels spécifiques au choix Gâteau Complet. 60 fiches restent entièrement à illustrer. Les [prix des 13 variantes](CLOVER_VARIANTES_13.csv) sont transcrits du maître, leur application chez le marchand reste à confirmer. [Neuf JPG historiques](PHOTO_RECOLTE_23_OCTOBRE_PARTIEL.csv) ont été récupérés. Les 10 originaux Po Poulet et les huit affiches du 23 octobre restent recherchés. Clover 0/19 certifié en production, attribution Coolify et révision servie encore ouvertes. [Preuves et état des contrôles](PREMIUM_AND_CLOVER_REVIEW.md).

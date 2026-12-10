@@ -1,5 +1,18 @@
 # File des tâches (ordre)
 
+## Priorités de reprise — état au 2026-12-10 17:36 EST
+
+1. **Développeur de Matt :** confirmer l'identifiant exact de l'application Coolify Po Poulet, le domaine `popoulet.ca`, le service PostgreSQL, la sauvegarde de référence et le retour arrière. Le déploiement reste délégué; ne pas utiliser la configuration PPP ni fusionner PR #2 sans ce gate.
+2. **Matt — accès marchand :** effectuer lui-même la connexion Clover et son MFA dans le navigateur autorisé, ou fournir un créneau/session authentifiée sans communiquer le code à ChatGPT. Ensuite, vérifier les 19 fiches déjà créées, rattacher uniquement les variantes prouvées, confirmer les 13 montants et les taxes encore manquantes; ne pas recréer les 19 articles.
+3. **Portails de livraison :** corriger les huit prix Uber seulement dans le portail authentifié, après comparaison au maître v3. Identifier le magasin Skip NDG avec nom/adresse/ID. DoorDash 27982486 reste interdit; ne publier aucun lien DoorDash/Uber/Skip sans identité de magasin et URL vérifiées.
+4. **Photos et cuisine :** retrouver le manifeste et les dix originaux Po Poulet du lot du 23 octobre; compléter 60 visuels manquants et quatre photos de parts principales; valider recettes, portions et marque servie à partir des factures Sysco; obtenir le tableau allergènes officiel avant publication.
+5. **Décisions métier Matt/Pierre :** PP-02 statut et adresse Hochelaga; PP-09 périmètre des 198 produits; PP-10 format du prix de base « dès »; PP-11 fiche Dessert possiblement manquante (17 annoncés, 16 recensés); PP-17 conserver ou retirer l'API mobile héritée.
+6. **Fiches locales :** avec la session de compte propriétaire, corriger Google Business NDG (16 h–3 h observé, cible décidée 11 h–23 h), Saint-Léonard et vérifier Apple Maps. Aucun envoi externe ou modification de plateforme n'est fait dans ce contrôle.
+7. **Après déploiement autorisé :** exécuter uniquement les contrôles de lecture prévus dans `docs/DEPLOYMENT.md`; vérifier le SHA exact, les routes de menu et le catalogue mobile. Les essais de paiement, remboursement, webhook ou impression ne sont pas simulés en production.
+
+**Terminés dans le code selon les décisions et le suivi les plus récents :** règle ramassage ×1,15 et livraison ×1,20; livraison fixe 5,00 $ / 12 FSA / 6 km / NDG; horaires 11 h–23 h; GA4 après consentement distinct; composant d'alerte fraude de marque; benchmark Jack Le Coq et page allergènes prudente. Les références historiques des blocages sont conservées ci-dessous pour audit.
+
+
 1. FAIT (code, 2026-12-10, oui à tout de Matt) : réponses PP-12 (ramassage ×1,15 confirmé en code), PP-14 (livraison = PPP maître, 5,00 $ / 12 FSA / 6 km), PP-15 (logo officiel intégré ; binaire à pousser par une session git — voir BLOCAGES), clés Clover LIVE (PP-06) et liens DoorDash/Uber (PP-03) — voir points 2 et 5.
 2. INVENTAIRE CONFIRMÉ (10 décembre à 12 h 19 HNE). Les [19 articles v3](CLOVER_LIVE_19.csv) existent chez On2GO.ca. Les [13 valeurs du maître pour cinq fiches](CLOVER_VARIANTES_13.csv) sont documentées. Vérifier les tarifs effectivement rattachés à ces articles ainsi que la publication des 19 dans la vitrine. Les trois promotions téléphoniques restent hors de cette liste.
 3. FAIT (code, 2026-12-10) : alerte fraude officielle Po Poulet intégrée (snippet verbatim Drive 2026-10-30) sur connexion, inscription, paiement, confirmation.

@@ -1,5 +1,28 @@
 # Blocages et décisions en attente — Po Poulet (popoulet.ca)
 
+## Réconciliation des blocages — état au 2026-12-10 17:36 EST
+
+Cette section prévaut sur les lignes historiques plus anciennes ci-dessous lorsqu'elles indiquent encore qu'une décision ou un travail de code est en attente. Elle ne vaut **pas** preuve de production.
+
+| Point | État courant vérifié | Ce qui reste |
+|---|---|---|
+| PP-05 / PP-18 — alerte fraude | **Code fait** selon `TASK_QUEUE.md` : snippet officiel Po Poulet intégré depuis le fichier de marque, sur connexion, inscription, paiement et confirmation. | Vérifier le rendu sur le vrai domaine après déploiement; la CI ne remplace pas cette recette. |
+| PP-08 — GA4 | **Code fait** selon `DECISIONS.md` et `TASK_QUEUE.md` : GA4 ne se charge qu'après consentement distinct préalable, choix horodaté et révocable. | Recette publique de la bannière et de la révocation une fois le site déployé. |
+| PP-12 — prix | **Décision et code faits** : ramassage web ×1,15; livraison web ×1,20. | Vérifier les montants sur un environnement marchand autorisé sans commande réelle. |
+| PP-14 — livraison | **Décision et code faits** : frais fixes 5,00 $, 12 FSA, rayon 6 km, NDG seulement (règle PPP maître reprise). | Recette de production et validation opérationnelle avant activation. |
+| PP-15 — logo/photos | Logo approuvé par Matt et fichier `public/brand/po-poulet-logo.png` présent dans l'arbre de la branche de PR. | Affichage du logo en production non vérifié; 138/198 fiches ont un visuel contrôlé, 60 n'en ont aucun et quatre attendent leur photo principale. |
+| PP-06 — Clover / paiement | Code présent; CI utilise PostgreSQL 16 éphémère. Aucun paiement réel et aucune base de production attestés. | Compte marchand et paramètres sécurisés posés par le propriétaire dans la cible Po Poulet; recette contrôlée distincte. Ne pas envoyer de secrets dans le chat. |
+| PP-07 — déploiement | PR #2 ouverte en brouillon; aucun SHA public confirmé; page d'attente publique. Déploiement délégué au développeur de Matt. | Identifiant exact de l'application Coolify Po Poulet, base PostgreSQL, sauvegarde/rollback et coordination du développeur. |
+| PP-16 — 19 articles marchands | 19 identifiants et prix de base présents dans l'inventaire On2GO; 19 absents de la vitrine observée; zéro groupe rattaché dans le relevé; 13 valeurs de variantes encore sans preuve. | Authentification Clover par Matt, rattachements des variantes, taxes des 19 et publication contrôlée. Aucun doublon à créer. |
+| PP-03 — liens de plateforme | DoorDash 27982486 explicitement interdit; lien client 41946420 non vérifié; boutique Uber Eats Po Poulet non trouvée; magasin Skip NDG non rapproché. | Export/portail marchand authentifié et confirmation d'identité; ne pas deviner ni publier de lien. |
+| PP-04 — visuels | 134 visuels principaux + quatre images de gâteau entier contrôlés; 60 fiches sans image; manifeste et originaux Po Poulet du 23 octobre manquants. | Retrouver les sources originales approuvées et vérifier chaque fiche/portion/variante. |
+| PP-02, PP-09, PP-10, PP-11, PP-17 | Décisions ou sources métier encore absentes : statut/adresse Hochelaga, portée 198 articles, format du prix de base, dessert manquant, API mobile héritée. | Décision de Matt/Pierre ou donnée maître correspondante. |
+| Données cuisine/allergènes | Factures Sysco rapprochées à dix références et 56 fiches candidates; recettes, portion et marque servie non confirmées. Aucun tableau allergène fiable dans le catalogue. | Validation cuisine et matrice allergènes officielle; ne rien inventer. |
+| Fiches locales | Code aux horaires 11 h–23 h; Google NDG affichait encore 16 h–3 h au contrôle du 10 décembre. Apple Maps : aucune fiche Po Poulet trouvée publiquement. | Mise à jour dans les comptes Google/Apple autorisés; action externe non faite. |
+
+Le domaine `popoulet.ca` affiche encore la page d'attente. Tant que l'application cible, PostgreSQL LIVE, les réglages Clover et le déploiement délégué ne sont pas certifiés, **ne pas annoncer 100 % ni activer le paiement**.
+
+
 Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP et demande à Matt, jamais deviner. Chaque ligne indique ce que le site fait en attendant.
 
 | Code | Sujet | Conflit / blocage | Ce que le site fait | Décision requise |
