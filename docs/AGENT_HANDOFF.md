@@ -1,5 +1,26 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Rapprochement du 10 décembre 2026, reprise de 93cae8a4
+
+Le [tableau par produit](RAPPROCHEMENT_CANAUX_2026-12-10.csv) compare les 198 fiches du maître v3 avec le relevé Clover On2GO généré à 14 h 52 HNE, Uber Eats NDG et DoorDash NDG 41946420. Prix en cents canadiens. Une case vide indique une correspondance non établie. Les prix de plateforme sont ceux inscrits au maître v3, qui prévoit des exceptions, dont les trois Bols Choix du Chef. Le prix marchand de base et le prix affiché en livraison ont chacun leur colonne.
+
+| Périmètre | Clover marchand | Uber Eats | DoorDash 41946420 |
+|---|---:|---:|---:|
+| Catalogue complet | 195 identifiés, 194 prix de base concordants | 191 identifiés, 183 prix concordants | 172 identifiés, 172 prix concordants |
+| 60 fiches sans aucun visuel approuvé | 57 identifiées, 57 prix de base concordants | 57 identifiées, 57 prix concordants | 51 identifiées, 51 prix concordants |
+
+Les 195 identifiants Clover sont les 176 déjà reliés par la branche et les [19 articles additionnels identifiés](CLOVER_LIVE_19.csv). Ces 19 ont chacun le prix de base attendu. Aucun de leurs IDs ne figure parmi les 179 IDs relevés sur la vitrine On2GO. Treize prix de variantes restent à prouver. Le vingtième article demandé requiert son ID ou le fichier qui définit ce lot. Les trois promotions téléphoniques complètent les 198 fiches. Les huit sous-marins DoorDash décrits « Petit » ne sont pas attribués à une longueur en pouces dans le tableau.
+
+La Poutine Steak est à 9,00 $ dans Clover, à 7,56 $ dans le champ succursale du maître et à 10,80 $ dans les deux vitrines. Le maître signale lui-même que le prix d’affiche est à confirmer. Les deux références Amande d’Uber restent distinctes des deux Amaretto. Sur Skip, le registre de la marque ne donne aucun magasin confirmé. Un export marchand daté par succursale permettrait de terminer les lignes ouvertes et de vérifier les taxes par article.
+
+Les 67 images de plateforme retrouvées sur 42 des 60 fiches ont été examinées. Les rendus sont sans le bandeau de titre attendu. Certains combos réutilisent une photo pour plusieurs quantités. Le catalogue conserve 134 photos principales et quatre photos réservées au choix Gâteau Complet. Le relevé photo détaillé et les captures de recette sont dans le dossier Drive Po Poulet.
+
+La recette isolée a reproduit un plantage de l’aide quand les liens marchands ne sont pas configurés. Le correctif couvre l’aide et la FAQ ainsi que l’orientation vers l’application d’origine pour les remboursements. Vérification du parcours d’aide Uber Eats sans transaction. Huit captures ont été réalisées sous Chromium en français, sur deux profils émulés (1440 × 900 et 390 × 844). Les trois pages menu, commande et aide sur les deux profils répondent HTTP 200. Aucun écart automatique axe sur les six vues corrigées avec les règles WCAG 2.0/2.1 A et AA sélectionnées. Les contrôles manuels et la reprise sur les appareils physiques d’origine restent ouverts. TypeScript et compilation Nitro réussis, 304 tests locaux réussis et 14 tests PostgreSQL réservés à l’environnement dédié.
+
+Le domaine public sert la page d’attente et /healthz renvoie HTTP 404. Les tests simulés d’impression et de paiement et les captures d’aide ne certifient ni une impression physique, ni un débit, ni un remboursement. Pour la suite, utiliser des pièces historiques expurgées ou une caisse de formation et ses journaux. La PR nº 2 reste en brouillon. GitHub liste une seule PR dans ce dépôt, le nº 1 est une issue, et le lien de la seconde PR demandée est attendu. Les résultats CI de la nouvelle tête sont consignés dans le commentaire final de la PR et le journal Drive.
+
+[Maître v3](https://drive.google.com/file/d/1ge1qSMsteDoOkhwZL5BKeH34U7-dCFww/view) · [Relais du catalogue marchand](https://pppmtl.com/api/public/clover-menu) · [Vitrine Clover](https://6280.cloveronline.com/menu/all) · [Uber Eats NDG](https://www.ubereats.com/ca-fr/store/po-poulet-6280-somerled-ave/Xgj94FkUTWSfj_1dBqgEzA) · [DoorDash NDG](https://www.doordash.com/store/41946420/)
+
 ## Reprise du 10 décembre après 13 h 33 HNE, depuis 641372a1
 
 Le premier nom Po Poulet isolé dans les flux d’octobre est `sous-marin-poulet_po-poulet.jpg`, commun aux 7 et 14 po. L’URL et les six ZIP de site vérifiés n’ont pas livré ses octets. Le [contrôle détaillé](PREMIUM_AND_CLOVER_REVIEW.md) et les [neuf noms de fichiers des flux](PHOTO_PISTES_FLUX_OCTOBRE.csv) évitent de reprendre la recherche par titre. Une copie OOEUF de Red Velvet a été extraite et vérifiée sur Drive. Son appartenance aux 73 reste ouverte. Les 19 noms et neuf copies déjà reliés à la récolte conservent leur décompte.

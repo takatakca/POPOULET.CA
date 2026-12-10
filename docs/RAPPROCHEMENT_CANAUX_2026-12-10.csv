@@ -1,0 +1,199 @@
+site_id,produit,categorie_v3,photo,affiche_cents,plateforme_v3_litteral_cents,id_clover,base_clover_cents,clover_id_vitrine,uber_id,uber_prix_affiche_cents,doordash_id,doordash_prix_affiche_cents
+6-mcx-frites-sauce-pepsi-croq-ou-ail,6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL),Ailes de Poulet ou Croquettes,à illustrer,1399,1679,PQTJ2AABECNZG,1399,oui,babec306-41e9-4321-b45a-a3d8e67aca73,1679,44409350199,1679
+10-mcx-frites-sauce-pepsi-croq-ou-ail,10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL),Ailes de Poulet ou Croquettes,à illustrer,1699,2039,9M2JQR3HE1VD4,1699,oui,f3c1a85c-a4a7-4918-b4e8-1d3d2fff55be,2039,44409350202,2039
+15-mcx-frites-2-sauces-pepsi-croq-ou-ail,15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL),Ailes de Poulet ou Croquettes,à illustrer,2399,2879,EF46DMNY50B54,2399,oui,5343551a-1907-435e-b1a8-cc25ff1c0d2a,2879,44409350201,2879
+25-mcx-frites-3-sauces-2-pepsi-croq-ou-ail,25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL),Ailes de Poulet ou Croquettes,à illustrer,2999,3599,GSD85QSS9EY66,2999,oui,33277144-d573-4b17-a0ec-aa07014bd0dc,3599,44409350200,3599
+3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits,3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS),Poulet frit,à illustrer,1499,1799,1Z3Q6Z3XD36J8,1499,oui,2ce6f0a2-b7fd-4c44-aceb-b77c01801f04,1799,44409350205,1799
+4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits,4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS),Poulet frit,à illustrer,1799,2159,5632F0AR37HG4,1799,oui,db84081a-a6b5-4ec0-99df-a817ac76c614,2159,44409350204,2159
+9-mcx-frites-2-sauces-2-salades-de-chou-3-pepsi-p-frits,9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS),Poulet frit,à illustrer,3999,4799,JE8906EWHC53T,3999,oui,1109cf1d-76e5-47ca-a412-402854a41459,4799,44409350203,4799
+15-mcx-2-frites-3-sauces-2-salades-de-chou-4-pepsi-p-frits,15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS),Poulet frit,à illustrer,4799,5759,J7ANNVEQHJDKE,4799,oui,c5f85981-1458-4504-8a3f-a25e76b23cb7,5759,44409350206,5759
+trio-1-2-hamburgers-frite-breuvage,Trio #1 — 2 hamburgers + frite + breuvage,Trios #1 à #18,principale,1699,2039,ZR4DKS7XCBB06,1699,oui,dafa7428-e786-4bb0-968a-fa94fd9d66ac,1919,44409350369,2039
+trio-2-cheeseburger-6-ailes-de-poulet-breuvage,Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage,Trios #1 à #18,à illustrer,1699,2039,TXR37X7C4MFQ2,1699,oui,01d9eaac-0afd-4596-8b3b-2f2277339273,2039,44409350370,2039
+trio-3-cheeseburger-double-rondelles-d-oignon-breuvage,Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage,Trios #1 à #18,principale,1699,2039,V04ZTAZFAJHER,1699,oui,26e10549-3288-4302-a556-f6ae5bb39492,2039,44409350356,2039
+trio-4-2-burgers-poulet-frite-breuvage,Trio #4 — 2 burgers poulet + frite + breuvage,Trios #1 à #18,principale,2099,2519,ZMJFXFG7DZZJ4,2099,oui,4014c360-4739-458d-8d5a-91aab8bf6fd7,2519,44409350360,2519
+trio-5-burger-poulet-6-ailes-de-poulet-breuvage,Trio #5 — Burger poulet + 6 ailes de poulet + breuvage,Trios #1 à #18,à illustrer,1699,2039,K3GJ1FFGXMXH0,1699,oui,ba31f930-681d-45d9-a444-ccf106eab1dd,2039,44409350367,2039
+trio-6-burger-double-poulet-mozza-rondelles-d-oignon-breuvage,Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage,Trios #1 à #18,principale,2099,2519,1FWV6D7D22ZA8,2099,oui,e14961bc-8e5a-46b1-ae64-980c6fd9ab2a,2519,44409350357,2519
+trio-7-2-hot-dogs-vapeur-frite-breuvage,Trio #7 — 2 hot-dogs Vapeur + frite + breuvage,Trios #1 à #18,principale,950,1140,HAB6C0ZVQCY2E,950,oui,97fd4ebf-ff2f-40d5-b538-49d9a9b4f68d,1140,44409350355,1140
+trio-8-2-hot-dogs-michigan-frites-breuvage,Trio #8 — 2 hot-dogs Michigan + frites + breuvage,Trios #1 à #18,principale,1399,1679,E98EWT00ES3FP,1399,oui,279e21a6-a6df-454c-9f16-b52164172f8d,1679,44409350368,1679
+trio-9-2-hot-dogs-supremes-fromage-bacon-frites-breuvage,Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage,Trios #1 à #18,principale,1499,1799,XYC8N674P8Q2M,1499,oui,b4f29e5b-463a-415c-9280-76565fbfe4eb,1799,44409350361,1799
+trio-10-2-pitas-shish-taouk-shawarma-ou-gyros-2-mini-poutines-2-breuvages,"Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",Trios #1 à #18,principale,2699,3239,4ZTKJ0YEVXXYP,2699,oui,48d3d3ba-714c-4f36-a3bd-56e0eacd5e51,3239,44409350354,3239
+trio-11-2-assiettes-shish-taouk-shawarma-ou-gyros-2-breuvages,"Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",Trios #1 à #18,principale,2899,3479,A9J45QQ10ZFD8,2899,oui,f5afda99-1c3d-4ac2-9db6-544daef86bab,3479,44409350358,3479
+trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2-breuvages,Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages,Trios #1 à #18,principale,3999,4799,H5QAG8XDM7KC0,3999,oui,3614e652-817d-4a32-bb76-f6e1d5275a99,4799,44409350359,4799
+trio-13-pizza-ghetti,Trio #13 — Pizza-Ghetti,Trios #1 à #18,principale,2199,2639,Z44M6DE5VS7PE,2199,oui,ca9135c8-95a0-4ffc-acf8-437f0c925521,2639,44409350362,2639
+trio-14-pizza-cesar,Trio #14 — Pizza César,Trios #1 à #18,principale,2199,2639,BR3EP9BV0MKZR,2199,oui,6dd79f7c-a42f-4741-af07-1921c16a4c5a,2639,44409350366,2639
+trio-15-pizza-lasagne,Trio #15 — Pizza Lasagne,Trios #1 à #18,principale,2299,2759,6629T4SSTRBHM,2299,oui,e1f0cb83-47ff-4604-8b8d-7fe7f3c9f208,2759,44409350363,2759
+trio-16-lasagne-salade-du-chef-breuvage,Trio #16 — Lasagne + salade du chef + breuvage,Trios #1 à #18,principale,2299,2759,KW3N9GGREQF9M,2299,oui,301a2e5b-b6b1-44fd-a497-6c5dfbe4a044,3119,44409350353,2759
+trio-17-spaghetti-salade-du-chef-breuvage,Trio #17 — Spaghetti + salade du chef + breuvage,Trios #1 à #18,principale,2199,2639,V9C01D16JPSS8,2199,oui,a18c7c52-8191-491e-8f2d-03bf60eef5d7,2879,44409350364,2639
+trio-18-deux-salades-proteinees-2-breuvages,Trio #18 — Deux salades protéinées + 2 breuvages,Trios #1 à #18,principale,2399,2879,KHQHQGJ4A8RH8,2399,oui,3dbaffdc-c33d-49ea-80bf-623510aa6eea,2879,44409350365,2879
+tacos-trio-familiale,Tacos Trio Familiale,Family Combos,à illustrer,3599,4319,MT73HS8BAH52C,3599,oui,d07a8dc5-39e4-4d6e-bd17-effd6f51b3ed,4319,44409350372,4319
+4-assiettes-libanais-au-choix,4 Assiettes Libanais au Choix,Family Combos,principale,6399,7679,G52E2A8PG9WZC,6399,oui,5f108e31-9d1c-462c-870f-cf0e9389f984,7679,44409350371,7679
+4-pita-libanais-trio-au-choix,4 Pita Libanais Trio au Choix,Family Combos,à illustrer,4599,5519,PJE3BX3HBY6XM,4599,oui,fded37c6-3b1f-4966-b63c-520f4f1b4a41,5519,44409350373,5519
+pizza-napolitaine,Pizza Napolitaine,Pizza,à illustrer,1000,1200,9Y4WYNJW8FG3P,1000,oui,b26a6c0e-9f67-4f66-8b9e-67c1e5352e00,1200,44409350213,1200
+pizza-vegetarienne,Pizza Végétarienne,Pizza,à illustrer,1100,1320,PV7K48EG1460E,1100,oui,f8f4ff2f-5ba3-49f7-9641-900c58789294,1320,44409350216,1320
+pizza-toute-garnie,Pizza Toute Garnie,Pizza,à illustrer,1100,1320,FYJ5QXV8R7VT2,1100,oui,1671bb8f-7474-4899-9cdd-2029d59c3eec,1320,44409350210,1320
+pizza-pepperonata,Pizza Pepperonata,Pizza,à illustrer,1100,1320,CZKGWVHP85VFT,1100,oui,761d5b0a-8c27-465d-86b9-2d12eef20965,1320,44409350219,1320
+pizza-poulet,Pizza Poulet,Pizza,à illustrer,1150,1380,4CPFQG1YBKJZC,1150,oui,a8cc1e04-1222-4328-83ba-40c148701de8,1380,44409350207,1380
+pizza-bacon,Pizza Bacon,Pizza,à illustrer,1150,1380,KEZWKV1KF0YBW,1150,oui,8c018de9-be07-4065-98b4-ec24239b66f1,1380,44409350217,1380
+pizza-shawarma,Pizza Shawarma,Pizza,à illustrer,1199,1439,3KEZ2GZT59MC2,1199,oui,a0ba961c-316a-4500-8bcf-18e1291c01a3,1439,44409350215,1439
+pizza-shish-taouk,Pizza Shish Taouk,Pizza,à illustrer,1199,1439,GQD4RH1JXB79R,1199,oui,0d02a200-ef7f-496f-8a89-e8f2d194d184,1439,44409350208,1439
+pizza-tacos,Pizza Tacos,Pizza,à illustrer,1199,1439,PRY82QTTQBCPT,1199,oui,1929bf8f-ee11-45df-a08a-1eadaefe9a3b,1439,44409350211,1439
+pizza-gyros,Pizza Gyros,Pizza,à illustrer,1199,1439,GDW759EPRDWHW,1199,oui,2b9c94b8-76f9-43f5-b24b-dcd1799bc432,1439,44409350209,1439
+pizza-philly-steak,Pizza Philly Steak,Pizza,à illustrer,1199,1439,BX2FTMCSA82ZE,1199,oui,087bee45-80e9-40a7-b998-5a4090e79efd,1439,44409350212,1439
+pain-magique,Pain Magique,Pizza,principale,1199,1439,1VVFQB0HF3PFG,1199,oui,7c9774c9-60f2-4572-8432-9a800a4cb4dd,1439,44409350218,1439
+pain-magique-fromage,Pain Magique Fromage,Pizza,principale,1399,1679,YDFQHHE9JCVEJ,1399,oui,9bc519a1-8081-4891-b7ba-cb29a57d6bdb,1679,44409350214,1679
+2x-pizza-petite-10,"2x Pizza Petite 10""",Double 2x Pizza,principale,2799,3359,4S0M1DB4NDS30,2799,oui,ce475d45-462f-4874-8e84-746296b5cde6,3359,44409350221,3359
+2x-pizza-moyenne-12,"2x Pizza Moyenne 12""",Double 2x Pizza,principale,3399,4079,EMNACV94ZBWBM,3399,oui,15a3f81c-dd97-4f4f-9672-c1aa62c6eabc,4079,44409350222,4079
+2x-pizza-large-14,"2x Pizza Large 14""",Double 2x Pizza,principale,4499,5399,WYEF3AJ5BY34P,4499,oui,3d8c7bf3-b7c4-40df-a1e5-e2642775995f,5399,44409350220,5399
+combo-a-pizza-petite-10-petite-poutine,"Combo A — Pizza Petite 10"" + petite poutine",Promo Pizza,principale,2499,2999,YC4VER80RB8HW,2499,oui,431109c0-dd45-44ff-a315-b66bf1ac38c3,2999,44409350224,2999
+combo-b-pizza-moyenne-12-moyenne-poutine,"Combo B — Pizza Moyenne 12"" + moyenne poutine",Promo Pizza,principale,2899,3479,R7VQ76BQP03Q6,2899,oui,0a1950c6-1ad2-40e0-a386-7d46e84cdc93,3479,44409350240,3479
+combo-c-pizza-large-14-grande-poutine,"Combo C — Pizza Large 14"" + grande poutine",Promo Pizza,principale,3499,4199,BEJCK56NNWTQW,3499,oui,48837c24-61fb-4714-95c8-e4a5fd43cedb,4199,44409350236,4199
+combo-1-pizza-bambino-2-pilons-frit-salade-et-sauce-frite-pepsi,Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi,Promo Pizza,à illustrer,2725,3270,5DJ702E4C6GGE,2725,oui,97e32bac-c197-4099-a934-46706a5d489b,3270,44409350238,3270
+combo-2-pizza-petite-3-pilons-frit-salade-et-sauce-frite-2-pepsi,Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi,Promo Pizza,à illustrer,2975,3570,26YJMPP5AB5D0,2975,oui,328acf28-fd95-4496-934f-7befaa1ef09e,3570,44409350235,3570
+combo-3-pizza-moyenne-4-pilons-frit-salade-et-sauce-frite-4-canettes-de-pepsi,Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi,Promo Pizza,à illustrer,3550,4260,K594K709BHENC,3550,oui,5e8caefe-3ac0-4eb9-a4a5-e07ba253355c,4260,44409350232,4260
+combo-4-pizza-large-5-pilons-frit-salade-et-sauce-frite-4-canettes-de-pepsi,Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi,Promo Pizza,à illustrer,4099,4919,WSB1KXAEQKEBT,4099,oui,6cac3a36-4b53-4b41-9622-8d853656f74b,4919,44409350231,4919
+combo-5-pizza-bambino-10-ailes-ou-12-croquettes-1-pepsi,Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi,Promo Pizza,à illustrer,2790,3348,3AB89W14AEZ1W,2790,oui,6fa44e31-8705-4b0a-aa53-800367309d97,3348,44409350227,3348
+combo-6-pizza-petite-12-ailes-ou-15-croquettes-2-pepsi,Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi,Promo Pizza,à illustrer,3010,3612,9RRZNJ8HDF1QT,3010,oui,48417eb3-f7c3-4b56-855a-d4c338ba9093,3612,44409350237,3612
+combo-7-pizza-moyenne-15-ailes-ou-18-croquettes-4-canettes-de-pepsi,Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi,Promo Pizza,à illustrer,3745,4494,61C09E56D4CD0,3745,oui,580afdad-9ea0-459c-8e73-aeae70a16cdb,4494,44409350229,4494
+combo-8-pizza-large-20-ailes-ou-25-croquettes-4-canettes-de-pepsi,Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi,Promo Pizza,à illustrer,4290,5148,T7RZ6YCXJ1R2A,4290,oui,cd3f5df2-047b-4bb5-8c7b-50e1514f7563,5148,44409350234,5148
+combo-9-pizza-bambino-sous-marin-pepsi,Combo #9 — Pizza Bambino + sous-marin + Pepsi,Promo Pizza,principale,2810,3372,F2GA9J2HCS7K6,2810,oui,03f71721-e000-4964-82a3-5fea365fd3e3,3372,44409350225,3372
+combo-10-pizza-petite-sous-marin-pepsi,Combo #10 — Pizza Petite + sous-marin + Pepsi,Promo Pizza,principale,3090,3708,AAY56YXMZ1S3E,3090,oui,c334cbb2-a56d-46e5-8640-a94c9b4adb8b,3708,44409350223,3708
+combo-11-pizza-moyenne-sous-marin-pepsi,Combo #11 — Pizza Moyenne + sous-marin + Pepsi,Promo Pizza,principale,3690,4428,B3R76CK0PVCJP,3690,oui,ad91531e-c6f7-40cd-acd6-8a1bf5bfff66,4428,44409350226,4428
+combo-12-pizza-large-sous-marin-pepsi,Combo #12 — Pizza Large + sous-marin + Pepsi,Promo Pizza,principale,4145,4974,6Y93X2BBAFSY8,4145,oui,e5112e3f-e4e8-4734-a97a-d8a61c6eebbd,4974,44409350233,4974
+2-pizzas-combo-deluxe-2x-bambino,2 Pizzas COMBO DELUXE — 2x Bambino,Promo Pizza,à illustrer,3299,3959,XD4QV32907P9P,3299,oui,8ca42c05-d7da-4e0f-a7c2-1a3c52c1c69f,3959,44409350241,3959
+2-pizzas-combo-deluxe-2x-petite,2 Pizzas COMBO DELUXE — 2x Petite,Promo Pizza,à illustrer,3645,4374,EK5PAZQZ545RG,3645,oui,197f4501-05c4-409d-acba-dd9cffa4be6e,4374,44409350228,4374
+2-pizzas-combo-deluxe-2x-moyenne,2 Pizzas COMBO DELUXE — 2x Moyenne,Promo Pizza,à illustrer,4045,4854,6P1030ABY1X7C,4045,oui,3fb8311d-d317-4491-97c8-c56cb9227ec9,4854,44409350230,4854
+2-pizzas-combo-deluxe-2x-large,2 Pizzas COMBO DELUXE — 2x Large,Promo Pizza,à illustrer,4395,5274,N8ZXBTCQ6ZBR0,4395,oui,16911fcb-e6b0-4812-97bb-702af20c4653,5274,44409350239,5274
+promo-une-pizza-large-14-emporter-seulement,"Promo — Une pizza large 14"" (emporter seulement)",Menu promotionnel,à illustrer,1699,2039,,,,,,44816282894,2039
+promo-repas-familial-emporter-seulement,Promo — Repas familial (emporter seulement),Menu promotionnel,à illustrer,4099,4919,,,,,,44816282895,4919
+promo-super-familial-emporter-seulement,Promo — Super familial (emporter seulement),Menu promotionnel,à illustrer,5999,7199,,,,,,44816282896,7199
+sous-marin-pepperoni-7,"Sous-marin Pepperoni — 7""",Sous-Marins,principale,900,1080,X2501K0GG3NEM,900,oui,92876931-5767-408b-8669-042e5f3e4a19,1080,,
+sous-marin-pepperoni-14,"Sous-marin Pepperoni — 14""",Sous-Marins,principale,1600,1920,MA94T8HJVCM40,1600,non,cce3de7e-abd7-455c-9c55-2e438eae8e88,1920,,
+sous-marin-shawarma-7,"Sous-marin Shawarma — 7""",Sous-Marins,principale,950,1140,DMXXWSMB26250,950,oui,03bfa9df-e894-43d0-9ef7-03cce3afeef7,1140,,
+sous-marin-shawarma-14,"Sous-marin Shawarma — 14""",Sous-Marins,principale,1750,2100,CH90NGA9NDR7W,1750,non,049636ed-f9af-4128-b6c5-8b7051b5c607,2100,,
+sous-marin-shish-taouk-7,"Sous-marin Shish Taouk — 7""",Sous-Marins,principale,950,1140,8QY1VZ96HGJKR,950,oui,abeaa6de-19b5-4ed3-9728-3cd173b0482d,1140,,
+sous-marin-shish-taouk-14,"Sous-marin Shish Taouk — 14""",Sous-Marins,principale,1750,2100,1K48X4WH0KPB0,1750,non,e076eb45-82e3-42e1-8430-a82d2aae6a4b,2100,,
+sous-marin-steak-7,"Sous-marin Steak — 7""",Sous-Marins,principale,935,1122,81JCAM9M1V9QJ,935,oui,e8aa8f90-374b-4b1a-b6ae-157a08f791fe,1122,,
+sous-marin-steak-14,"Sous-marin Steak — 14""",Sous-Marins,principale,1675,2010,QFCRG1Q716GVR,1675,non,194cc7e9-a8d6-4b77-a0f2-dc096dd5b5fc,2010,,
+sous-marin-poulet-7,"Sous-marin Poulet — 7""",Sous-Marins,principale,935,1122,0Z5KZ937VXPGW,935,oui,201e351b-f625-41fb-a7db-edcca3e91f41,1122,,
+sous-marin-poulet-14,"Sous-marin Poulet — 14""",Sous-Marins,principale,1675,2010,55JQW3ETTZRHW,1675,non,a8490686-e34c-45be-a793-41bd2fe1f9d1,2010,,
+sous-marin-gyros-7,"Sous-marin Gyros — 7""",Sous-Marins,principale,935,1122,YVZKRHA5SZWCP,935,oui,c1425f85-b6a3-40db-8736-e707ac46074e,1122,,
+sous-marin-gyros-14,"Sous-marin Gyros — 14""",Sous-Marins,principale,1675,2010,XATXFN638RDTT,1675,non,281b4abd-f852-46da-85f6-2f3afab770af,2010,,
+sous-marin-tacos-7,"Sous-marin Tacos — 7""",Sous-Marins,à illustrer,935,1122,9CJ0N85E1WPNY,935,oui,d1a93d3a-2606-40d7-90e6-e74eb116a5b8,1122,,
+sous-marin-tacos-14,"Sous-marin Tacos — 14""",Sous-Marins,à illustrer,1675,2010,F2P3J8SMZ6B2A,1675,non,226a94c4-cef5-43a5-9ee4-29a5b4a7b3d5,2010,,
+sous-marin-vegetarienne-7,"Sous-marin Végétarienne — 7""",Sous-Marins,principale,900,1080,Z2T5680QW33EA,900,oui,808bdcf9-bd07-4001-86ae-5e71e63535ac,1080,,
+sous-marin-vegetarienne-14,"Sous-marin Végétarienne — 14""",Sous-Marins,principale,1600,1920,BXFGTD1EFK3XC,1600,non,41192c10-15a4-44b1-89e7-b7ad56d69932,1920,,
+frites-maison,Frites Maison,FRITES/POUTINES,principale,449,539,N27C2RAXVV4Y8,449,oui,d51dfe85-d56d-4a04-ac48-2d699aeaddc6,539,44409350253,539
+poutine-classique,Poutine classique,FRITES/POUTINES,principale,699,839,7BF0CQ2WDEY2R,699,oui,fc0f08db-7266-42d6-afe1-fabb10acc0e7,839,44409350260,839
+poutine-tacos,Poutine Tacos,FRITES/POUTINES,principale,900,1080,BGMKG4QVXZXV2,900,oui,f688d5a4-fa61-448b-a463-b32376ddec8a,1080,44409350261,1080
+poutine-toute-garnie,Poutine Toute Garnie,FRITES/POUTINES,principale,900,1080,JJRB835A5C4V2,900,oui,3eee040b-ab00-4462-aff9-caafd65b8504,1080,44409350259,1080
+poutine-gyros,Poutine Gyros,FRITES/POUTINES,principale,900,1080,H9Q6YDCSNF218,900,oui,3b7bcdbc-197a-49a8-8f06-8dcd6320db63,1080,44409350250,1080
+poutine-italienne,Poutine Italienne,FRITES/POUTINES,principale,900,1080,V8SW1SPAEYF5P,900,oui,564792e0-4118-43ac-8f61-d2a83d1bab8c,1080,44409350257,1080
+poutine-steak,Poutine Steak,FRITES/POUTINES,principale,756,1080,AA5T55NBBQSCM,900,oui,8a493219-e7be-4777-bf4b-f6aaad4b59cd,1080,44409350254,1080
+poutine-shish-taouk,Poutine Shish Taouk,FRITES/POUTINES,principale,925,1110,TFF125JTRPYZ6,925,oui,1a063f52-874e-41f8-9372-639aa7d9823a,1110,44409350262,1110
+poutine-hot-dog,Poutine Hot-dog,FRITES/POUTINES,principale,900,1080,GHMMXTN9XTCEW,900,oui,cc21d5e8-ec3d-4cf3-ab2e-99f79413af79,1080,44409350255,1080
+poutine-bacon,Poutine Bacon,FRITES/POUTINES,principale,900,1080,0JWAY1VMJ2M2J,900,oui,a0da3d9c-96b0-4bc1-a918-c2311562d154,1080,44409350252,1080
+frites-sauce,Frites Sauce,FRITES/POUTINES,principale,674,809,48BQ2M1BCYXWP,674,oui,277e99a2-161c-4267-9d7a-6739339645cf,809,44409350256,809
+frites-michigan,Frites Michigan,FRITES/POUTINES,principale,899,1079,A5D88EY1G2B1P,899,oui,612fb5ea-7487-42b3-ba68-45640696e256,1079,44409350251,1079
+poutine-shawarma,Poutine Shawarma,FRITES/POUTINES,principale,925,1110,VNDJXW31BYDV8,925,oui,b418e6a0-119a-485d-a7d5-f798bc90bde4,1110,44409350258,1110
+big-matt,Big Matt,Casse-Croûte,principale,1000,1200,GEXZQ53GK93C0,1000,oui,aabbca47-dc05-41d8-8cc5-7afeaab24efb,1200,44409350271,1200
+rondelles-d-oignon,Rondelles d'oignon,Casse-Croûte,principale,599,719,RT6HGTMYT1F6E,599,oui,a2940c89-3d9d-43ac-bd7b-151ca447d7cb,719,,
+hot-dog-toaste,Hot-dog Toasté,Casse-Croûte,principale,299,359,H22MA0YY0R4TW,299,oui,4d6bf8db-b790-458c-bc1d-94f8af892246,359,44409350277,359
+samoussa-2-mcx,Samoussa 2(MCX),Casse-Croûte,principale,450,540,RGHG7YHPHPY1A,450,oui,4aa92b5f-d666-4dae-be98-78e63950cabd,600,44409350278,540
+empanadas,Empanadas,Casse-Croûte,principale,450,540,GRY1026TH1T6M,450,oui,6921810e-a9ca-44e3-a8f1-3a46d00ef765,540,44409350272,540
+vege-burger,Végé Burger,Casse-Croûte,principale,830,996,GX9APBAA9SG9W,830,oui,409c3377-408a-40d2-83f9-9a96535385eb,996,44409350275,996
+burger-poulet,Burger Poulet,Casse-Croûte,principale,900,1080,HT19ENNG0E2QA,900,oui,a65809bb-8d04-4c32-a372-471778c42c8a,1080,44409350269,1080
+burger-poisson,Burger Poisson,Casse-Croûte,principale,900,1080,QXSABG94QS1F0,900,oui,4fb87c6e-c28c-4b75-a452-53dc37cf9cea,1080,44409350268,1080
+philly-burger,Philly Burger,Casse-Croûte,principale,900,1080,8RRW243269DSP,900,oui,0fbd542c-61c8-4a11-aa8a-10543bb69f82,1080,44409350264,1080
+sloppy-joe,Sloppy Joe,Casse-Croûte,principale,900,1080,DRWRTRPHWEBSG,900,oui,4020175c-a910-4437-bd8b-b4edb0aadc51,1080,44409350276,1080
+hot-dog-vapeur,Hot-dog Vapeur,Casse-Croûte,principale,229,275,T2Q5GSGQA9QM6,229,oui,8352a032-ddfe-4b45-be13-97e086d0b6e5,275,44409350273,275
+hot-dog-michigan,Hot-dog Michigan,Casse-Croûte,principale,479,575,BCFQM8RZZ9GMP,479,oui,e0f10265-1b04-4590-90c3-09f399bf5b88,575,44409350266,575
+hot-dog-supreme,Hot-dog Suprême,Casse-Croûte,principale,525,630,43472J9YW6ZA0,525,oui,33619d38-7938-49f3-b0c1-6c0cbf6538f8,630,44409350267,630
+pate-jamaicain,Pâté jamaïcain,Casse-Croûte,principale,350,420,0WJWVRF0E30HY,350,oui,00c48e05-17bd-46f9-b71d-903bcaa426dc,420,44409350265,420
+hamburger,Hamburger,Casse-Croûte,principale,700,840,TNHW4S2PJPDET,700,oui,3bfd7f32-9701-49af-a46a-11a0da6b7c82,840,44409350274,840
+cheeseburger,Cheeseburger,Casse-Croûte,principale,830,996,HM49MB9XYVMWT,830,oui,4b93da1f-9195-453f-9da8-262ddfdb119d,996,44409350263,996
+pita-wrap-shish-taouk,Pita / Wrap Shish Taouk,Pita / Wrap / Assiette,principale,749,899,597X8A3860936,749,oui,94c1cdf8-df49-4fda-acdf-3a09a6f1ce4b,899,44409350292,899
+pita-wrap-viande-tacos,Pita / Wrap Viande Tacos,Pita / Wrap / Assiette,à illustrer,949,1139,NN9J8JNZM6F6P,949,oui,8aadeff8-85be-4498-87d9-f4dab27c1614,1139,44409350288,1139
+pita-wrap-souvlaki-porc,Pita / Wrap Souvlaki Porc,Pita / Wrap / Assiette,principale,899,1079,DJY7QBZW0SCCG,899,oui,b876b0e3-93b6-4c3c-b202-5949771f4f7f,1079,44409350282,1079
+pita-wrap-shawarma,Pita / Wrap Shawarma,Pita / Wrap / Assiette,principale,749,899,WVP2PV58R83VT,749,oui,3a07b6c8-8233-4d63-a048-9fef557cdf1b,899,44409350293,899
+pita-wrap-gyros,Pita / Wrap Gyros,Pita / Wrap / Assiette,principale,849,1019,R06FJ1J754K70,849,oui,d1db1572-d43b-4b20-8e61-bdcb72d87d0a,1019,44409350294,1019
+pita-wrap-souvlaki-poulet,Pita / Wrap Souvlaki Poulet,Pita / Wrap / Assiette,principale,899,1079,143A5SF8PBW3G,899,oui,178814fd-bbb1-4beb-8f40-f4455261e2d8,1079,44409350285,1079
+pita-wrap-vegetarien,Pita / Wrap Végétarien,Pita / Wrap / Assiette,à illustrer,800,960,2XP0YDZVBPT94,800,oui,8dc5f319-41a7-4fdd-8d87-e6bc9dbde7a8,960,44409350279,960
+assiette-shawarma,Assiette Shawarma,Pita / Wrap / Assiette,principale,1499,1799,KAHRY3GB43ZR8,1499,oui,359e9f4a-5760-4f1d-b02e-473cf7f37228,1799,44409350280,1799
+assiette-shish-taouk,Assiette Shish Taouk,Pita / Wrap / Assiette,principale,1499,1799,4MY54W143VJKA,1499,oui,6c7c7e46-5f52-4242-8117-a38edf89260c,2039,,
+assiette-viande-tacos,Assiette Viande Tacos,Pita / Wrap / Assiette,principale,1699,2039,XTQBFGSREN6WP,1699,oui,df6bde0a-eb86-48fd-a322-645456313d4d,2039,44409350289,2039
+assiette-gyros,Assiette Gyros,Pita / Wrap / Assiette,principale,1599,1919,1JBFM5YK1MSGT,1599,oui,b6bc0b8a-cad7-4a04-9582-e9049cfef26a,1919,44409350283,1919
+assiette-souvlaki-porc,Assiette Souvlaki Porc,Pita / Wrap / Assiette,principale,1699,2039,93A61ZY15KTWY,1699,oui,548a4163-3233-4880-b139-8a438fea1c99,2039,44409350291,2039
+assiette-souvlaki-poulet,Assiette Souvlaki Poulet,Pita / Wrap / Assiette,principale,1699,2039,D74FME072WNFE,1699,oui,78519d37-85ff-48a7-a25c-c1f923b2de5d,2039,44409350284,2039
+assiette-vegetarien,Assiette Végétarien,Pita / Wrap / Assiette,principale,1550,1860,TZJTHVQVKRHBR,1550,oui,b34c0a39-932d-4ce8-92ee-e9cc6b74bc8d,1919,44409350286,1860
+assiette-mixte-shish-taouk-shawarma,Assiette Mixte — Shish Taouk & Shawarma,Pita / Wrap / Assiette,principale,1599,1919,727Z9F3YVT1HW,1599,oui,ac227da1-d28d-4b17-8fe1-c3ad7251970c,1919,,
+pita-wrap-mixte-shish-taouk-shawarma,Pita / Wrap Mixte — Shish Taouk & Shawarma,Pita / Wrap / Assiette,principale,849,1019,MKHYNCFYDQXQY,849,oui,5630b91b-b227-4f8e-8f63-0dd70137105c,1019,44409350281,1019
+brochette-de-poulet,Brochette de Poulet,Pita / Wrap / Assiette,à illustrer,500,600,A2NDPMHHJ1HXG,500,non,157546a4-18fe-4067-8f7d-5e46fc1f4cf8,600,44816282897,600
+brochette-de-porc,Brochette de Porc,Pita / Wrap / Assiette,à illustrer,500,600,KWV4YK19EB2SP,500,non,3e563dad-5f22-47b9-91f3-926f3a359881,600,44814874098,600
+salade-grecque,Salade Grecque,Salades,principale,1249,1499,3X7W15NDS9YK4,1249,oui,e63be416-46fd-4cd2-8ee0-9372dbb0cc99,1499,44409350302,1499
+salade-steak,Salade Steak,Salades,principale,1200,1440,QE2Q885XFFT0A,1200,oui,c4123462-405c-46ef-af35-cabaa9c40a74,1440,44409350300,1440
+salade-shish-taouk,Salade Shish Taouk,Salades,principale,1200,1440,9WJ119FVZ9CZG,1200,oui,05873f21-3f44-4632-9415-55078be85479,1440,44409350297,1440
+salade-shawarma,Salade Shawarma,Salades,principale,1200,1440,4BZ1WR4YF7QDT,1200,oui,e6b188f2-d21b-40b7-8e08-56cf00668728,1440,44409350301,1440
+salade-poulet,Salade Poulet,Salades,principale,1200,1440,Q0RJH1DDQEEVY,1200,oui,e90b2b12-4b48-45ac-86d1-1912ad457072,1440,44409350296,1440
+salade-gyros,Salade Gyros,Salades,principale,1200,1440,NTAAMAH1JP1YR,1200,oui,6e94563c-8c67-406f-b79f-803339c8d331,1440,44409350295,1440
+salade-cesar,Salade César,Salades,principale,1050,1260,QHACT24KE119P,1050,oui,c8040898-fbd3-4053-8460-3e5b003830e2,1260,44409350299,1260
+salade-maison,Salade Maison,Salades,principale,950,1140,WRYSANG402512,950,oui,c0a6d35c-9140-4f27-9377-cb6c44d69bfc,1140,44409350298,1140
+nachos-steak,Nachos Steak,Mexicain,principale,1599,1919,NRZZ3XN458F8E,1599,oui,b18df00c-d82f-4343-8452-fadbf59661aa,1919,44409350316,1919
+quesadillas-steak,Quesadillas Steak,Mexicain,principale,1299,1559,7EF6BC6506X2A,1299,oui,23933e5d-1f40-494c-8a40-bad0c74333ba,1559,44409350307,1559
+tacos-boeuf-viande-hache,Tacos Boeuf (Viande Hache),Mexicain,à illustrer,429,515,K199BVVZJ3WEP,429,oui,61f8cf8f-864f-4cd3-be08-d1009b199b77,515,44409350308,515
+quesadillas-buf,Quesadillas Bœuf,Mexicain,principale,1249,1499,XN2YG06BHX63W,1249,oui,d0d90ba1-0bca-4767-bb40-23ffaed50808,1599,44409350314,1499
+quesadillas-poulet,Quesadillas Poulet,Mexicain,principale,1299,1559,G9ZZ2BG8P5J7P,1299,oui,3af4c021-b2ee-4452-82a4-025852a881d3,1559,44409350303,1559
+nachos-buf,Nachos Bœuf,Mexicain,principale,1499,1799,43W3XWAZ78VKA,1499,oui,3e2fb6c4-d261-47df-80fc-04c5df40ac4a,1799,44409350313,1799
+nachos-poulet,Nachos Poulet,Mexicain,principale,1599,1919,DAZQFAT9RX7DY,1599,oui,021dcc45-1501-4b45-a220-778ead633843,1919,44409350304,1919
+tacos-haricots-noir,Tacos Haricots Noir,Mexicain,principale,389,467,9VT50FXQ4RFA6,389,oui,f8f5bf1c-a496-4d22-94cb-4cce6b7a65b4,467,44409350318,467
+tacos-poulet,Tacos Poulet,Mexicain,principale,479,575,JDE3K8K9ETDB2,479,oui,6e5589f7-5aa0-4913-8e70-4ccb58519241,575,44409350312,575
+tacos-steak,Tacos Steak,Mexicain,principale,479,575,CC2JG7EYN9QTG,479,oui,b93188f4-3589-46d0-941e-53303cc0d47e,575,44409350309,575
+quesadillas-haricots-noirs,Quesadillas Haricots Noirs,Mexicain,principale,1149,1379,TQ3WPBPYVFH20,1149,oui,4ea6e4d5-0a9f-4bc3-9b28-5e0a818ec4c0,1479,44409350319,1379
+burritos-haricots-noirs,Burritos Haricots Noirs,Mexicain,principale,849,1019,CSH40D9HQ784J,849,oui,bfba82f8-00b8-4c7e-b1cb-d92de9162d2c,1019,44409350306,1019
+burritos-buf,Burritos Bœuf,Mexicain,principale,949,1139,D7D8QVXBP0HSJ,949,oui,cc0b19e1-1fcd-4c55-b509-b53dc10fcc00,1139,44409350305,1139
+burritos-poulet,Burritos Poulet,Mexicain,principale,999,1199,TJFWSWFXW2XDP,999,oui,dfc32e29-f530-4404-a02f-2c6be8cb960e,1199,44409350310,1199
+burritos-steak,Burritos Steak,Mexicain,principale,999,1199,Q8T19M23HZB8P,999,oui,19dad996-5a9a-4245-a345-5367c16f8374,1199,44409350311,1199
+nachos-haricots-noirs,Nachos Haricots Noirs,Mexicain,principale,1149,1379,PSV66A91RNA7E,1149,oui,326db465-6a85-4971-b00d-88ab379ccbea,1379,44409350317,1379
+nachos-fromage-en-sauce,Nachos Fromage en Sauce,Mexicain,principale,999,1199,HY7370H42A8PJ,999,oui,25190510-ec4f-482f-8a08-7f3f71658ccd,1199,44409350315,1199
+lasagne,Lasagne,Spaghetti / Lasagne,principale,1699,2039,91C07N6A2VDHA,1699,oui,a4c4f70f-0357-4f18-94c9-2f945f1601af,2039,44409350320,2039
+spaghetti-gratinee,Spaghetti gratinée,Spaghetti / Lasagne,principale,1599,1919,1NM1MXQ5QY48P,1599,oui,1e51c522-1a18-4515-bab2-e5ce7245538d,1919,44409350322,1919
+spaghetti-reguliere,Spaghetti régulière,Spaghetti / Lasagne,principale,1199,1439,G3XSH4PG07478,1199,oui,4a723fd6-98ce-4bc5-97d4-1331349ee068,1439,44409350321,1439
+gateau-nutella,Gâteau Nutella,Desserts,principale,799,959,PKW78B88KZHPY,799,oui,a6b491bd-92c7-4753-8205-eb684c42b143,959,44409350330,959
+cheesecake-oreo,Cheesecake Oreo,Desserts,format entier,825,990,9BH4C37D32D98,825,oui,7207ec99-7910-427e-84d0-4cfbc41ccbcc,990,44409350325,990
+gateau-skor,Gâteau Skor,Desserts,principale,799,959,9VT6C1M23DNAR,799,oui,9f8f011a-e887-430f-8e3b-be8fd6c86625,959,44409350332,959
+gateau-oreo,Gâteau Oréo,Desserts,principale,799,960,9PZ89C9Y5VJA0,799,oui,8fbbaf3d-979c-4455-a80f-a1590664e4dc,960,44409350323,960
+gateau-citron,Gâteau Citron,Desserts,principale,799,959,QBQDDD7V8TG68,799,oui,dff9151e-5849-4668-9845-5b433db54272,959,44409350328,959
+gateau-carotte,Gâteau Carotte,Desserts,principale,799,959,T12CC1Z7W38ZM,799,oui,a85e7830-b629-4706-8857-c5695162e278,959,44409350324,959
+gateau-amaretto,Gâteau Amaretto,Desserts,principale,799,959,XG8BV51VSMRG4,799,oui,,,44409350331,959
+gateau-ferrero-rocher,Gâteau Ferrero Rocher,Desserts,principale,799,959,E7T25Y1XPHN3A,799,oui,4283c4a8-7032-4d99-8216-4ea3ad9e667e,959,44409350334,959
+gateau-red-velvet,Gâteau Red Velvet,Desserts,principale,799,959,Z68DXWMMA7B6W,799,oui,cda0a848-4a81-4231-8d0a-e02bc2d09e49,959,44409350326,959
+cheesecake-fraise,Cheesecake Fraise,Desserts,format entier,825,990,7BD48QYNE30F6,825,oui,c8704f3d-52bb-44dc-ba76-483fc29f3bd2,990,44409350337,990
+cheesecake-amaretto,Cheesecake Amaretto,Desserts,format entier,825,990,CN917JJCM514Y,825,oui,,,44409350329,990
+cheesecake-pistache,Cheesecake Pistache,Desserts,format entier,825,990,6JV0JDXBMS79A,825,oui,941e6ba7-a180-4b2a-9734-fb48de30bc2d,990,44409350336,990
+crepe,Crêpe,Desserts,à illustrer,1000,1200,FM3GRQBRXJT5M,1000,oui,dbfe434f-b166-4054-9cc1-a8ac4c638d3f,1200,44409350335,1200
+gaufre,Gaufre,Desserts,à illustrer,1300,1560,4RZHQEWZ5EZ8W,1300,oui,e80aa457-2cda-477a-8d68-3ae6dcaddc18,1560,44409350327,1560
+gateau-entier-au-choix,Gâteau entier — au choix,Desserts,principale,5895,7074,S0FPE1V152D96,5895,non,,,44816282898,7074
+cheesecake-entier-au-choix,Cheesecake entier — au choix,Desserts,principale,6000,7200,2AGCM8TRCJ4H2,6000,non,,,44814874099,7200
+slush,Slush,Breuvages,principale,342,410,XBC44J0XGW846,342,oui,05f5ac1c-e049-4508-b6f0-15611a854bef,410,44409350344,410
+root-beer,Root Beer,Breuvages,principale,300,360,BMVW3SX774K7G,300,oui,47a5b987-f547-4476-9f98-58ac22af0cae,360,44409350342,360
+7up,7UP,Breuvages,principale,300,360,96JJ7KK0059J6,300,oui,44c8533b-583d-42e8-95ae-0e798d908fe9,360,44409350346,360
+orange-crush,Orange Crush,Breuvages,principale,300,360,SVDF5RFFFHAPY,300,oui,b89847c1-2bf2-4ca9-bc81-5bc3c647a818,360,44409350338,360
+cream-soda,Cream Soda,Breuvages,principale,300,360,E2D6NW8BY4ZNR,300,oui,cb23fcec-86fa-4a4f-a5a4-99b9799ab149,360,44409350347,360
+ginger-ale,Ginger Ale,Breuvages,principale,300,360,Z98BT09DS5GRT,300,oui,bad0a22c-6f85-4665-bbc3-b470f7ec08c9,360,44409350341,360
+coca-cola-coke,Coca-Cola / Coke,Breuvages,principale,300,360,6CE1CW5KW31MT,300,oui,ddbf2e39-4b1c-4a8e-bde1-a39074ace7a6,360,44409350345,360
+bouteille-d-eau,Bouteille d'eau,Breuvages,principale,300,360,5187NBRCYT454,300,oui,de2ff9f9-406f-4c12-be6c-a423971ae173,360,44409350340,360
+pepsi,Pepsi,Breuvages,principale,300,360,JX7E4HAPBSHAA,300,oui,f3bbd5c9-7d82-4548-b3dd-8587fbb9cc61,360,44409350343,360
+diet-pepsi,Diet Pepsi,Breuvages,principale,300,360,NPJQXA39K0QNA,300,oui,df215730-25b1-4310-999d-087a4551ffe2,360,44409350339,360
+1-pilon-de-poulet,(1) PILON DE POULET,EXTRA,à illustrer,350,420,DMC178ED7GTPC,350,oui,d87cabea-a6c9-4474-823a-7d2dad3b75a7,420,44409350348,420
+1-ail-de-poulet,(1) AIL DE POULET,EXTRA,à illustrer,150,180,9YX4SG4B5KGPC,150,oui,90b712f1-3ea0-47e3-88f4-4b2005fa10ba,180,44409350351,180
+salade-de-choux,SALADE DE CHOUX,EXTRA,principale,150,180,YR956YC5NHQQG,150,oui,94cb2e12-8dad-4eba-94ea-fa7b1a3b5edd,180,44409350350,180
+2-fromage-feta,(2) FROMAGE FETA,EXTRA,à illustrer,279,399,SH6288Z189A7W,279,oui,545b6891-c0b8-410f-88aa-4db2580b26da,399,44409350349,399
+sauce-extra,Sauce extra,EXTRA,à illustrer,150,180,035CF7FXSVT8M,150,non,660cf28d-4ffe-43d8-a777-ae22dd1d3d46,180,,
+extra-garniture-salades,Extra garniture — salades,EXTRA,à illustrer,350,420,NCE8SSAC7AZPM,350,non,9943f438-1af0-4fdb-9d89-14e2ac4c7abd,420,,
+extra-sauce-burgers,Extra sauce — burgers,EXTRA,à illustrer,100,120,417DVN1P6BRQ0,100,non,0dd6ab99-3720-467d-8b48-54a77eec566c,120,,
+extra-pizza-fromage,Extra pizza — Fromage,EXTRA,à illustrer,399,479,QSDKK3V7G0QVM,399,non,df4bd43b-0fda-46ae-ac65-990b3ff5b6cf,479,,
+extra-pizza-garniture,Extra pizza — Garniture,EXTRA,à illustrer,200,240,HPQVSR4FMTAYT,200,non,0aa09dc2-5e52-4e09-b40e-b467c6af0c82,240,,
+extra-pizza-viande,Extra pizza — Viande,EXTRA,à illustrer,399,479,RFM3JDQDXNE56,399,non,6f5b843b-0bf5-4b50-b1a2-0bf460bbd38a,479,,
+substitution-petite-poutine,Substitution — petite poutine,EXTRA,à illustrer,400,480,0R7QXJAEN3YBE,400,non,149f9fde-96f9-411b-b58f-2221e92245d7,480,,
+bol-choix-du-chef-salade-reguliere,Bol Choix du Chef — Salade régulière,Bol Choix du Chef,à illustrer,699,979,GC1HT080BVSXA,699,oui,bf992e65-997b-4880-9595-ad65756fe379,979,44814874117,979
+bol-choix-du-chef-salade-cesar,Bol Choix du Chef — Salade César,Bol Choix du Chef,à illustrer,899,1259,GK36S0FD949R4,899,oui,19b97cd4-a537-49c8-98f7-d299b5410024,1259,44814874361,1259
+bol-choix-du-chef-salade-grecque,Bol Choix du Chef — Salade grecque,Bol Choix du Chef,à illustrer,1099,1539,S4ER0SF250TRM,1099,oui,af767a53-99c2-4193-a56f-2ba132eb00a3,1539,44816282899,1539

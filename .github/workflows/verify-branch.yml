@@ -101,6 +101,14 @@ jobs:
           assert.equal(menu.status, 200);
           assert.match(await menu.text(), /Po Poulet/i);
 
+          for (const path of ["/support", "/faq"]) {
+            const page = await get(path);
+            assert.equal(page.status, 200, path);
+            const markup = await page.text();
+            assert.doesNotMatch(markup, /This page didn.t load/i, path);
+            assert.match(markup, /DoorDash/i, path);
+          }
+
           const response = await get("/api/mobile/v1/catalog");
           assert.equal(response.status, 200);
           const catalog = await response.json();

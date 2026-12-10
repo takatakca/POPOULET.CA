@@ -1,3 +1,6 @@
+2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 93cae8a4, catalogue 198/198 rapproché, Clover 195 IDs, Uber 191, DoorDash 172, 67 visuels examinés, aide et accessibilité corrigées. | Export Skip et taxes, visuels approuvés, 20e ID, appareils physiques et lien de la seconde PR. SHA et CI dans les deux journaux.
+
+
 2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 641372a1, six ZIP et huit flux rapprochés, neuf noms candidats dont le sous-marin Poulet 7/14 po, un JPG OOEUF extrait sur Drive, huit réserves précisées. Catalogue 138/198. | Retrouver photos-premium/manifest.md et les dix originaux Po Poulet sur une sauvegarde du poste d’octobre. SHA et CI de cette passe dans les deux journaux.
 
 2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 24df7f1f (CI 131/132 réussies), 134 photos principales et quatre fiches illustrées au format Gâteau Complet. Neuf JPG historiques récupérés, 45 autres JPG examinés, 13 variantes du maître documentées. | 60 fiches sans visuel, quatre photos de parts, dix originaux Po Poulet, huit affiches, manifeste intégral, publication Clover et cible Coolify. SHA et contrôles CI finaux dans la PR nº 2.
