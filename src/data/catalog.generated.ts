@@ -701,7 +701,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 63.99,
     compareAtPrice: null,
     posterPrice: 63.99,
-    image: "",
+    image: "/menu/popoulet/4-assiettes-libanais-au-choix.webp",
     modifierGroups: [],
   },
   {
@@ -1098,7 +1098,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 27.99,
     compareAtPrice: null,
     posterPrice: 27.99,
-    image: "",
+    image: "/menu/popoulet/2x-pizza-petite-10.webp",
     modifierGroups: [],
   },
   {
@@ -1115,7 +1115,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 33.99,
     compareAtPrice: null,
     posterPrice: 33.99,
-    image: "",
+    image: "/menu/popoulet/2x-pizza-moyenne-12.webp",
     modifierGroups: [],
   },
   {
@@ -1132,7 +1132,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 44.99,
     compareAtPrice: null,
     posterPrice: 44.99,
-    image: "",
+    image: "/menu/popoulet/2x-pizza-large-14.webp",
     modifierGroups: [],
   },
   {
@@ -1404,7 +1404,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 32.99,
     compareAtPrice: null,
     posterPrice: 32.99,
-    image: "",
+    image: "/menu/popoulet/2-pizzas-combo-deluxe-2x-bambino.webp",
     modifierGroups: [],
   },
   {
@@ -2298,7 +2298,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.0,
     compareAtPrice: null,
     posterPrice: 9.0,
-    image: "",
+    image: "/menu/popoulet/poutine-tacos.webp",
     modifierGroups: [
       {
         id: "size",
@@ -2838,7 +2838,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.3,
     compareAtPrice: null,
     posterPrice: 8.3,
-    image: "",
+    image: "/menu/popoulet/vege-burger.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3322,7 +3322,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.49,
     compareAtPrice: null,
     posterPrice: 7.49,
-    image: "",
+    image: "/menu/popoulet/pita-wrap-shish-taouk.webp",
     modifierGroups: [
       {
         id: "size",
@@ -3430,7 +3430,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.99,
     compareAtPrice: null,
     posterPrice: 8.99,
-    image: "",
+    image: "/menu/popoulet/pita-wrap-souvlaki-porc.webp",
     modifierGroups: [
       {
         id: "size",
@@ -3484,7 +3484,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.49,
     compareAtPrice: null,
     posterPrice: 7.49,
-    image: "",
+    image: "/menu/popoulet/pita-wrap-shawarma.webp",
     modifierGroups: [
       {
         id: "size",
@@ -3538,7 +3538,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.49,
     compareAtPrice: null,
     posterPrice: 8.49,
-    image: "",
+    image: "/menu/popoulet/pita-wrap-gyros.webp",
     modifierGroups: [
       {
         id: "size",
@@ -3592,7 +3592,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.99,
     compareAtPrice: null,
     posterPrice: 8.99,
-    image: "",
+    image: "/menu/popoulet/pita-wrap-souvlaki-poulet.webp",
     modifierGroups: [
       {
         id: "size",
@@ -3791,7 +3791,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "",
+    image: "/menu/popoulet/assiette-viande-tacos.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3926,7 +3926,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "",
+    image: "/menu/popoulet/assiette-souvlaki-poulet.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -4060,7 +4060,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.49,
     compareAtPrice: null,
     posterPrice: 8.49,
-    image: "",
+    image: "/menu/popoulet/pita-wrap-mixte-shish-taouk-shawarma.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4227,7 +4227,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.49,
     compareAtPrice: null,
     posterPrice: 12.49,
-    image: "",
+    image: "/menu/popoulet/salade-grecque.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4255,7 +4255,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.0,
     compareAtPrice: null,
     posterPrice: 12.0,
-    image: "",
+    image: "/menu/popoulet/salade-steak.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4338,7 +4338,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.0,
     compareAtPrice: null,
     posterPrice: 12.0,
-    image: "",
+    image: "/menu/popoulet/salade-poulet.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4365,7 +4365,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.0,
     compareAtPrice: null,
     posterPrice: 12.0,
-    image: "",
+    image: "/menu/popoulet/salade-gyros.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4393,7 +4393,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 10.5,
     compareAtPrice: null,
     posterPrice: 10.5,
-    image: "",
+    image: "/menu/popoulet/salade-cesar.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4421,7 +4421,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.5,
     compareAtPrice: null,
     posterPrice: 9.5,
-    image: "",
+    image: "/menu/popoulet/salade-maison.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4639,7 +4639,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.99,
     compareAtPrice: null,
     posterPrice: 12.99,
-    image: "",
+    image: "/menu/popoulet/quesadillas-poulet.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -4774,7 +4774,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 3.89,
     compareAtPrice: null,
     posterPrice: 3.89,
-    image: "",
+    image: "/menu/popoulet/tacos-haricots-noir.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4829,7 +4829,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 4.79,
     compareAtPrice: null,
     posterPrice: 4.79,
-    image: "",
+    image: "/menu/popoulet/tacos-poulet.webp",
     modifierGroups: [
       {
         id: "size",
@@ -4884,7 +4884,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 4.79,
     compareAtPrice: null,
     posterPrice: 4.79,
-    image: "",
+    image: "/menu/popoulet/tacos-steak.webp",
     modifierGroups: [
       {
         id: "size",
@@ -5074,7 +5074,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.99,
     compareAtPrice: null,
     posterPrice: 9.99,
-    image: "",
+    image: "/menu/popoulet/burritos-poulet.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -5301,7 +5301,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-nutella.webp",
     modifierGroups: [],
   },
   {
@@ -5334,7 +5334,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-skor.webp",
     modifierGroups: [],
   },
   {
@@ -5351,7 +5351,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-oreo.webp",
     modifierGroups: [],
   },
   {
@@ -5367,7 +5367,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-citron.webp",
     modifierGroups: [],
   },
   {
@@ -5383,7 +5383,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-carotte.webp",
     modifierGroups: [],
   },
   {
@@ -5400,7 +5400,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-amaretto.webp",
     modifierGroups: [],
   },
   {
@@ -5417,7 +5417,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-ferrero-rocher.webp",
     modifierGroups: [],
   },
   {
@@ -5434,7 +5434,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-red-velvet.webp",
     modifierGroups: [],
   },
   {
@@ -5762,7 +5762,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 1.5,
     compareAtPrice: null,
     posterPrice: 1.5,
-    image: "",
+    image: "/menu/popoulet/salade-de-choux.webp",
     modifierGroups: [],
   },
   {

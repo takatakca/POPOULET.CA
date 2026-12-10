@@ -376,7 +376,7 @@
    "price": 63.99,
    "formats": [],
    "description": "4 assiettes libanaises composées au choix, avec riz et accompagnements. Combo familial de cuisine libanaise pour quatre personnes.",
-   "image": null,
+   "image": "/menu/popoulet/4-assiettes-libanais-au-choix.webp",
    "visual_ref": "« 4 Assiettes Libanais au Choix » (DAHMtfdnuOU)"
   },
   {
@@ -669,7 +669,7 @@
    "price": 27.99,
    "formats": [],
    "description": "2 pizzas petites 10 pouces au choix des garnitures. Combo de deux pizzas petit format.",
-   "image": null,
+   "image": "/menu/popoulet/2x-pizza-petite-10.webp",
    "visual_ref": "« 2x Pizza Petite 10\" » (DAGlXTdSDlI)"
   },
   {
@@ -679,7 +679,7 @@
    "price": 33.99,
    "formats": [],
    "description": "2 pizzas moyennes 12 pouces au choix des garnitures. Combo de deux pizzas format moyen.",
-   "image": null,
+   "image": "/menu/popoulet/2x-pizza-moyenne-12.webp",
    "visual_ref": "« 2x Pizza Moyenne 12\" » (DAGlXS9ahE4)"
   },
   {
@@ -689,7 +689,7 @@
    "price": 44.99,
    "formats": [],
    "description": "2 pizzas larges 14 pouces au choix des garnitures. Combo de deux pizzas grand format.",
-   "image": null,
+   "image": "/menu/popoulet/2x-pizza-large-14.webp",
    "visual_ref": "« 2x Pizza Large 14\" » (DAGlXV_LS48)"
   },
   {
@@ -849,7 +849,7 @@
    "price": 32.99,
    "formats": [],
    "description": "Combo deluxe : 2 pizzas bambino au choix des garnitures. Combo de deux pizzas petit format.",
-   "image": null,
+   "image": "/menu/popoulet/2-pizzas-combo-deluxe-2x-bambino.webp",
    "visual_ref": "« 2 Pizzas COMBO DELUXE— 2x Bambino » (DAHMttZAZ6s)"
   },
   {
@@ -1134,7 +1134,7 @@
     }
    ],
    "description": "Poutine tacos : frites, fromage en grains, sauce et garniture tacos aux épices mexicaines. Poutine mexicaine.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-tacos.webp",
    "visual_ref": "« Poutine Tacos » (DAHMQ5h1F6Y)"
   },
   {
@@ -1412,7 +1412,7 @@
    "price": 8.3,
    "formats": [],
    "description": "Végé burger : galette végétarienne et garnitures dans un pain à burger. Burger végétarien de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/vege-burger.webp",
    "visual_ref": "« Végé Burger » (DAHMttEYzTk)"
   },
   {
@@ -1527,7 +1527,7 @@
     }
    ],
    "description": "Pita shish taouk : poulet shish taouk mariné et grillé, roulé dans un pain pita avec garnitures. Wrap libanais au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/pita-wrap-shish-taouk.webp",
    "visual_ref": "« Pita/Wrap Shish Taouk » (DAHMKV4rOnc)"
   },
   {
@@ -1557,7 +1557,7 @@
     }
    ],
    "description": "Pita souvlaki de porc : porc souvlaki grillé, roulé dans un pain pita avec garnitures. Wrap grec au porc.",
-   "image": null,
+   "image": "/menu/popoulet/pita-wrap-souvlaki-porc.webp",
    "visual_ref": "« Pita / Wrap Souvlaki Porc » (DAHMLQ6hgus)"
   },
   {
@@ -1572,7 +1572,7 @@
     }
    ],
    "description": "Pita shawarma : viande shawarma, roulée dans un pain pita avec garnitures. Wrap libanais au shawarma.",
-   "image": null,
+   "image": "/menu/popoulet/pita-wrap-shawarma.webp",
    "visual_ref": "« Pita / Wrap Shawarma » (DAHMLVQBscU)"
   },
   {
@@ -1587,7 +1587,7 @@
     }
    ],
    "description": "Pita gyros : viande gyros, roulée dans un pain pita avec garnitures. Wrap grec au gyros.",
-   "image": null,
+   "image": "/menu/popoulet/pita-wrap-gyros.webp",
    "visual_ref": "« Pita / Wrap Gyros » (DAHMLa4slP0)"
   },
   {
@@ -1602,7 +1602,7 @@
     }
    ],
    "description": "Pita souvlaki de poulet : poulet souvlaki grillé, roulé dans un pain pita avec garnitures. Wrap grec au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/pita-wrap-souvlaki-poulet.webp",
    "visual_ref": "« Pita / Wrap Souvlaki Poulet » (DAHMLRIJ6p4)"
   },
   {
@@ -1647,7 +1647,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Assiette viande tacos : viande tacos assaisonnée, riz et accompagnements. Assiette mexicaine.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-viande-tacos.webp",
    "visual_ref": "« Assiette Viande Tacos » (DAHMLkixNaw)"
   },
   {
@@ -1677,7 +1677,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Assiette souvlaki de poulet : brochette de poulet grillée, riz et accompagnements. Assiette grecque au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-souvlaki-poulet.webp",
    "visual_ref": "« Assiette Souvlaki Poulet » (DAHMLtGVvzA)"
   },
   {
@@ -1712,7 +1712,7 @@
     }
    ],
    "description": "Pita mixte shish taouk et shawarma : poulet shish taouk et viande shawarma, roulés dans un pain pita avec garnitures. Wrap libanais mixte.",
-   "image": null,
+   "image": "/menu/popoulet/pita-wrap-mixte-shish-taouk-shawarma.webp",
    "visual_ref": "« Pita / Wrap Mixte — Shish Taouk & Shawarma » (DAHMLh2ammw)"
   },
   {
@@ -1765,7 +1765,7 @@
     }
    ],
    "description": "Salade grecque : laitue, tomates, concombre, olives et fromage feta. Salade méditerranéenne.",
-   "image": null,
+   "image": "/menu/popoulet/salade-grecque.webp",
    "visual_ref": "« Salade Grecque » (DAHMdfOGFNw)"
   },
   {
@@ -1780,7 +1780,7 @@
     }
    ],
    "description": "Salade au steak : salade verte avec morceaux de steak grillé. Salade repas protéinée au bœuf.",
-   "image": null,
+   "image": "/menu/popoulet/salade-steak.webp",
    "visual_ref": "« Salade Steak » (DAHMdQXLNj0)"
   },
   {
@@ -1825,7 +1825,7 @@
     }
    ],
    "description": "Salade au poulet : salade verte avec poulet grillé. Salade repas au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/salade-poulet.webp",
    "visual_ref": "« Salade Poulet » (DAHMdbDkuEw)"
   },
   {
@@ -1840,7 +1840,7 @@
     }
    ],
    "description": "Salade gyros : salade verte avec viande gyros. Salade repas grecque.",
-   "image": null,
+   "image": "/menu/popoulet/salade-gyros.webp",
    "visual_ref": "« Salade Gyros » (DAHMdVMSp4g)"
   },
   {
@@ -1855,7 +1855,7 @@
     }
    ],
    "description": "Salade César : laitue, parmesan et vinaigrette crémeuse. Salade d'entrée et accompagnement.",
-   "image": null,
+   "image": "/menu/popoulet/salade-cesar.webp",
    "visual_ref": "« Salade César » (DAHMdWqW5rw)"
   },
   {
@@ -1870,7 +1870,7 @@
     }
    ],
    "description": "Salade maison : salade verte et légumes frais. Salade d'entrée et accompagnement.",
-   "image": null,
+   "image": "/menu/popoulet/salade-maison.webp",
    "visual_ref": "« Salade Maison » (DAHMdciSYPY)"
   },
   {
@@ -1925,7 +1925,7 @@
    "price": 12.99,
    "formats": [],
    "description": "Quesadillas au poulet : tortilla grillée avec poulet et fromage fondu. Quesadilla mexicaine au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/quesadillas-poulet.webp",
    "visual_ref": "« Quesadillas Poulet » (DAHL_0qquXc)"
   },
   {
@@ -1960,7 +1960,7 @@
     }
    ],
    "description": "Tacos aux haricots noirs : tortilla garnie de haricots noirs assaisonnés. Tacos végétarien mexicain.",
-   "image": null,
+   "image": "/menu/popoulet/tacos-haricots-noir.webp",
    "visual_ref": "« Tacos Haricots Noir » (DAHL_vASbfk)"
   },
   {
@@ -1975,7 +1975,7 @@
     }
    ],
    "description": "Tacos au poulet : tortilla garnie de poulet assaisonné. Tacos mexicain au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/tacos-poulet.webp",
    "visual_ref": "« Tacos Poulet » (DAHL_xHfJn4)"
   },
   {
@@ -1990,7 +1990,7 @@
     }
    ],
    "description": "Tacos au steak : tortilla garnie de morceaux de steak assaisonnés. Tacos mexicain au bœuf.",
-   "image": null,
+   "image": "/menu/popoulet/tacos-steak.webp",
    "visual_ref": "« Tacos Steak » (DAHL_x_l5IQ)"
   },
   {
@@ -2030,7 +2030,7 @@
    "price": 9.99,
    "formats": [],
    "description": "Burrito au poulet : tortilla roulée avec poulet et garnitures. Burrito mexicain au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/burritos-poulet.webp",
    "visual_ref": "« Burritos Poulet » (DAHL_9j2NX8)"
   },
   {
@@ -2100,7 +2100,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau au Nutella : gâteau au chocolat et à la pâte de noisettes Nutella. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-nutella.webp",
    "visual_ref": "« Gâteau Nutella » (DAHL9nVzPPI)"
   },
   {
@@ -2120,7 +2120,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau Skor : gâteau au caramel et au chocolat Skor. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-skor.webp",
    "visual_ref": "« Gâteau Skor » (DAHL9mSLfUM)"
   },
   {
@@ -2130,7 +2130,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau Oréo : gâteau aux biscuits Oréo et à la crème, au chocolat. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-oreo.webp",
    "visual_ref": "« Gâteau Oreo » (DAHL9plnJ9g)"
   },
   {
@@ -2140,7 +2140,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau au citron : gâteau parfumé au citron. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-citron.webp",
    "visual_ref": "« Gâteau Citron » (DAHL9XjjKT4)"
   },
   {
@@ -2150,7 +2150,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau aux carottes : gâteau épicé aux carottes. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-carotte.webp",
    "visual_ref": "« Gâteau Carotte » (DAHL9VEucdc)"
   },
   {
@@ -2160,7 +2160,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau à l'amaretto : gâteau parfumé à l'amande et à l'amaretto. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-amaretto.webp",
    "visual_ref": "« Gâteau Amaretto » (DAHL55tt8ek)"
   },
   {
@@ -2170,7 +2170,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau Ferrero Rocher : gâteau au chocolat et aux noisettes Ferrero Rocher. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-ferrero-rocher.webp",
    "visual_ref": "« Gâteau Ferrero Rocher » (DAHL9WKzVpo)"
   },
   {
@@ -2180,7 +2180,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau red velvet : gâteau au cacao avec glaçage crémeux. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-red-velvet.webp",
    "visual_ref": "« Gâteau Red Velvet » (DAHL9gi8-94)"
   },
   {
@@ -2389,7 +2389,7 @@
    "price": 1.5,
    "formats": [],
    "description": "Salade de choux : chou râpé avec vinaigrette crémeuse. Accompagnement pour poulet frit.",
-   "image": null,
+   "image": "/menu/popoulet/salade-de-choux.webp",
    "visual_ref": "« SALADE DE CHOUX » (DAHMt0VMHwE)"
   },
   {

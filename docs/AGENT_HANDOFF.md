@@ -76,3 +76,7 @@ Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success,
 ## Reprise du 10 décembre 2026 — Codex
 
 CI #75 (48552869107 push) et #76 (48552886225 PR) SUCCESS sur 884bb2e805ebd1d37489701822310c6e9dbc1cd1. Contrôle des 17 premiers trios dans Canva : 14 associés (1, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17), rendus officiels de page convertis en WebP et stockés sur la branche. Trios 2 et 5 retenus pour vérification du compte des six ailes ; trio 9 écarté car le visuel montre un seul hot-dog et de la poutine. Prochaine étape : contrôler les autres références Canva et retrouver le lot premium local avec son manifeste. Clover 0/19 ; aucune intervention DoorDash NDG, fusion ou mise en production.
+
+### Deuxième lot
+
+CI #77 (48554488101) et #78 (48554506605) SUCCESS sur 5f15b58143073a3816e820df953ab0c477495c9c. Deuxième lot : 62 rendus supplémentaires inspectés, 35 associations ajoutées ; total 49/198, 79 rendus inspectés. La table docs/PHOTO_MAPPING_REVIEW.csv contient les correspondances et les motifs des 30 visuels inspectés laissés en attente. Les 10 fichiers premium locaux et le manifeste délimitant les 73 Canva n’ont pas été retrouvés. Les images ajoutées sont des rendus de page Canva vérifiés et stockés localement en WebP. Reprendre avec le manifeste, les fichiers premium et les autres références Canva. Clover 0/19, production et recette LIVE ouvertes.
