@@ -246,7 +246,7 @@
    "price": 9.5,
    "formats": [],
    "description": "Trio hot-dogs vapeur : 2 hot-dogs vapeur, frites et breuvage. Combo hot-dog de casse-croûte avec frites.",
-   "image": "/menu/popoulet/trio-7-2-hot-dogs-vapeur-frite-breuvage.webp",
+   "image": null,
    "visual_ref": "« Trio #7 — 2 hot-dogs Vapeur + frite + breuvage » (DAHMqSf0-d0)"
   },
   {
@@ -376,7 +376,7 @@
    "price": 63.99,
    "formats": [],
    "description": "4 assiettes libanaises composées au choix, avec riz et accompagnements. Combo familial de cuisine libanaise pour quatre personnes.",
-   "image": "/menu/popoulet/4-assiettes-libanais-au-choix.webp",
+   "image": null,
    "visual_ref": "« 4 Assiettes Libanais au Choix » (DAHMtfdnuOU)"
   },
   {
@@ -849,7 +849,7 @@
    "price": 32.99,
    "formats": [],
    "description": "Combo deluxe : 2 pizzas bambino au choix des garnitures. Combo de deux pizzas petit format.",
-   "image": "/menu/popoulet/2-pizzas-combo-deluxe-2x-bambino.webp",
+   "image": null,
    "visual_ref": "« 2 Pizzas COMBO DELUXE— 2x Bambino » (DAHMttZAZ6s)"
   },
   {
@@ -2140,7 +2140,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau au citron : gâteau parfumé au citron. Dessert et pâtisserie.",
-   "image": "/menu/popoulet/gateau-citron.webp",
+   "image": null,
    "visual_ref": "« Gâteau Citron » (DAHL9XjjKT4)"
   },
   {
@@ -2389,7 +2389,7 @@
    "price": 1.5,
    "formats": [],
    "description": "Salade de choux : chou râpé avec vinaigrette crémeuse. Accompagnement pour poulet frit.",
-   "image": "/menu/popoulet/salade-de-choux.webp",
+   "image": null,
    "visual_ref": "« SALADE DE CHOUX » (DAHMt0VMHwE)"
   },
   {

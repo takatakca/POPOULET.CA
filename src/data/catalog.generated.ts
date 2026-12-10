@@ -484,7 +484,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.5,
     compareAtPrice: null,
     posterPrice: 9.5,
-    image: "/menu/popoulet/trio-7-2-hot-dogs-vapeur-frite-breuvage.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -701,7 +701,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 63.99,
     compareAtPrice: null,
     posterPrice: 63.99,
-    image: "/menu/popoulet/4-assiettes-libanais-au-choix.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -1404,7 +1404,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 32.99,
     compareAtPrice: null,
     posterPrice: 32.99,
-    image: "/menu/popoulet/2-pizzas-combo-deluxe-2x-bambino.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -5367,7 +5367,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "/menu/popoulet/gateau-citron.webp",
+    image: "",
     modifierGroups: [],
   },
   {
@@ -5762,7 +5762,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 1.5,
     compareAtPrice: null,
     posterPrice: 1.5,
-    image: "/menu/popoulet/salade-de-choux.webp",
+    image: "",
     modifierGroups: [],
   },
   {
