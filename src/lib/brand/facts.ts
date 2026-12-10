@@ -152,7 +152,7 @@ export function brandSeo(brand: Brand): { title: string; description: string } {
   const ndg = place === "NDG";
   const lateAt = lateAtNdg(brand);
   const sl = KITCHENS["st-leonard"].hours;
-  // Only approved hours appear in titles: NDG hours are null until the owner confirms them.
+  // Only approved hours appear in titles: NDG hours confirmed by Matt 2026-12-10 (11:00–23:00, oui à tout).
   const late = lateAt
     ? "ouvert tard"
     : !ndg && sl

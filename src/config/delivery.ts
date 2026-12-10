@@ -3,7 +3,9 @@
  * the payment, the restaurant books a courier (DoorDash, Uber or its own driver) from its back end.
  *
  * Isomorphic and pure: the checkout uses it to guide the customer, the server re-checks every rule.
- * The served area is a list of postal-code areas (FSA, the first 3 characters) around NDG — TO CONFIRM WITH THE OWNER.
+ * Zones et frais confirmés par Matt le 2026-12-10 (oui à tout, loi catalogue maître v3 : même menu,
+ * mêmes prix partout) : valeurs héritées de PPP, vérifiées identiques à pppmtl.com main le 2026-12-10
+ * (frais fixe 5,00 $, 12 FSA autour de NDG, rayon 6 km, succursale NDG seulement).
  */
 import { restaurantLocations } from "@/config/locations";
 

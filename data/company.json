@@ -26,8 +26,7 @@
       "city": "Montréal",
       "region": "QC",
       "postalCode": "H3X 2B6",
-      "hours": null,
-      "hoursNote": "CONFLIT-NDG-HEURES: voir docs/BLOCAGES.md",
+      "hours": { "label": "Tous les jours, 11:00–23:00", "open": "11:00", "close": "23:00" },
       "published": true
     },
     {

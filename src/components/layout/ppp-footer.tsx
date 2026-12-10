@@ -8,6 +8,7 @@ import { trackExternalOrder, trackSocialLink } from "@/lib/analytics";
 import { pppSocials } from "@/components/home/follow-ppp";
 import { GoogleGlyph } from "@/components/brand/social-icons";
 import { PPPLogo } from "@/components/brand/ppp-logo";
+import { AnalyticsConsentManageButton } from "@/components/analytics-consent";
 import { useBrand } from "@/context/brand";
 import { BrandFooter } from "@/components/franchise/brand-footer";
 import { LanguageSwitcher } from "@/components/i18n/language-switcher";
@@ -292,6 +293,7 @@ function PPPOwnFooter() {
               "Solicitudes de privacidad y eliminación de datos",
             )}
           </a>
+          <AnalyticsConsentManageButton />
         </nav>
         <p className="py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
           © {new Date().getFullYear()} {pppBusiness.displayName}

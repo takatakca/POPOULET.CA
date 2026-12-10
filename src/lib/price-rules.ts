@@ -6,8 +6,12 @@
  * - Supplements are flat, never multiplied: DUO +2.50 $ (breuvage only), TRIO +5.00 $ (petite frite + breuvage),
  *   COMBO +7.00 $ (petite poutine + breuvage), added to a main dish only.
  *
- * The website charges what Clover charges (hosted checkout, one register). Applying these multipliers to the
- * website itself needs Matt's decision (docs/BLOCAGES.md, PP-12): nothing here changes the checkout.
+ * The website charges what Clover charges (hosted checkout, one register).
+ * Decision Matt 2026-12-10 (oui à tout, loi catalogue maître v3) : ramassage
+ * web = affiche x 1,15, livraison web = affiche x 1,20 — appliqué au panier
+ * (src/lib/cart.ts), au devis et au Hosted Checkout / Interac
+ * (src/lib/integration/providers/clover/*) via le canal de la commande.
+ * Mêmes articles et mêmes prix partout.
  */
 export const DELIVERY_MULTIPLIER = 1.2;
 export const PICKUP_MULTIPLIER = 1.15;
