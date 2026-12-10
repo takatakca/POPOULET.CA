@@ -1,32 +1,23 @@
-# Franchise brands on one app
+# POPOULET.CA — marque et succursales
 
-One codebase, one Clover register, one menu, one cart, one checkout. The domain a visitor opens picks the brand;
-the brand only changes the front of the site.
+Ce dépôt contient **une seule marque : Po Poulet**. Les instructions multi-marques du dépôt parent PPP ne s'appliquent pas à cette copie. Ne pas réintroduire le registre des 18 franchises, des menus d'autres marques ou des liens de livraison d'autres restaurants.
 
-## How it works
-- `src/config/brands.ts`: every brand (domain, name, logo mark, colours, words, its 10–12 dishes as Clover ids,
-  kitchens, store links on the delivery apps). `resolveBrandId(host)` maps the host to a brand; anything unknown
-  is PPP. `pppmtl.com` keeps PPP's own home page.
-- Franchise home (`/`): a delivery-app style store page (`src/components/franchise/brand-store.tsx`).
-  "Commander en ligne" comes first: the Clover Online Ordering page when `VITE_CLOVER_ONLINE_ORDERING_URL` is set,
-  else the site's own `/order` (paid on Clover Hosted Checkout). Then the live Uber Eats / DoorDash pages, then the phone.
-- `/marques`: all restaurants of one kitchen (`?cuisine=ndg` or `st-leonard`). `/marques/<brand id>` opens a brand
-  on the same site, so one cart holds dishes of several brands (one Clover payment). Its canonical is the brand's
-  own domain.
-- AI and search: `/llms.txt` (per domain; PPP's lists every brand), schema.org (Restaurant per kitchen, Menu with
-  prices, opening hours, sameAs Google profile + live store pages), `/robots.txt` and `/sitemap.xml` per domain.
-- Previews: `<host with dashes>.31-220-96-134.sslip.io` (Coolify), `preview.<domain>`, `<brand id>.localhost`.
-  They send `X-Robots-Tag: noindex` and robots.txt `Disallow: /`.
-- Rules kept by the tests (`src/lib/brand/__tests__/brands.test.ts`): 10–12 dishes with a photo per brand,
-  Po Poulet = Saint-Léonard only and DoorDash 27982486 never appears, no "ghost/virtual/delivery-only" wording.
+## Sources applicatives
 
-## Change a brand
-Edit its block in `src/config/brands.ts` (an order link shows only with `live: true`), run `npx vitest run`, commit.
-Keep `private/google/MENUS_PAR_MARQUE.md` (owner's PC) in step so Google shows the same dishes.
+- `src/config/brands.ts` : marque unique `popoulet`, domaine canonique `popoulet.ca`, nom Po Poulet, contenu FR/EN et identifiants de cuisine. `resolveBrandId()` résout le domaine et retombe sur Po Poulet.
+- `src/config/locations.ts` : deux succursales publiées dans l'application — NDG, 6280 av. Somerled, et Saint-Léonard, 5839 rue Jean-Talon E. Les deux affichent 11 h–23 h tous les jours selon la décision de Matt du 2026-12-06.
+- `data/company.json` : source des informations publiques de marque et registre des lieux; Hochelaga y est non publié et en conflit de statut/adresse (PP-02). Ne pas le réactiver sans décision de Matt/Pierre.
+- `src/config/delivery.ts` : livraison directe limitée à NDG, frais fixes de 5,00 $, 12 FSA et rayon indicatif de 6 km. Ne pas étendre à Saint-Léonard ou Hochelaga sans nouvelle décision.
+- `src/data/catalog.generated.ts` et les sources catalogue maître v3 : menu Po Poulet seulement. Clover demeure l'autorité des prix.
 
-## Host it (Coolify, one app for every domain)
-- Build: `NITRO_PRESET=node-server` then `vite build` (bun.lock: Nixpacks uses bun). Start: `node .output/server/index.mjs`,
-  port 3000. Server variables: see `docs/integrations/clover.md` §4. Optional build variable:
-  `VITE_CLOVER_ONLINE_ORDERING_URL`.
-- Domains: first the sslip previews, then each real domain after its DNS A record points to the VPS
-  (mail records untouched).
+## Liens de commande
+
+- Un lien externe ne doit être rendu visible que si l'identité du magasin, l'URL et son état actif sont vérifiés.
+- DoorDash 27982486 est explicitement interdit pour Po Poulet; ne jamais l'ajouter.
+- Le lien DoorDash 34494017 présent comme entrée désactivée dans `src/config/brands.ts` est noté comme ancien/inactif et ne constitue pas une autorisation de publication.
+- Uber Eats et Skip restent non confirmés pour le magasin NDG; ne pas fabriquer d'URL ni réutiliser les liens d'une autre marque.
+- Les boutons et le flux de commande du site ne prouvent pas qu'un paiement ou qu'une commande fonctionne en production. Voir `docs/DEPLOYMENT.md` et `docs/BLOCAGES.md`.
+
+## Hôtes et publication
+
+Le domaine public attendu est `https://popoulet.ca`. Les hôtes de prévisualisation doivent rester non indexés. L'application utilise des fonctions serveur et une base PostgreSQL : une copie statique ou le lien On2Go de la page d'attente ne constitue pas le nouveau site. Aucun déploiement avant confirmation de l'application Coolify Po Poulet, de sa base, de la sauvegarde et du retour arrière par le développeur responsable.
