@@ -79,7 +79,7 @@ for it in d["items"]:
             f"    nameEn: {ts(en_name.get(it['id'], name_fr))},", f"    nameFr: {ts(name_fr)},",
             f"    descriptionEn: {ts(en_desc.get(it['id'], desc_fr))},", f"    descriptionFr: {ts(desc_fr)},",
             f"    aliasesEn: [{ts(CAT_EN[cat].lower())}],", f"    aliasesFr: [{ts(fix(cat).lower())}],",
-            f"    price: {r2(poster)},", "    compareAtPrice: null,", f"    posterPrice: {poster},", '    image: "",', "    modifierGroups: ["]
+            f"    price: {r2(poster)},", "    compareAtPrice: null,", f"    posterPrice: {poster},", f"    image: {ts(it.get('image') or '')},", "    modifierGroups: ["]
     for g in groups:
         out += ["      {", f"        id: {ts(g['id'])},", f"        labelEn: {ts(g['en'])},", f"        labelFr: {ts(g['fr'])},", f"        required: {str(g['required']).lower()},"]
         if not g["required"]: out.append("        max: 1,")

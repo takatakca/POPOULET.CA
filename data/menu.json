@@ -186,7 +186,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Trio hamburger : 2 hamburgers, frites et breuvage. Combo burger avec frites.",
-   "image": null,
+   "image": "/menu/popoulet/trio-1-2-hamburgers-frite-breuvage.webp",
    "visual_ref": "« Trio #1 — 2 hamburgers + frite + breuvage » (DAHMp5Yo98I)"
   },
   {
@@ -206,7 +206,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Trio cheeseburger double : cheeseburger double, rondelles d'oignon et breuvage. Combo burger double avec rondelles d'oignon.",
-   "image": null,
+   "image": "/menu/popoulet/trio-3-cheeseburger-double-rondelles-d-oignon-breuvage.webp",
    "visual_ref": "« Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage » (DAHMp7DdEro)"
   },
   {
@@ -216,7 +216,7 @@
    "price": 20.99,
    "formats": [],
    "description": "Trio burgers poulet : 2 burgers au poulet, frites et breuvage. Combo burger poulet avec frites.",
-   "image": null,
+   "image": "/menu/popoulet/trio-4-2-burgers-poulet-frite-breuvage.webp",
    "visual_ref": "« Trio #4 — 2 burgers poulet + frite + breuvage » (DAHMp0ZWJ1s)"
   },
   {
@@ -236,7 +236,7 @@
    "price": 20.99,
    "formats": [],
    "description": "Trio burger poulet mozza : burger double poulet et mozzarella, rondelles d'oignon et breuvage. Combo burger poulet avec rondelles d'oignon.",
-   "image": null,
+   "image": "/menu/popoulet/trio-6-burger-double-poulet-mozza-rondelles-d-oignon-breuvage.webp",
    "visual_ref": "« Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage » (DAHMp3u2JMA)"
   },
   {
@@ -246,7 +246,7 @@
    "price": 9.5,
    "formats": [],
    "description": "Trio hot-dogs vapeur : 2 hot-dogs vapeur, frites et breuvage. Combo hot-dog de casse-croûte avec frites.",
-   "image": null,
+   "image": "/menu/popoulet/trio-7-2-hot-dogs-vapeur-frite-breuvage.webp",
    "visual_ref": "« Trio #7 — 2 hot-dogs Vapeur + frite + breuvage » (DAHMqSf0-d0)"
   },
   {
@@ -256,7 +256,7 @@
    "price": 13.99,
    "formats": [],
    "description": "Trio hot-dogs Michigan : 2 hot-dogs Michigan, frites et breuvage. Combo hot-dog de casse-croûte avec frites.",
-   "image": null,
+   "image": "/menu/popoulet/trio-8-2-hot-dogs-michigan-frites-breuvage.webp",
    "visual_ref": "« Trio #8 — 2 hot-dogs Michigan + frites + breuvage » (DAHMqeQ93l0)"
   },
   {
@@ -276,7 +276,7 @@
    "price": 26.99,
    "formats": [],
    "description": "Trio pitas libanais : 2 pitas au choix (shish taouk, shawarma ou gyros), 2 mini poutines et 2 breuvages. Combo pita et poutine pour deux.",
-   "image": null,
+   "image": "/menu/popoulet/trio-10-2-pitas-shish-taouk-shawarma-ou-gyros-2-mini-poutines-2-breuvages.webp",
    "visual_ref": "« Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages » (DAHMtLq80OY)"
   },
   {
@@ -286,7 +286,7 @@
    "price": 28.99,
    "formats": [],
    "description": "Trio assiettes libanaises : 2 assiettes au choix (shish taouk, shawarma ou gyros) et 2 breuvages. Combo assiette libanaise pour deux.",
-   "image": null,
+   "image": "/menu/popoulet/trio-11-2-assiettes-shish-taouk-shawarma-ou-gyros-2-breuvages.webp",
    "visual_ref": "« Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages » (DAHMtH0O860)"
   },
   {
@@ -296,7 +296,7 @@
    "price": 39.99,
    "formats": [],
    "description": "Trio brochettes : 2 assiettes de deux brochettes grillées, poulet ou porc, et 2 breuvages. Combo brochettes grillées pour deux.",
-   "image": null,
+   "image": "/menu/popoulet/trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2-breuvages.webp",
    "visual_ref": "« Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages » (DAHMtPznjZk)"
   },
   {
@@ -306,7 +306,7 @@
    "price": 21.99,
    "formats": [],
    "description": "Trio pizza-ghetti : pizza et spaghetti. Combo italien pizza et pâtes.",
-   "image": null,
+   "image": "/menu/popoulet/trio-13-pizza-ghetti.webp",
    "visual_ref": "« Trio #13 — Pizza-Ghetti » (DAHMtAMpA88)"
   },
   {
@@ -316,7 +316,7 @@
    "price": 21.99,
    "formats": [],
    "description": "Trio pizza et salade César : pizza et salade César avec laitue, parmesan et vinaigrette. Combo pizza et salade.",
-   "image": null,
+   "image": "/menu/popoulet/trio-14-pizza-cesar.webp",
    "visual_ref": "« Trio #14 — Pizza César » (DAHMtUqGifc)"
   },
   {
@@ -326,7 +326,7 @@
    "price": 22.99,
    "formats": [],
    "description": "Trio pizza et lasagne : pizza et lasagne gratinée au fromage. Combo italien pizza et lasagne.",
-   "image": null,
+   "image": "/menu/popoulet/trio-15-pizza-lasagne.webp",
    "visual_ref": "« Trio #15 — Pizza Lasagne » (DAHMtYsLz3I)"
   },
   {
@@ -336,7 +336,7 @@
    "price": 22.99,
    "formats": [],
    "description": "Trio lasagne : lasagne gratinée, salade du chef et breuvage. Combo lasagne avec salade.",
-   "image": null,
+   "image": "/menu/popoulet/trio-16-lasagne-salade-du-chef-breuvage.webp",
    "visual_ref": "« Trio #16 — Lasagne + salade du chef + breuvage » (DAHMtQfs-p4)"
   },
   {
@@ -346,7 +346,7 @@
    "price": 21.99,
    "formats": [],
    "description": "Trio spaghetti : spaghetti, salade du chef et breuvage. Combo pâtes italiennes avec salade.",
-   "image": null,
+   "image": "/menu/popoulet/trio-17-spaghetti-salade-du-chef-breuvage.webp",
    "visual_ref": "« Trio #17 — Spaghetti + salade du chef + breuvage » (DAHMtZmA_4c)"
   },
   {

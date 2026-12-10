@@ -72,3 +72,7 @@ Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success,
 - Prochaine action exacte : (1) retour du navigateur Clover (19 IDs à consigner) ; (2) ensuite corriger Google Business + Apple Maps à 11 h–23 h (navigateur) ; (3) logo binaire à pousser par une session git ; (4) Coolify + clés (développeur/propriétaire).
 - Notes poussées : commit 20d60fd8 (BLOCAGES, TASK_QUEUE, WORKLOG, AGENT_HANDOFF).
 - 02:08 EST : navigateur Clover BLOQUÉ à la connexion 2FA (code authentificateur requis, rien créé, Oréo intact). En attente du code 6 chiffres de Matt (ou tapé par lui dans l'onglet Clover ouvert), puis reprise des 19.
+
+## Reprise du 10 décembre 2026 — Codex
+
+CI #75 (48552869107 push) et #76 (48552886225 PR) SUCCESS sur 884bb2e805ebd1d37489701822310c6e9dbc1cd1. Contrôle des 17 premiers trios dans Canva : 14 associés (1, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17), rendus officiels de page convertis en WebP et stockés sur la branche. Trios 2 et 5 retenus pour vérification du compte des six ailes ; trio 9 écarté car le visuel montre un seul hot-dog et de la poutine. Prochaine étape : contrôler les autres références Canva et retrouver le lot premium local avec son manifeste. Clover 0/19 ; aucune intervention DoorDash NDG, fusion ou mise en production.
