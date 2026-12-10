@@ -218,15 +218,20 @@ describe("site slot -> Clover item map", () => {
     expect(cloverItemMap).toHaveLength(generatedItems.length - 22);
   });
 
-  it("gives every site item its real Clover price, options and (when there is one) photo", () => {
+  it("uses Clover prices and options with approved catalog photos taking priority", () => {
     for (const item of menuItems.filter((i) => cloverSlotFor(i.id))) {
       const clover = cloverSnapshot.items.find((c) => c.id === cloverSlotFor(item.id))!;
       expect(item.cloverItemId).toBe(clover.id);
       expect(item.price).toBe(clover.price / 100);
       expect(item.compareAtPrice).toBeNull();
       expect(item.modifierGroups?.length).toBe(siteGroupsFor(cloverSnapshot, clover.id).length);
-      if (cloverPhotoIds.includes(clover.id)) {
+      const approvedPhoto = generatedItems.find((entry) => entry.id === item.id)?.image;
+      if (approvedPhoto) {
+        expect(item.image).toBe(approvedPhoto);
+      } else if (cloverPhotoIds.includes(clover.id)) {
         expect(item.image).toBe(`/menu/clover/${clover.id}-1200.webp`);
+      } else {
+        expect(item.image).toBe("");
       }
     }
     expect(cloverPhotoIds.length).toBeGreaterThanOrEqual(160);
