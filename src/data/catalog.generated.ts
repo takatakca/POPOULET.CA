@@ -4311,7 +4311,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.0,
     compareAtPrice: null,
     posterPrice: 12.0,
-    image: "",
+    image: "/menu/popoulet/salade-shawarma.webp",
     modifierGroups: [
       {
         id: "size",
