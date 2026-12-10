@@ -73,3 +73,19 @@ Benchmark public réalisé et documenté. Aucun prix Po Poulet modifié, aucun p
 Page d'accueil de jacklecoq.com relue le 2026-12-09. Constats : commande externe (emporter et livraison, frais annoncés) ; FR + EN ; aucune fidélité, aucun traiteur, aucune infolettre trouvés ; cartes-cadeaux, page et PDF d'allergènes, pages Franchises et Carrières, boutique, presse présents. La page d'accueil nomme Verdun, Laval et Châteauguay (publication Instagram non datée) ; la liste de succursales du 2026-12-08 (Villeray, Mile End, Verdun) vient des pages de succursales : l'écart n'est pas réconcilié, ne pas s'en servir comme fait.
 
 Écart Po Poulet → ajout fait : Po Poulet avait cartes-cadeaux, FAQ, franchise, carrières, fidélité (/rewards) mais PAS de page d'allergènes dédiée. Ajout : `/allergens` (FR/EN, lien dans le pied de page et le plan du site), texte honnête : aucun tableau d'allergènes publié, appeler la cuisine avant de commander, contact croisé possible. Aucune donnée d'allergène inventée.
+
+## Réconciliation de la liste de succursales — 2026-12-10 (Taktak)
+Méthode : seulement ce que prouvent les notes GitHub (ce fichier, WORKLOG, AGENT_HANDOFF, BLOCAGES) et Drive (note « Po Poulet — notes Taktak 2026-12-09 »). Aucune nouvelle recherche web.
+
+| Succursale | Note du 2026-12-08 | Relecture de l'accueil du 2026-12-09 |
+|---|---|---|
+| Verdun | oui (4501 rue Wellington) | oui |
+| Villeray | oui (618 rue Jarry E) | non mentionnée |
+| Mile End | oui (200 rue Saint-Viateur O) | non mentionnée |
+| Laval | non mentionnée | oui (description meta) |
+| Châteauguay | non mentionnée | oui (publication Instagram sans date) |
+
+Ce que les notes prouvent : Verdun est confirmée aux deux dates. Villeray et Mile End sont documentées avec adresse et page de succursale (note du 12-08) ; Laval et Châteauguay sont nommées sur l'accueil (12-09), sans adresse, sans horaire, sans page de succursale notée.
+Ce qu'elles ne prouvent PAS : (1) que les deux listes se contredisent — ce sont des sources différentes (pages de succursales vs accueil), une chaîne peut avoir les cinq ; (2) que Laval ou Châteauguay est ouverte (le texte « officiellement ouverte » vient d'une publication Instagram non datée, citée par la relecture) ; (3) que Villeray ou Mile End est encore ouverte à ce jour.
+Décision : ne retenir comme fait que Verdun. Les quatre autres restent « à confirmer ». Aucun nombre de succursales du concurrent n'est avancé. Cela n'affecte ni le code ni le catalogue de Po Poulet.
+Pour trancher plus tard : relire la page `jacklecoq.com/succursales/` (liste complète) — non fait ici, car la consigne limitait la réconciliation aux notes.
