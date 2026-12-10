@@ -20,7 +20,7 @@
 
 **Drive :** aucune connexion Google Drive n'est disponible dans cette session; aucune pièce Drive n'a été lue. Les notes GitHub ont servi de source de travail.
 
-**Périmètre de sécurité :** aucune clé ou valeur secrète consultée/cop iée, aucun achat, paiement, essai, commande réelle, mutation du marchand, fusion, déploiement ou courriel envoyé. Le seul courriel de clôture est à préparer en brouillon, puis à laisser en attente de l'autorisation distincte de Matt.
+**Périmètre de sécurité :** aucune clé ou valeur secrète consultée/copiée, aucun achat, paiement, essai, commande réelle, mutation du marchand, fusion, déploiement ou courriel envoyé. Le seul courriel de clôture est à préparer en brouillon, puis à laisser en attente de l'autorisation distincte de Matt.
 
 
 ## Reprise du 10 décembre 2026 depuis 4e2ffe82
