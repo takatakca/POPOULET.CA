@@ -2240,8 +2240,8 @@
    "price": 58.95,
    "formats": [],
    "description": "Gâteau entier au choix : Skor, Oreo, citron, carotte, Nutella, Amaretto, Ferrero Rocher ou red velvet. Gâteau complet à emporter, format entier.",
-   "image": null,
-   "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
+   "image": "/menu/popoulet/gateau-entier-au-choix.webp",
+   "visual_ref": "« Gâteau OREO » (DAGeHzj48VA), page 1"
   },
   {
    "id": "cheesecake-entier-au-choix",
@@ -2250,8 +2250,8 @@
    "price": 60.0,
    "formats": [],
    "description": "Cheesecake entier au choix : fraise, Oreo, Amaretto ou pistache. Gâteau au fromage complet à emporter, format entier.",
-   "image": null,
-   "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
+   "image": "/menu/popoulet/cheesecake-entier-au-choix.webp",
+   "visual_ref": "« Cheesecake Pistache » (DAGeH2voHW8), page 1"
   },
   {
    "id": "slush",

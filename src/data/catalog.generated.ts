@@ -5532,7 +5532,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 58.95,
     compareAtPrice: null,
     posterPrice: 58.95,
-    image: "",
+    image: "/menu/popoulet/gateau-entier-au-choix.webp",
     modifierGroups: [],
   },
   {
@@ -5549,7 +5549,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 60.0,
     compareAtPrice: null,
     posterPrice: 60.0,
-    image: "",
+    image: "/menu/popoulet/cheesecake-entier-au-choix.webp",
     modifierGroups: [],
   },
   {

@@ -142,3 +142,7 @@ Combo nº 5 : huit designs et leurs pages comparés. DAHMtouyPMA montre deux Pep
 - Vérifié en local sur f43e03f + ma doc : tests 303 réussis / 14 ignorés, tsc propre, build Nitro réussi.
 - À noter : un composant de consentement GA4 (analytics-consent.tsx, monté dans __root.tsx) a été ajouté par un autre agent avec la mention « Décision Matt 2026-12-10 ». Je ne l'ai ni activé ni modifié et je n'ai pas la preuve écrite de cette décision dans les notes : à confirmer par Matt.
 - Inchangé et toujours bloqué : Clover LIVE, Coolify/PostgreSQL, logo/photos officiels, liens DoorDash/Uber Eats, 22 articles Clover, zones/frais de livraison, tableau d'allergènes, heures NDG Google/Apple. Aucun déploiement ni fusion.
+
+### Desserts entiers et contrôle marchand du 10 décembre
+
+Deux rendus Canva illustrent des variantes entières offertes au maître v3 : gâteau Oreo (DAGeHzj48VA p. 1) pour le gâteau entier et cheesecake pistache (DAGeH2voHW8 p. 1) pour le cheesecake entier. Chaque bannière nomme la saveur photographiée. Catalogue 134/198. Six autres réserves précisées au CSV. L’onglet Clover du marchand affiche le formulaire de connexion, les 19 entrées attendent leur certification LIVE. HTTPS /healthz renvoie 404 sur popoulet.ca. La cible Coolify, le manifeste et les originaux du 23 octobre restent à retrouver. Les résultats CI du commit sont consignés dans la PR nº 2 et sur Drive.
