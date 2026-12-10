@@ -79,6 +79,7 @@ export const fr: DeepPartial<Dictionary> = {
     helpTitle: "Aide",
     followPpp: "Suivre Po Poulet",
     faq: "FAQ",
+    allergens: "Allergènes",
     privacy: "Confidentialité",
     terms: "Conditions",
     orderOn: "Commander sur",

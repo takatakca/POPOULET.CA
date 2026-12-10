@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AccountRouteImport } from './routes/account'
+import { Route as AllergensRouteImport } from './routes/allergens'
 import { Route as AroundTheWebRouteImport } from './routes/around-the-web'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as CheckoutRouteImport } from './routes/checkout'
@@ -80,6 +81,11 @@ const AboutRoute = AboutRouteImport.update({
 const AccountRoute = AccountRouteImport.update({
   id: '/account',
   path: '/account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AllergensRoute = AllergensRouteImport.update({
+  id: '/allergens',
+  path: '/allergens',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AroundTheWebRoute = AroundTheWebRouteImport.update({
@@ -359,6 +365,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
+  '/allergens': typeof AllergensRoute
   '/around-the-web': typeof AroundTheWebRoute
   '/careers': typeof CareersRoute
   '/checkout': typeof CheckoutRoute
@@ -418,6 +425,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
+  '/allergens': typeof AllergensRoute
   '/around-the-web': typeof AroundTheWebRoute
   '/careers': typeof CareersRoute
   '/checkout': typeof CheckoutRoute
@@ -476,6 +484,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
+  '/allergens': typeof AllergensRoute
   '/around-the-web': typeof AroundTheWebRoute
   '/careers': typeof CareersRoute
   '/checkout': typeof CheckoutRoute
@@ -537,6 +546,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
+    | '/allergens'
     | '/around-the-web'
     | '/careers'
     | '/checkout'
@@ -596,6 +606,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
+    | '/allergens'
     | '/around-the-web'
     | '/careers'
     | '/checkout'
@@ -653,6 +664,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
+    | '/allergens'
     | '/around-the-web'
     | '/careers'
     | '/checkout'
@@ -713,6 +725,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AccountRoute: typeof AccountRoute
+  AllergensRoute: typeof AllergensRoute
   AroundTheWebRoute: typeof AroundTheWebRoute
   CareersRoute: typeof CareersRoute
   CheckoutRoute: typeof CheckoutRoute
@@ -786,6 +799,13 @@ declare module '@tanstack/react-router' {
       path: '/account'
       fullPath: '/account'
       preLoaderRoute: typeof AccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/allergens': {
+      id: '/allergens'
+      path: '/allergens'
+      fullPath: '/allergens'
+      preLoaderRoute: typeof AllergensRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/around-the-web': {
@@ -1199,6 +1219,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AccountRoute: AccountRoute,
+  AllergensRoute: AllergensRoute,
   AroundTheWebRoute: AroundTheWebRoute,
   CareersRoute: CareersRoute,
   CheckoutRoute: CheckoutRoute,

@@ -4,6 +4,6 @@
 2. Ajouter dans Clover les 22 articles de docs/CLOVER_ADD_ITEMS.csv.
 3. Intégrer le composant d'alerte fraude (issue nº 1) sur connexion, paiement, confirmation.
 4. GA4 G-7BFBQEJ4DP avec consentement (Loi 25) si Matt dit oui.
-5. Analyse d'UN concurrent direct (poulet frit, Montréal) : vérifier en direct, noter ce qu'il offre de plus, ajouter l'utile. Pas encore faite.
+5. FAIT — Analyse Jack Le Coq (docs/CONCURRENT_JACK-LE-COQ-2026-12-08.md, revérifiée en direct le 2026-12-09) ; ajout de la page /allergens. Reste : tableau d'allergènes réel (à fournir par la cuisine/Matt).
 6. Déploiement par le développeur de Matt, puis vérification de la version en cours et des fonctions serveur.
 7. Corriger les fiches Google/Apple/Pages Jaunes (« oui » de Matt requis).

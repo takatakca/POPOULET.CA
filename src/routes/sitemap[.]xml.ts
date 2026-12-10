@@ -21,6 +21,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/menu", changefreq: "daily", priority: "0.6" },
           { path: "/order", changefreq: "daily", priority: "0.6" },
           { path: "/gift-cards", changefreq: "monthly", priority: "0.4" },
+          { path: "/allergens", changefreq: "yearly", priority: "0.3" },
         ];
         const entries: SitemapEntry[] =
           currentBrand().id !== "popoulet"
@@ -32,6 +33,7 @@ export const Route = createFileRoute("/sitemap.xml")({
                 { path: "/menu", changefreq: "daily", priority: "0.9" },
                 { path: "/offers", changefreq: "daily", priority: "0.8" },
                 { path: "/gift-cards", changefreq: "monthly", priority: "0.6" },
+                { path: "/allergens", changefreq: "yearly", priority: "0.3" },
                 { path: "/track", changefreq: "weekly", priority: "0.6" },
                 { path: "/phone-order", changefreq: "monthly", priority: "0.5" },
                 { path: "/connect", changefreq: "monthly", priority: "0.5" },

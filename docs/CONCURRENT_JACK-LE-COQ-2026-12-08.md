@@ -68,3 +68,8 @@ Sources :
 
 ## État
 Benchmark public réalisé et documenté. Aucun prix Po Poulet modifié, aucun produit créé, aucun fournisseur contacté, aucune commande placée.
+
+## Revérification en direct — 2026-12-09 (Taktak)
+Page d'accueil de jacklecoq.com relue le 2026-12-09. Constats : commande externe (emporter et livraison, frais annoncés) ; FR + EN ; aucune fidélité, aucun traiteur, aucune infolettre trouvés ; cartes-cadeaux, page et PDF d'allergènes, pages Franchises et Carrières, boutique, presse présents. La page d'accueil nomme Verdun, Laval et Châteauguay (publication Instagram non datée) ; la liste de succursales du 2026-12-08 (Villeray, Mile End, Verdun) vient des pages de succursales : l'écart n'est pas réconcilié, ne pas s'en servir comme fait.
+
+Écart Po Poulet → ajout fait : Po Poulet avait cartes-cadeaux, FAQ, franchise, carrières, fidélité (/rewards) mais PAS de page d'allergènes dédiée. Ajout : `/allergens` (FR/EN, lien dans le pied de page et le plan du site), texte honnête : aucun tableau d'allergènes publié, appeler la cuisine avant de commander, contact croisé possible. Aucune donnée d'allergène inventée.

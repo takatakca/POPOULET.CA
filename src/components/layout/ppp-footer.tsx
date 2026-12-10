@@ -33,6 +33,7 @@ const companyLinks: Array<{ key: TranslationKey; href: string }> = [
 const helpLinks: Array<{ key: TranslationKey; href: string }> = [
   { key: "navigation.help", href: "/help" },
   { key: "footer.faq", href: "/faq" },
+  { key: "footer.allergens", href: "/allergens" },
   { key: "navigation.support", href: "/support" },
   { key: "navigation.trackOrder", href: "/track" },
   { key: "navigation.myOrders", href: "/orders" },
@@ -271,12 +272,25 @@ function PPPOwnFooter() {
         <div className="mt-4 flex justify-start">
           <LanguageSwitcher variant="compact" />
         </div>
-        <nav aria-label={t("Legal information", "Renseignements juridiques", "Información legal")} className="flex flex-wrap gap-x-5 gap-y-2 border-t border-border pt-5 text-sm text-muted-foreground">
-          <a href="/privacy.html" className="underline underline-offset-4 hover:text-foreground focus-ppp">
+        <nav
+          aria-label={t("Legal information", "Renseignements juridiques", "Información legal")}
+          className="flex flex-wrap gap-x-5 gap-y-2 border-t border-border pt-5 text-sm text-muted-foreground"
+        >
+          <a
+            href="/privacy.html"
+            className="underline underline-offset-4 hover:text-foreground focus-ppp"
+          >
             {t("Privacy policy", "Politique de confidentialité", "Política de privacidad")}
           </a>
-          <a href="/data-deletion.html" className="underline underline-offset-4 hover:text-foreground focus-ppp">
-            {t("Privacy requests and data deletion", "Demandes relatives aux renseignements et suppression", "Solicitudes de privacidad y eliminación de datos")}
+          <a
+            href="/data-deletion.html"
+            className="underline underline-offset-4 hover:text-foreground focus-ppp"
+          >
+            {t(
+              "Privacy requests and data deletion",
+              "Demandes relatives aux renseignements et suppression",
+              "Solicitudes de privacidad y eliminación de datos",
+            )}
           </a>
         </nav>
         <p className="py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">

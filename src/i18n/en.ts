@@ -46,6 +46,7 @@ export const en = {
     helpTitle: "Help",
     followPpp: "Follow Po Poulet",
     faq: "FAQ",
+    allergens: "Allergens",
     privacy: "Privacy",
     terms: "Terms",
     orderOn: "Order on",
