@@ -1,3 +1,5 @@
+2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 87cf4711, quatre factures Sysco du 6280 vérifiées. Dix références rapprochées de 56 fiches candidates et les trois saveurs de samoussa confirmées dans Clover. | Faire valider les recettes et portions. Matrice et tarifs fournisseurs dans Drive.
+
 2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 4e2ffe82, TPS/TVQ repérées sur 179 fiches, huit écarts de livraison Uber confirmés par ID et références Skip distinguées par succursale. | Taxes des 19 autres, huit prix au portail, profil Skip NDG, 60 visuels et pièces de caisse. SHA et CI dans les deux journaux.
 
 2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 93cae8a4, catalogue 198/198 rapproché, Clover 195 IDs marchand + 3 IDs vitrine, écart import +22 −2 = +20, Uber 191, DoorDash 172, 67 visuels examinés, aide et accessibilité corrigées. | Export Skip et taxes, visuels approuvés, appareils physiques et lien de la seconde PR. Code 768947c4, CI 137/138 réussies. Tête documentaire et CI dans les deux journaux.
