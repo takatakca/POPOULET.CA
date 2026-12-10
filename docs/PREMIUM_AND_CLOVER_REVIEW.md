@@ -1,5 +1,28 @@
 # Relevé premium et préparation Clover — Po Poulet
 
+## Relevé marchand du 10 décembre 2026 à 12 h 19 HNE
+
+Les 19 articles de la liste v3 existent dans l’inventaire courant du marchand commun On2GO.ca. La [table des 19 identifiants](CLOVER_LIVE_19.csv) donne le nom exact, la catégorie, le prix de base en cents, la disponibilité et les formats restant à vérifier. Le relevé porte sur les articles du marchand. La vitrine de commande et les variantes ont été contrôlées séparément.
+
+| Contrôle | Résultat observé |
+|---|---|
+| Identité, catégorie, prix de base, disponibilité | 19 noms exacts et 19 identifiants uniques, chacun dans la catégorie attendue, au prix v3 et disponible dans l’inventaire. |
+| Formats des huit sous-marins | 8 identifiants de 14 po distincts des 8 identifiants historiques attribués au 7 po. Les prix des deux formats concordent avec le maître. |
+| Formats et prix inscrits dans la liste des 19 | 14 lignes entièrement concordantes sur ces champs. Sur les 5 autres, seul le prix de base est prouvé. Aucun groupe n’est rattaché à ces 19 articles. |
+| Deux brochettes | Deux prix par article en attente, Assiette à 15,99 $ et Duo à 21,99 $. |
+| Trois extras pizza | Trois prix par article en attente, aux formats 10, 12 et 14 po. Les groupes d’extras rattachés aux doubles pizzas portent des valeurs différentes. |
+| Vitrine publique On2GO.ca | 179 liens produit distincts examinés dans le menu complet. Les 8 anciens identifiants de sous-marins y figurent au prix attendu. Aucun des 19 nouveaux identifiants n’y figure. Les choix de saveur des deux gâteaux entiers et le parcours de commande restent à vérifier. |
+
+Le [relais public du catalogue Clover](https://pppmtl.com/api/public/clover-menu) indiquait `source=clover-api` et `generatedAt=2026-12-10T17:19:44.682Z`, avec 195 articles et 226 groupes. 176 des 178 identifiants du relevé historique du site figurent dans cette réponse. La route lit le catalogue du marchand avec une mise en cache de cinq minutes et renvoie une erreur si le catalogue LIVE est indisponible. SHA-256 de la réponse conservée pour comparaison : `ac4860c09224ecb4ccbf37ce1f7ef1d5687126e62fcec65240cc8eb8ca2adaab`. [Code de la route à la révision servie par PPP](https://github.com/takatakca/pppmtl/blob/361439ca2fed9c950b1017e60bd3d77376c0675e/src/routes/api/public/clover-menu.ts). La [note POS du projet](https://drive.google.com/file/d/1xY8pOL_Gg1fQX9mbyo1QrqYp36CE_d6R/view) désigne le marchand On2GO.ca. Le [lien Clover de la marque](https://www.clover.com/online-ordering/6280) ouvre sa [vitrine](https://6280.cloveronline.com/menu/all). Le SHA du relais PPP identifie uniquement le serveur consulté pour ce relevé.
+
+## Images, archive et production au 10 décembre, après 12 h 17 HNE
+
+134 des 198 fiches ont un visuel approuvé. Les 42 photos récupérées sur le CDN depuis les liens du menu marchand ont été examinées et leurs motifs consignés dans la [table des fiches](PHOTO_MAPPING_REVIEW.csv). La fiche du trio familial tacos affichait l’icône Clover. Les 19 nouveaux identifiants ont aussi été contrôlés au même format de fichier public, 1500 × 1125 pixels. Les 19 requêtes ont renvoyé HTTP 404. Les rendus jaunes des quatre Deluxe montrent les deux pizzas, la poutine et une part de gâteau. Les quatre breuvages prévus aux lignes 555, 567, 579 et 591 du classeur v3 sont absents du visuel. Les descriptions actuelles du marchand ne mentionnent que les deux pizzas. Les photos entières des cheesecakes ne représentent pas les portions individuelles. Les 15 designs Canva supplémentaires ont donné des affiches tarifées, des compositions de poulet ou de pita et des repas avec accompagnements différents.
+
+Le [manifeste du 26 octobre](https://drive.google.com/file/d/1ZPnenIEvw1OkL4X6r0LuMkmOvDyToBAE/view) nomme 147 variantes dérivées. Le [pack d’exploitation](https://drive.google.com/file/d/1VKQJGArd6wWCBETHxIt5YsjCma0nZ2Nn/view) décrit la récolte du 23 octobre et indique dix photos Po Poulet, dont quatre sans texte et six avec marquage. Le manifeste nominatif des 73 plats et 8 affiches et les JPG originaux restent à retrouver.
+
+La branche de la PR utilise désormais seulement les images attribuées dans le catalogue, sur le web, sur mobile et dans l’adaptateur de menu Clover. Les offres de trois et quatre morceaux utilisent les identifiants exacts de leurs fiches. Les 43 fiches en réserve qui recevaient automatiquement une photo Clover restent sans image. La consultation des déploiements et des environnements du dépôt GitHub a renvoyé zéro entrée. La cible Coolify et le SHA servi par Po Poulet restent inconnus.
+
 ## Photos premium
 
 Le [pack du 26 octobre](https://drive.google.com/file/d/1VKQJGArd6wWCBETHxIt5YsjCma0nZ2Nn/view) et le [notepad Canva Po Poulet](https://drive.google.com/file/d/1GSHLFwS9CrN4rc7YbtTB0swKKX2bhHiD/view) situent la récolte du 23 octobre dans `~/workspace/photos-premium/`. Le pack détaille 81 JPG, dont 73 photos de plats et 8 affiches. Les 10 fichiers Po Poulet font partie des 73. Les archives accessibles, Drive, Canva, GitHub et les pièces jointes retrouvées ne donnent ni copie du lot ni manifeste nominatif exploitable. Le dossier Canva de marque contient des médias sans lien documentaire avec cette récolte.
@@ -43,7 +66,7 @@ Les 19 entrées de [la liste à préparer](CLOVER_CREATE_19_REVIEW.csv) correspo
 | Extra pizza — Viande | 3,99 $ · 10" 4,99 $, 12" 6,29 $, 14" 7,49 $ | Groupes `DJV7T22E00QVG`, `F2FXQZMXHZXET`, `YVBCF1J60G856`, tailles et prix à confirmer | Vérifier nature, identifiant, formats et prix actuels |
 | Substitution — petite poutine | 4,00 $ | COMBO `R7GHZXQY7WSFM` avec breuvage à 7,00 $ ; la substitution à 4,00 $ reste à établir | Vérifier nature, identifiant, formats et prix actuels |
 
-**Résultat LIVE : 0/19 certifiés.** Pour chaque fiche, obtenir un relevé actuel du marchand actif On2GO.CA, relever l’ID, le type article ou modificateur, les tailles, le prix et la disponibilité. Pour un modificateur, relever aussi le groupe et ses rattachements. Une connexion ou un export du marchand fourni par Matt est nécessaire pour ce contrôle. Cette passe n’a utilisé ni compte marchand ni transaction.
+**État historique avant le relevé du 10 décembre à 12 h 19 HNE : 0/19 certifiés.** Pour chaque fiche, obtenir un relevé actuel du marchand actif On2GO.CA, relever l’ID, le type article ou modificateur, les tailles, le prix et la disponibilité. Pour un modificateur, relever aussi le groupe et ses rattachements. Une connexion ou un export du marchand fourni par Matt est nécessaire pour ce contrôle. Cette passe n’a utilisé ni compte marchand ni transaction.
 
 ## Vérification des fichiers GitHub existants
 

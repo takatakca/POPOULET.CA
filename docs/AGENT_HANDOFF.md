@@ -1,5 +1,11 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Reprise du 10 décembre 2026, depuis la CI 127/128 de la PR nº 2
+
+Le [relevé marchand du 10 décembre à 12 h 19 HNE](PREMIUM_AND_CLOVER_REVIEW.md) identifie les 19 articles au prix de base v3, y compris huit sous-marins de 14 po distincts des 7 po. Les 13 valeurs de variantes de cinq articles et la présence des 19 dans la vitrine publique restent à prouver. La prochaine passe peut comparer ces identifiants directement, sans recréer d’articles ni solliciter Matt.
+
+134/198 fiches illustrées. Les [motifs des 42 photos marchandes examinées](PHOTO_MAPPING_REVIEW.csv) sont consignés par fiche. Le catalogue et les cartes d’offres utilisent les visuels approuvés. Le manifeste des 147 variantes d’octobre est identifié. Retrouver le manifeste du 23 octobre et ses originaux, puis contrôler les 64 fiches. La cible Coolify Po Poulet et son SHA public restent nécessaires à la recette LIVE. La PR nº 2 reste en brouillon. Résultats de CI de cette révision dans la PR.
+
 - Branche : `taktak/site-v1`, PR brouillon nº 2, base main e28d883. Dernier commit de code vérifié : `aef7a76`.
 - Fait : clone pppmtl rebrandé Po Poulet ; 286 tests, tsc, build Nitro, fumée SSR (10 routes) OK.
 - Non vérifié : Clover LIVE, PostgreSQL, déploiement, logo/photos réels, livraison, alerte fraude, GA4.

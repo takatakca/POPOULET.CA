@@ -1,10 +1,9 @@
 /**
  * Real Clover data on the site's own items. The site keeps its ids, categories, rails, names and wording; each
- * slot gets the price, options, availability and fallback photo of the Clover item named in
+ * slot gets the price, options and availability of the Clover item named in
  * `src/config/clover-item-map.ts`. Isomorphic (no secrets): the snapshot is the public menu.
  */
 import snapshotJson from "./inventory.snapshot.json";
-import { cloverPhotoIds } from "./photos.generated";
 import { cloverItemMap } from "@/config/clover-item-map";
 import type { GeneratedItem, ModifierGroup } from "@/data/catalog-types";
 import type { CloverInventory, CloverItem } from "@/lib/integration/providers/clover/catalog";
@@ -14,7 +13,6 @@ export const cloverSnapshot = snapshotJson as CloverInventory;
 
 const itemsById = new Map(cloverSnapshot.items.map((i) => [i.id, i]));
 const slotBySite = new Map(cloverItemMap.map((s) => [s.site, s]));
-const photos = new Set(cloverPhotoIds);
 
 /** The Clover item id a site item is sold as, or undefined when the slot is not mapped. */
 export function cloverSlotFor(siteItemId: string): string | undefined {
@@ -25,10 +23,6 @@ export function cloverSlotFor(siteItemId: string): string | undefined {
 export function cloverItemForSite(siteItemId: string): CloverItem | undefined {
   const id = cloverSlotFor(siteItemId);
   return id ? itemsById.get(id) : undefined;
-}
-
-export function cloverPhotoUrl(cloverItemId: string, size: 1200 | 400 = 1200): string | null {
-  return photos.has(cloverItemId) ? `/menu/clover/${cloverItemId}-${size}.webp` : null;
 }
 
 /** The item's Clover option groups, as the site shows them (see site-groups.ts). */
@@ -46,7 +40,7 @@ export interface CloverMenuFields {
   isAvailable: boolean;
 }
 
-/** Keep approved catalog photos and use the Clover photo when a slot has none. */
+/** Product photos are assigned during catalog review, including approved Clover images. */
 export function withClover<T extends GeneratedItem>(item: T): T & CloverMenuFields {
   const clover = cloverItemForSite(item.id);
   if (!clover) return { ...item, cloverItemId: null, isAvailable: false };
@@ -56,7 +50,6 @@ export function withClover<T extends GeneratedItem>(item: T): T & CloverMenuFiel
     compareAtPrice: null,
     descriptionFr: clover.description ?? item.descriptionFr.replace(PRICED_BY_KITCHEN, ""),
     descriptionEn: item.descriptionEn.replace(PRICED_BY_KITCHEN, ""),
-    image: item.image || cloverPhotoUrl(clover.id) || "",
     modifierGroups: siteModifierGroups(clover.id),
     cloverItemId: clover.id,
     isAvailable: clover.available,

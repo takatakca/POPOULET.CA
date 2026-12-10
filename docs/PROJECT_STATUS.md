@@ -1,5 +1,10 @@
 # État du projet — 2026-12-06
 
+## État au 10 décembre après 12 h 19 HNE
+
+134/198 photos vérifiées. Le [relevé Clover](CLOVER_LIVE_19.csv) confirme 19/19 articles au prix de base et les huit paires de sous-marins 7/14 po. Les variantes de cinq articles et leur publication dans la vitrine restent ouvertes. Le 10 décembre, la route publique de Po Poulet `/healthz` a renvoyé HTTP 404. La cible Coolify, la révision servie et la recette de production restent à confirmer. Les états ci-dessous sont historiques.
+
+
 | Élément | Existe | Confirmé fonctionnel |
 |---|---|---|
 | Code cloné de pppmtl, rebrandé | oui | tests 286/14 ignorés, tsc propre, build Nitro OK |

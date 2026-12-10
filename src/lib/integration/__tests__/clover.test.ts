@@ -218,7 +218,7 @@ describe("site slot -> Clover item map", () => {
     expect(cloverItemMap).toHaveLength(generatedItems.length - 22);
   });
 
-  it("uses Clover prices and options with approved catalog photos taking priority", () => {
+  it("uses Clover prices and options while keeping the exact catalog image assignment", () => {
     for (const item of menuItems.filter((i) => cloverSlotFor(i.id))) {
       const clover = cloverSnapshot.items.find((c) => c.id === cloverSlotFor(item.id))!;
       expect(item.cloverItemId).toBe(clover.id);
@@ -226,13 +226,7 @@ describe("site slot -> Clover item map", () => {
       expect(item.compareAtPrice).toBeNull();
       expect(item.modifierGroups?.length).toBe(siteGroupsFor(cloverSnapshot, clover.id).length);
       const approvedPhoto = generatedItems.find((entry) => entry.id === item.id)?.image;
-      if (approvedPhoto) {
-        expect(item.image).toBe(approvedPhoto);
-      } else if (cloverPhotoIds.includes(clover.id)) {
-        expect(item.image).toBe(`/menu/clover/${clover.id}-1200.webp`);
-      } else {
-        expect(item.image).toBe("");
-      }
+      expect(item.image, item.id).toBe(approvedPhoto);
     }
     expect(cloverPhotoIds.length).toBeGreaterThanOrEqual(160);
   });
@@ -542,6 +536,11 @@ describe("universal menu from Clover", () => {
     );
     const orders = menu.categories.map((c) => c.sortOrder);
     expect([...orders].sort((a, b) => a - b)).toEqual(orders);
+    const approved = new Map(generatedItems.map((item) => [item.id, item.image]));
+    for (const product of menu.products) {
+      const siteId = cloverItemMap.find((slot) => slot.clover === product.externalId)?.site;
+      expect(product.image.url, product.id).toBe(siteId ? approved.get(siteId) || null : null);
+    }
     const p = menu.products.find((x) => x.id === PITA)!;
     expect(p.externalId).toBe("MKHYNCFYDQXQY");
     expect(p.price).toBe(849);

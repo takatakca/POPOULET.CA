@@ -14,11 +14,14 @@ import type {
   UniversalProduct,
 } from "@/lib/integration/core/contracts";
 import { cloverItemMap } from "@/config/clover-item-map";
-import { cloverPhotoUrl, cloverSnapshot } from "@/data/clover/overlay";
+import { generatedItems } from "@/data/catalog.generated";
+import { cloverSnapshot } from "@/data/clover/overlay";
 import { siteSlug, slugify, type CloverInventory } from "./catalog";
 import { siteGroupsFor } from "./site-groups";
 import { cloverServesLocation } from "./config.server";
 import { fetchLiveInventory } from "./api.server";
+
+const catalogImages = new Map(generatedItems.map((item) => [item.id, item.image]));
 
 /** Pure: Clover inventory -> universal menu. */
 export function cloverInventoryToUniversalMenu(
@@ -31,9 +34,10 @@ export function cloverInventoryToUniversalMenu(
   const products: UniversalProduct[] = inventory.items
     .map((item) => {
       const name = item.name;
-      const photo = cloverPhotoUrl(item.id);
+      const siteId = siteIdFor(item.id);
+      const photo = siteId ? catalogImages.get(siteId) || null : null;
       return {
-        id: siteIdFor(item.id) ?? siteSlug(name),
+        id: siteId ?? siteSlug(name),
         externalId: item.id,
         categoryId: item.categoryIds[0] ?? "",
         nameEn: name,

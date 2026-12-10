@@ -78,6 +78,7 @@ jobs:
 
           node --input-type=module <<'JS'
           import assert from "node:assert/strict";
+          import { readFileSync } from "node:fs";
           import { setTimeout as delay } from "node:timers/promises";
 
           const origin = "http://127.0.0.1:4173";
@@ -105,6 +106,23 @@ jobs:
           const catalog = await response.json();
           assert.equal(catalog.brands[0]?.id, "popoulet");
           assert.equal(catalog.checkout.card, false);
+
+          const sourceItems = JSON.parse(readFileSync("data/menu.json", "utf8")).items;
+          const approved = new Map(sourceItems.map(({ id, image }) => [id, image ? origin + image : ""]));
+          for (const item of catalog.items) {
+            assert.equal(item.image, approved.get(item.id), item.id);
+            assert.equal(item.thumb, item.image.replace(/-1200\.webp$/, "-400.webp"), item.id);
+          }
+          for (const [offerId, itemId] of [
+            ["off-3mcx", "3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
+            ["off-4mcx", "4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
+            ["off-poutine", "poutine-classique"],
+          ]) {
+            const offer = catalog.offers.find((entry) => entry.id === offerId);
+            assert.equal(offer?.image, approved.get(itemId), offerId);
+            const item = catalog.items.find((entry) => entry.id === itemId);
+            if (item) assert.equal(offer.price, item.price, offerId);
+          }
 
           const branded = catalog.items.find((item) => item.image?.startsWith(origin + "/menu/popoulet/"));
           assert.ok(branded, "The mobile catalog must expose an approved local image");
