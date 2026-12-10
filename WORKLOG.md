@@ -1,3 +1,4 @@
+2026-12-09 | Taktak (Claude) | taktak/site-v1 → PR #2 | partial | /allergens + revérif. Jack Le Coq, commit 39f6ea1 | CI du SHA, puis gates Matt (voir AGENT_HANDOFF)
 2026-12-08 | ChatGPT | taktak/site-v1 → PR #2 | partial | code head a7d64db5 : privacy FR/EN/ES, instructions droits manuelles exactes, consentement inactif retiré, newsletter inerte retirée, SEO ramassage-only, test disclosures, benchmark Jack Le Coq ; CI #40/#41 QUEUED sur HEAD pré-doc 60a3e618 | certifier CI exacte du nouveau code ; fermer seulement les gates autonomes, aucune fusion/LIVE sans Matt
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | popup bdbaac0c, aide 2bee4a38 | certifier CI, droits et mobile
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | panier/checkout/serveur 7bb4d301..48d517ce, tests c9664913 | exécuter tests/build, vérifier rapprochement, Excel et Drive

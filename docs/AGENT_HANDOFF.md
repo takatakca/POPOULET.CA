@@ -55,3 +55,7 @@ Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success,
 - Le HEAD a2279cd4 demeure le dernier HEAD avec CI complète explicitement réussie (301 tests, typecheck/build, 14 tests PostgreSQL réels, migrations temporaires). Ne pas attribuer cette preuve à a7d64db5.
 - TAKATAK V1 main 5aadf092957d6aacc59284afadabccea9286b338 : page data-deletion informative seulement, aucune API master de droits trouvée. Droits automatisés non faits.
 - État global : NON TERMINÉ. Aucun merge, déploiement, paiement LIVE, envoi externe ni courriel TERMINÉ.
+
+## Reprise 2026-12-09 — Taktak (Claude)
+- Tête de branche relue : b0675f4 (CI success, runs 48418346851 / 48418340252). Fait par moi : page /allergens, revérification en direct de Jack Le Coq, commit de code `39f6ea1`. Tests 291 réussis / 14 ignorés, tsc propre, build et fumée SSR OK en local.
+- Reste bloqué (Matt / externe) : clés Clover LIVE ; cible Coolify + PostgreSQL LIVE ; logo/photos officiels ; liens DoorDash/Uber ; 22 articles dans Clover ; alerte fraude officielle (issue nº 1, snippet illisible) ; GA4 + consentement ; heures NDG sur Google/Apple ; zones/frais de livraison ; tableau d'allergènes.
