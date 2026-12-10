@@ -186,7 +186,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Trio hamburger : 2 hamburgers, frites et breuvage. Combo burger avec frites.",
-   "image": null,
+   "image": "/menu/clover/ZR4DKS7XCBB06-1200.webp",
    "visual_ref": "« Trio #1 — 2 hamburgers + frite + breuvage » (DAHMp5Yo98I)"
   },
   {
@@ -206,7 +206,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Trio cheeseburger double : cheeseburger double, rondelles d'oignon et breuvage. Combo burger double avec rondelles d'oignon.",
-   "image": null,
+   "image": "/menu/clover/V04ZTAZFAJHER-1200.webp",
    "visual_ref": "« Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage » (DAHMp7DdEro)"
   },
   {
@@ -296,7 +296,7 @@
    "price": 39.99,
    "formats": [],
    "description": "Trio brochettes : 2 assiettes de deux brochettes grillées, poulet ou porc, et 2 breuvages. Combo brochettes grillées pour deux.",
-   "image": null,
+   "image": "/menu/clover/H5QAG8XDM7KC0-1200.webp",
    "visual_ref": "« Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages » (DAHMtPznjZk)"
   },
   {
@@ -336,7 +336,7 @@
    "price": 22.99,
    "formats": [],
    "description": "Trio lasagne : lasagne gratinée, salade du chef et breuvage. Combo lasagne avec salade.",
-   "image": null,
+   "image": "/menu/clover/KW3N9GGREQF9M-1200.webp",
    "visual_ref": "« Trio #16 — Lasagne + salade du chef + breuvage » (DAHMtQfs-p4)"
   },
   {
@@ -346,7 +346,7 @@
    "price": 21.99,
    "formats": [],
    "description": "Trio spaghetti : spaghetti, salade du chef et breuvage. Combo pâtes italiennes avec salade.",
-   "image": null,
+   "image": "/menu/clover/V9C01D16JPSS8-1200.webp",
    "visual_ref": "« Trio #17 — Spaghetti + salade du chef + breuvage » (DAHMtZmA_4c)"
   },
   {
@@ -356,7 +356,7 @@
    "price": 23.99,
    "formats": [],
    "description": "Trio salades protéinées : 2 salades avec protéine et 2 breuvages. Combo salade repas pour deux.",
-   "image": null,
+   "image": "/menu/clover/KHQHQGJ4A8RH8-1200.webp",
    "visual_ref": "« Salade Poulet » (DAHMdbDkuEw)"
   },
   {

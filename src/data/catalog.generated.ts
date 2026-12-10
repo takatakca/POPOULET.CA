@@ -382,7 +382,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "",
+    image: "/menu/clover/ZR4DKS7XCBB06-1200.webp",
     modifierGroups: [],
   },
   {
@@ -416,7 +416,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "",
+    image: "/menu/clover/V04ZTAZFAJHER-1200.webp",
     modifierGroups: [],
   },
   {
@@ -569,7 +569,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 39.99,
     compareAtPrice: null,
     posterPrice: 39.99,
-    image: "",
+    image: "/menu/clover/H5QAG8XDM7KC0-1200.webp",
     modifierGroups: [],
   },
   {
@@ -633,7 +633,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 22.99,
     compareAtPrice: null,
     posterPrice: 22.99,
-    image: "",
+    image: "/menu/clover/KW3N9GGREQF9M-1200.webp",
     modifierGroups: [],
   },
   {
@@ -650,7 +650,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 21.99,
     compareAtPrice: null,
     posterPrice: 21.99,
-    image: "",
+    image: "/menu/clover/V9C01D16JPSS8-1200.webp",
     modifierGroups: [],
   },
   {
@@ -667,7 +667,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 23.99,
     compareAtPrice: null,
     posterPrice: 23.99,
-    image: "",
+    image: "/menu/clover/KHQHQGJ4A8RH8-1200.webp",
     modifierGroups: [],
   },
   {
