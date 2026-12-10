@@ -1,5 +1,11 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Reprise du 10 décembre après 13 h 33 HNE, depuis 641372a1
+
+Le premier nom Po Poulet isolé dans les flux d’octobre est `sous-marin-poulet_po-poulet.jpg`, commun aux 7 et 14 po. L’URL et les six ZIP de site vérifiés n’ont pas livré ses octets. Le [contrôle détaillé](PREMIUM_AND_CLOVER_REVIEW.md) et les [neuf noms de fichiers des flux](PHOTO_PISTES_FLUX_OCTOBRE.csv) évitent de reprendre la recherche par titre. Une copie OOEUF de Red Velvet a été extraite et vérifiée sur Drive. Son appartenance aux 73 reste ouverte. Les 19 noms et neuf copies déjà reliés à la récolte conservent leur décompte.
+
+La prochaine source utile est une sauvegarde du poste d’octobre contenant `photos-premium/manifest.md`, `photos-premium/po-poulet/` ou `google-profils/`. Priorité au fichier de sous-marin identifié et à la concordance des dix fichiers avec le manifeste. Huit réserves de photos ont été précisées. Le catalogue reste à 138/198, dont quatre fiches avec image sur Gâteau Complet seulement. Statut NON FINALISÉ, PR nº 2 en brouillon. Les résultats CI et le SHA de cette passe sont consignés dans les journaux GitHub et Drive. Clover reste à 0/19 certifié LIVE. Le dernier contrôle du domaine rendait la page d’attente et /healthz renvoyait 404.
+
 ## Reprise après 24df7f1f, 10 décembre 2026, après 13 h 05 HNE
 
 134 photos principales et quatre autres fiches illustrées uniquement au choix Gâteau Complet donnent 138/198 fiches avec un visuel vérifié. Les quatre formats 1 MCX attendent leur propre visuel. Le [contrôle des photos, de l’archive et des variantes](PREMIUM_AND_CLOVER_REVIEW.md) fournit les identifiants, sources et empreintes. Le parcours Chromium mobile a permis de refuser les traceurs puis de vérifier le choix et la livraison du bon WebP pour les quatre saveurs.
