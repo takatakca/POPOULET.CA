@@ -433,7 +433,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 20.99,
     compareAtPrice: null,
     posterPrice: 20.99,
-    image: "",
+    image: "/menu/popoulet/trio-4-2-burgers-poulet-frite-breuvage.webp",
     modifierGroups: [],
   },
   {
@@ -1612,7 +1612,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.5,
     compareAtPrice: null,
     posterPrice: 9.5,
-    image: "",
+    image: "/menu/popoulet/sous-marin-shawarma.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -1657,7 +1657,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 17.5,
     compareAtPrice: null,
     posterPrice: 17.5,
-    image: "",
+    image: "/menu/popoulet/sous-marin-shawarma.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -1702,7 +1702,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.5,
     compareAtPrice: null,
     posterPrice: 9.5,
-    image: "",
+    image: "/menu/popoulet/sous-marin-shish-taouk.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -1747,7 +1747,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 17.5,
     compareAtPrice: null,
     posterPrice: 17.5,
-    image: "",
+    image: "/menu/popoulet/sous-marin-shish-taouk.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3746,7 +3746,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 14.99,
     compareAtPrice: null,
     posterPrice: 14.99,
-    image: "",
+    image: "/menu/popoulet/assiette-shish-taouk.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3836,7 +3836,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 15.99,
     compareAtPrice: null,
     posterPrice: 15.99,
-    image: "",
+    image: "/menu/popoulet/assiette-gyros.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3881,7 +3881,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 16.99,
     compareAtPrice: null,
     posterPrice: 16.99,
-    image: "",
+    image: "/menu/popoulet/assiette-souvlaki-porc.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -4283,7 +4283,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 12.0,
     compareAtPrice: null,
     posterPrice: 12.0,
-    image: "",
+    image: "/menu/popoulet/salade-shish-taouk.webp",
     modifierGroups: [
       {
         id: "size",

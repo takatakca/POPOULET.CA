@@ -216,7 +216,7 @@
    "price": 20.99,
    "formats": [],
    "description": "Trio burgers poulet : 2 burgers au poulet, frites et breuvage. Combo burger poulet avec frites.",
-   "image": null,
+   "image": "/menu/popoulet/trio-4-2-burgers-poulet-frite-breuvage.webp",
    "visual_ref": "« Trio #4 — 2 burgers poulet + frite + breuvage » (DAHMp0ZWJ1s)"
   },
   {
@@ -939,7 +939,7 @@
    "price": 9.5,
    "formats": [],
    "description": "Sous-marin shawarma format 7\" : viande shawarma, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-shawarma.webp",
    "visual_ref": "« Sandwich Shawarma » (DAGhU08KDVM)"
   },
   {
@@ -949,7 +949,7 @@
    "price": 17.5,
    "formats": [],
    "description": "Sous-marin shawarma format 14\" : viande shawarma, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-shawarma.webp",
    "visual_ref": "« Sandwich Shawarma » (DAGhU08KDVM)"
   },
   {
@@ -959,7 +959,7 @@
    "price": 9.5,
    "formats": [],
    "description": "Sous-marin shish taouk format 7\" : poulet shish taouk mariné et grillé, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-shish-taouk.webp",
    "visual_ref": "« Sandwich Shish Taouk » (DAGhU4cZVl8)"
   },
   {
@@ -969,7 +969,7 @@
    "price": 17.5,
    "formats": [],
    "description": "Sous-marin shish taouk format 14\" : poulet shish taouk mariné et grillé, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-shish-taouk.webp",
    "visual_ref": "« Sandwich Shish Taouk » (DAGhU4cZVl8)"
   },
   {
@@ -1637,7 +1637,7 @@
    "price": 14.99,
    "formats": [],
    "description": "Assiette shish taouk : poulet shish taouk mariné et grillé, riz et accompagnements. Assiette libanaise au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-shish-taouk.webp",
    "visual_ref": "« Assiette Pita Poulet » (DAGhThOpc5o)"
   },
   {
@@ -1657,7 +1657,7 @@
    "price": 15.99,
    "formats": [],
    "description": "Assiette gyros : viande gyros, riz et accompagnements. Assiette grecque au gyros.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-gyros.webp",
    "visual_ref": "« Assiette Pita Gyros » (DAGhTrg2paU)"
   },
   {
@@ -1667,7 +1667,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Assiette souvlaki de porc : brochette de porc grillée, riz et accompagnements. Assiette grecque au porc.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-souvlaki-porc.webp",
    "visual_ref": "« Assiette Pita Porc » (DAGhTsmrlPo)"
   },
   {
@@ -1795,7 +1795,7 @@
     }
    ],
    "description": "Salade shish taouk : salade verte avec poulet shish taouk mariné et grillé. Salade repas libanaise au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/salade-shish-taouk.webp",
    "visual_ref": "« Salade Shish Taouk » (DAHMdS27jZw)"
   },
   {
