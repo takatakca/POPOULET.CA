@@ -518,7 +518,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 14.99,
     compareAtPrice: null,
     posterPrice: 14.99,
-    image: "",
+    image: "/menu/popoulet/trio-9-2-hot-dogs-supremes-fromage-bacon-frites-breuvage.webp",
     modifierGroups: [],
   },
   {
@@ -2431,7 +2431,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.25,
     compareAtPrice: null,
     posterPrice: 9.25,
-    image: "",
+    image: "/menu/popoulet/poutine-shish-taouk.webp",
     modifierGroups: [
       {
         id: "size",
@@ -2604,7 +2604,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 10.0,
     compareAtPrice: null,
     posterPrice: 10.0,
-    image: "",
+    image: "/menu/popoulet/big-matt.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -4984,7 +4984,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.49,
     compareAtPrice: null,
     posterPrice: 8.49,
-    image: "",
+    image: "/menu/popoulet/burritos-haricots-noirs.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -5029,7 +5029,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.49,
     compareAtPrice: null,
     posterPrice: 9.49,
-    image: "",
+    image: "/menu/popoulet/burritos-buf.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -5119,7 +5119,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.99,
     compareAtPrice: null,
     posterPrice: 9.99,
-    image: "",
+    image: "/menu/popoulet/burritos-steak.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -5164,7 +5164,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 11.49,
     compareAtPrice: null,
     posterPrice: 11.49,
-    image: "",
+    image: "/menu/popoulet/nachos-haricots-noirs.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -5269,7 +5269,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 15.99,
     compareAtPrice: null,
     posterPrice: 15.99,
-    image: "",
+    image: "/menu/popoulet/spaghetti-gratinee.webp",
     modifierGroups: [],
   },
   {
@@ -5284,7 +5284,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 11.99,
     compareAtPrice: null,
     posterPrice: 11.99,
-    image: "",
+    image: "/menu/popoulet/spaghetti-reguliere.webp",
     modifierGroups: [],
   },
   {

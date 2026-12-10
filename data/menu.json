@@ -266,7 +266,7 @@
    "price": 14.99,
    "formats": [],
    "description": "Trio hot-dogs suprêmes : 2 hot-dogs avec fromage et bacon, frites et breuvage. Combo hot-dog suprême avec frites.",
-   "image": null,
+   "image": "/menu/popoulet/trio-9-2-hot-dogs-supremes-fromage-bacon-frites-breuvage.webp",
    "visual_ref": "« Hot-Dog Suprême — Combo » (DAHL_Dhivl0)"
   },
   {
@@ -1236,7 +1236,7 @@
     }
    ],
    "description": "Poutine shish taouk : frites, fromage en grains, sauce et poulet shish taouk mariné et grillé. Poutine libanaise au poulet.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-shish-taouk.webp",
    "visual_ref": "« Poutine Poulet Shishtaouk » (DAGfQYUWWnM)"
   },
   {
@@ -1353,7 +1353,7 @@
    "price": 10.0,
    "formats": [],
    "description": "Big Matt : hamburger avec galette de bœuf et garnitures complètes, dans un pain à burger. Burger de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/big-matt.webp",
    "visual_ref": "« Big Matt — Combo » (DAGkx9CbGIU)"
   },
   {
@@ -2010,7 +2010,7 @@
    "price": 8.49,
    "formats": [],
    "description": "Burrito aux haricots noirs : tortilla roulée avec haricots noirs et garnitures. Burrito végétarien mexicain.",
-   "image": null,
+   "image": "/menu/popoulet/burritos-haricots-noirs.webp",
    "visual_ref": "« Burrito » (DAGe4Zf7T_c)"
   },
   {
@@ -2020,7 +2020,7 @@
    "price": 9.49,
    "formats": [],
    "description": "Burrito au bœuf : tortilla roulée avec bœuf assaisonné et garnitures. Burrito mexicain au bœuf.",
-   "image": null,
+   "image": "/menu/popoulet/burritos-buf.webp",
    "visual_ref": "« Burrito » (DAGe4Zf7T_c)"
   },
   {
@@ -2040,7 +2040,7 @@
    "price": 9.99,
    "formats": [],
    "description": "Burrito au steak : tortilla roulée avec morceaux de steak et garnitures. Burrito mexicain au bœuf.",
-   "image": null,
+   "image": "/menu/popoulet/burritos-steak.webp",
    "visual_ref": "« Burrito » (DAGe4Zf7T_c)"
   },
   {
@@ -2050,7 +2050,7 @@
    "price": 11.49,
    "formats": [],
    "description": "Nachos aux haricots noirs : croustilles de maïs, haricots noirs, fromage fondu et garnitures. Plateau de nachos végétariens.",
-   "image": null,
+   "image": "/menu/popoulet/nachos-haricots-noirs.webp",
    "visual_ref": "« Nachos Poulet » (DAHMt6xh1U4)"
   },
   {
@@ -2080,7 +2080,7 @@
    "price": 15.99,
    "formats": [],
    "description": "Spaghetti gratiné : spaghetti avec sauce, gratiné au fromage au four. Plat de pâtes italien gratiné.",
-   "image": null,
+   "image": "/menu/popoulet/spaghetti-gratinee.webp",
    "visual_ref": "« PPP spaghetti sauce viande » (DAGSVdprqfQ)"
   },
   {
@@ -2090,7 +2090,7 @@
    "price": 11.99,
    "formats": [],
    "description": "Spaghetti : pâtes spaghetti servies avec sauce. Plat de pâtes italien.",
-   "image": null,
+   "image": "/menu/popoulet/spaghetti-reguliere.webp",
    "visual_ref": "« PPP spaghetti sauce viande » (DAGSVdprqfQ)"
   },
   {
