@@ -64,3 +64,49 @@ jobs:
       - name: Run durable-order integration tests against PostgreSQL
         run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts
       - run: bun run build
+      - name: Smoke test compiled Po Poulet server
+        run: |
+          set -euo pipefail
+          server_log="$(mktemp)"
+          NITRO_HOST=127.0.0.1 NITRO_PORT=4173 node .output/server/index.mjs >"$server_log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true; cat "$server_log"' EXIT
+
+          node --input-type=module <<'JS'
+          import assert from "node:assert/strict";
+          import { setTimeout as delay } from "node:timers/promises";
+
+          const origin = "http://127.0.0.1:4173";
+          const get = (path) => fetch(new URL(path, origin), { signal: AbortSignal.timeout(3000) });
+
+          let health;
+          for (let attempt = 0; attempt < 25; attempt++) {
+            health = await get("/healthz").catch(() => null);
+            if (health?.ok) break;
+            await delay(500);
+          }
+          assert.equal(health?.status, 200, "Compiled Nitro process must serve /healthz");
+          assert.deepEqual(await health.json(), {
+            status: "ok",
+            service: "popoulet",
+            commit: process.env.GITHUB_SHA,
+          });
+
+          const menu = await get("/menu");
+          assert.equal(menu.status, 200);
+          assert.match(await menu.text(), /Po Poulet/i);
+
+          const response = await get("/api/mobile/v1/catalog");
+          assert.equal(response.status, 200);
+          const catalog = await response.json();
+          assert.equal(catalog.brands[0]?.id, "popoulet");
+          assert.equal(catalog.checkout.card, false);
+
+          const branded = catalog.items.find((item) => item.image?.startsWith(origin + "/menu/popoulet/"));
+          assert.ok(branded, "The mobile catalog must expose an approved local image");
+          const image = await get(branded.image);
+          assert.equal(image.status, 200);
+          assert.match(image.headers.get("content-type") ?? "", /^image\/webp\b/i);
+          await image.arrayBuffer();
+          console.log("Verified compiled SHA, web menu, mobile catalog, disabled card checkout and WebP delivery.");
+          JS
