@@ -1,3 +1,5 @@
+2026-12-10 | ChatGPT | taktak/site-v1 → PR #2 | active | Audit de finalisation : identité dépôt, notes, PR/CI, état public et dépendances d’exploitation ; documentation seulement tant que les gates LIVE ne sont pas satisfaits. | Consolider les preuves, mettre à jour le handoff, le statut, la file et le runbook ; relancer et vérifier la CI documentaire.
+
 2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 87cf4711, quatre factures Sysco du 6280 vérifiées. Dix références rapprochées de 56 fiches candidates et les trois saveurs de samoussa confirmées dans Clover. | Faire valider les recettes et portions. Matrice et tarifs fournisseurs dans Drive.
 
 2026-12-10 | Codex | taktak/site-v1 → PR #2 | partiel | Depuis 4e2ffe82, TPS/TVQ repérées sur 179 fiches, huit écarts de livraison Uber confirmés par ID et références Skip distinguées par succursale. | Taxes des 19 autres, huit prix au portail, profil Skip NDG, 60 visuels et pièces de caisse. SHA et CI dans les deux journaux.
