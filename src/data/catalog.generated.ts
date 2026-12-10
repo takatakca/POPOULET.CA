@@ -484,7 +484,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.5,
     compareAtPrice: null,
     posterPrice: 9.5,
-    image: "",
+    image: "/menu/popoulet/trio-7-2-hot-dogs-vapeur-frite-breuvage.webp",
     modifierGroups: [],
   },
   {
