@@ -71,3 +71,4 @@ Rotation 14h36 : notes GitHub/Drive relues. CI 47885434884 sur 2f7958d3 success,
 - Correction 2e ronde BMBD : Clover = 19 articles (nº 4–22), pas les 3 promos, Oréo reste 7,99 $ (voir BLOCAGES.md PP-16, TASK_QUEUE.md). Consigne navigateur corrigée avant toute création.
 - Prochaine action exacte : (1) retour du navigateur Clover (19 IDs à consigner) ; (2) ensuite corriger Google Business + Apple Maps à 11 h–23 h (navigateur) ; (3) logo binaire à pousser par une session git ; (4) Coolify + clés (développeur/propriétaire).
 - Notes poussées : commit 20d60fd8 (BLOCAGES, TASK_QUEUE, WORKLOG, AGENT_HANDOFF).
+- 02:08 EST : navigateur Clover BLOQUÉ à la connexion 2FA (code authentificateur requis, rien créé, Oréo intact). En attente du code 6 chiffres de Matt (ou tapé par lui dans l'onglet Clover ouvert), puis reprise des 19.

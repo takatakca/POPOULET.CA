@@ -73,3 +73,7 @@ Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP 
   - Apple Maps : AUCUNE fiche Po Poulet trouvée par recherche publique — vérification directe dans Apple Maps requise.
   - popoulet.ca : répond en direct mais page « coming soon » seulement (« Notre nouveau site arrive bientôt » + lien vers on2go.ca).
 - Correction 2e ronde BMBD (2026-12-10) : créer dans Clover les 19 SEULEMENT (nº 4–22) ; les 3 promos ne se créent PAS ; Gâteau Oréo reste à 7,99 $. La consigne initiale du navigateur (22 + Oréo 8,00 $) a été corrigée avant toute création. PP-16 et TASK_QUEUE mis à jour en conséquence. Aucun lien mis en ligne.
+
+## Clover : connexion bloquée par l'authentificateur — 2026-12-10 ~02:08 EST
+- Tâche navigateur Clover (marchand On2GO.CA, compte takatak.ca@gmail.com) BLOQUÉE à la connexion : mot de passe accepté, mais Clover exige le code à 6 chiffres de l'application d'authentification — le service de connexion n'a pas pu compléter cette étape (deux tentatives, flux de connexion toujours tenu). RIEN n'a été créé ni modifié : aucun des 19 articles, aucune promo, prix Oréo intact à 7,99 $.
+- Il faut le code actuel de l'application d'authentification de Matt pour le compte Clover takatak.ca@gmail.com (ou qu'il le tape lui-même dans l'onglet Clover ouvert). Dès le code fourni, la tâche reprend : vérifier l'inventaire en direct, créer les 19 (nº 4–22), sans doublon.
