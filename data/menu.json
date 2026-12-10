@@ -649,7 +649,7 @@
    "price": 11.99,
    "formats": [],
    "description": "Pain magique : pain maison doré au four, spécialité de la maison. Pain en accompagnement.",
-   "image": null,
+   "image": "/menu/popoulet/pain-magique.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -659,7 +659,7 @@
    "price": 13.99,
    "formats": [],
    "description": "Pain magique au fromage : pain maison doré garni de fromage fondu. Pain au fromage en accompagnement.",
-   "image": null,
+   "image": "/menu/popoulet/pain-magique-fromage.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -699,7 +699,7 @@
    "price": 24.99,
    "formats": [],
    "description": "Combo pizza et poutine : pizza petite 10 pouces et petite poutine (frites, fromage en grains, sauce). Combo pizza-poutine.",
-   "image": null,
+   "image": "/menu/popoulet/combo-a-pizza-petite-10-petite-poutine.webp",
    "visual_ref": "« Combo A — Pizza Petite 10\" + petite poutine » (DAHMtX_SnL8)"
   },
   {
@@ -709,7 +709,7 @@
    "price": 28.99,
    "formats": [],
    "description": "Combo pizza et poutine : pizza moyenne 12 pouces et poutine moyenne (frites, fromage en grains, sauce).",
-   "image": null,
+   "image": "/menu/popoulet/combo-b-pizza-moyenne-12-moyenne-poutine.webp",
    "visual_ref": "« Combo B — Pizza Moyenne 12\" + moyenne poutine » (DAHMtg1E2L8)"
   },
   {
@@ -719,7 +719,7 @@
    "price": 34.99,
    "formats": [],
    "description": "Combo pizza et poutine : pizza large 14 pouces et grande poutine (frites, fromage en grains, sauce).",
-   "image": null,
+   "image": "/menu/popoulet/combo-c-pizza-large-14-grande-poutine.webp",
    "visual_ref": "« Combo C — Pizza Large 14\" + grande poutine » (DAHMtoaVplU)"
   },
   {
@@ -809,7 +809,7 @@
    "price": 28.1,
    "formats": [],
    "description": "Combo pizza et sous-marin : pizza bambino, sous-marin et Pepsi. Combo avec breuvage.",
-   "image": null,
+   "image": "/menu/popoulet/combo-9-pizza-bambino-sous-marin-pepsi.webp",
    "visual_ref": "« Combo #9 — Pizza Bambino + sous-marin + Pepsi » (DAHMtVzwtBE)"
   },
   {
@@ -819,7 +819,7 @@
    "price": 30.9,
    "formats": [],
    "description": "Combo pizza et sous-marin : pizza petite, sous-marin et Pepsi. Combo avec breuvage.",
-   "image": null,
+   "image": "/menu/popoulet/combo-10-pizza-petite-sous-marin-pepsi.webp",
    "visual_ref": "« Combo #10 — Pizza Petite + sous-marin + Pepsi » (DAHMtU4yIf4)"
   },
   {
@@ -829,7 +829,7 @@
    "price": 36.9,
    "formats": [],
    "description": "Combo pizza et sous-marin : pizza moyenne, sous-marin et Pepsi. Combo avec breuvage.",
-   "image": null,
+   "image": "/menu/popoulet/combo-11-pizza-moyenne-sous-marin-pepsi.webp",
    "visual_ref": "« Combo #11 — Pizza Moyenne + sous-marin + Pepsi » (DAHMtXpw92E)"
   },
   {
@@ -839,7 +839,7 @@
    "price": 41.45,
    "formats": [],
    "description": "Combo pizza et sous-marin : pizza large, sous-marin et Pepsi. Combo avec breuvage.",
-   "image": null,
+   "image": "/menu/popoulet/combo-12-pizza-large-sous-marin-pepsi.webp",
    "visual_ref": "« Combo #12 — Pizza Large + sous-marin + Pepsi » (DAHMtRukOYw)"
   },
   {
@@ -919,7 +919,7 @@
    "price": 9.0,
    "formats": [],
    "description": "Sous-marin pepperoni format 7\" : pepperoni et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-pepperoni-7.webp",
    "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
   },
   {
@@ -929,7 +929,7 @@
    "price": 16.0,
    "formats": [],
    "description": "Sous-marin pepperoni format 14\" : pepperoni et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-pepperoni-14.webp",
    "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
   },
   {
@@ -979,7 +979,7 @@
    "price": 9.35,
    "formats": [],
    "description": "Sous-marin steak format 7\" : steak, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-steak-7.webp",
    "visual_ref": "« PPP sousmarin steak » (DAGSWB8uqHI)"
   },
   {
@@ -989,7 +989,7 @@
    "price": 16.75,
    "formats": [],
    "description": "Sous-marin steak format 14\" : steak, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-steak-14.webp",
    "visual_ref": "« PPP sousmarin steak » (DAGSWB8uqHI)"
   },
   {
@@ -999,7 +999,7 @@
    "price": 9.35,
    "formats": [],
    "description": "Sous-marin poulet format 7\" : poulet, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-poulet-7.webp",
    "visual_ref": "« Sous-marin Poulet » (DAHMtuj5Rtg)"
   },
   {
@@ -1009,7 +1009,7 @@
    "price": 16.75,
    "formats": [],
    "description": "Sous-marin poulet format 14\" : poulet, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-poulet-14.webp",
    "visual_ref": "« Sous-marin Poulet » (DAHMtuj5Rtg)"
   },
   {
@@ -1019,7 +1019,7 @@
    "price": 9.35,
    "formats": [],
    "description": "Sous-marin gyros format 7\" : viande gyros, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-gyros-7.webp",
    "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
   },
   {
@@ -1029,7 +1029,7 @@
    "price": 16.75,
    "formats": [],
    "description": "Sous-marin gyros format 14\" : viande gyros, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-gyros-14.webp",
    "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
   },
   {
@@ -1059,7 +1059,7 @@
    "price": 9.0,
    "formats": [],
    "description": "Sous-marin végétarienne format 7\" : légumes grillés et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-vegetarienne-7.webp",
    "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
   },
   {
@@ -1069,7 +1069,7 @@
    "price": 16.0,
    "formats": [],
    "description": "Sous-marin végétarienne format 14\" : légumes grillés et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
-   "image": null,
+   "image": "/menu/popoulet/sous-marin-vegetarienne-14.webp",
    "visual_ref": "PHOTO : à produire (réutilisation item frère ou génération)"
   },
   {
@@ -1088,7 +1088,7 @@
     }
    ],
    "description": "Frites maison : pommes de terre frites, dorées et croustillantes. Accompagnement de frites.",
-   "image": null,
+   "image": "/menu/popoulet/frites-maison.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1111,7 +1111,7 @@
     }
    ],
    "description": "Poutine classique : frites, fromage en grains et sauce à poutine. Poutine québécoise.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-classique.webp",
    "visual_ref": "« 0PPP poutine classique 02 » (DAGSV7ALBnQ)"
   },
   {
@@ -1157,7 +1157,7 @@
     }
    ],
    "description": "Poutine toute garnie : frites, fromage en grains, sauce et garnitures complètes. Poutine garnie.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-toute-garnie.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1180,7 +1180,7 @@
     }
    ],
    "description": "Poutine gyros : frites, fromage en grains, sauce et viande gyros. Poutine grecque.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-gyros.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1203,7 +1203,7 @@
     }
    ],
    "description": "Poutine italienne : frites, fromage en grains et sauce italienne. Poutine à la sauce à spaghetti.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-italienne.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1213,7 +1213,7 @@
    "price": 7.56,
    "formats": [],
    "description": "Poutine au steak : frites, fromage en grains, sauce et morceaux de steak. Poutine au bœuf.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-steak.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1259,7 +1259,7 @@
     }
    ],
    "description": "Poutine hot-dog : frites, fromage en grains, sauce et morceaux de hot-dog. Poutine de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-hot-dog.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1282,7 +1282,7 @@
     }
    ],
    "description": "Poutine au bacon : frites, fromage en grains, sauce et bacon. Poutine bacon et fromage.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-bacon.webp",
    "visual_ref": "« 0crepe poutine bacon » (DAGSV-5EUTw)"
   },
   {
@@ -1301,7 +1301,7 @@
     }
    ],
    "description": "Frites sauce : pommes de terre frites nappées de sauce. Accompagnement de frites en sauce.",
-   "image": null,
+   "image": "/menu/popoulet/frites-sauce.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1320,7 +1320,7 @@
     }
    ],
    "description": "Frites Michigan : pommes de terre frites garnies façon Michigan, avec sauce. Accompagnement de frites garnies.",
-   "image": null,
+   "image": "/menu/popoulet/frites-michigan.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1343,7 +1343,7 @@
     }
    ],
    "description": "Poutine shawarma : frites, fromage en grains, sauce et viande shawarma. Poutine libanaise.",
-   "image": null,
+   "image": "/menu/popoulet/poutine-shawarma.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1372,7 +1372,7 @@
     }
    ],
    "description": "Rondelles d'oignon : oignons en rondelles, panés et frits. Accompagnement et entrée de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/rondelles-d-oignon.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1392,7 +1392,7 @@
    "price": 4.5,
    "formats": [],
    "description": "Samoussas (2 morceaux) : pâte frite garnie d'une farce assaisonnée aux épices. Bouchée et entrée.",
-   "image": null,
+   "image": "/menu/popoulet/samoussa-2-mcx.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1402,7 +1402,7 @@
    "price": 4.5,
    "formats": [],
    "description": "Empanadas : chaussons de pâte dorés avec garniture. Bouchée latino-américaine, en entrée ou en collation.",
-   "image": null,
+   "image": "/menu/popoulet/empanadas.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1422,7 +1422,7 @@
    "price": 9.0,
    "formats": [],
    "description": "Burger au poulet : filet de poulet doré et garnitures dans un pain à burger. Burger poulet de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/burger-poulet.webp",
    "visual_ref": "« Burger Poulet — Seul » (DAHLx5Ro0vY)"
   },
   {
@@ -1432,7 +1432,7 @@
    "price": 9.0,
    "formats": [],
    "description": "Burger au poisson : filet de poisson doré et croustillant, garnitures, dans un pain à burger. Burger de poisson de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/burger-poisson.webp",
    "visual_ref": "« Burger Poisson — Seul » (DAHLxpyDKFg)"
   },
   {
@@ -1442,7 +1442,7 @@
    "price": 9.0,
    "formats": [],
    "description": "Burger Philly : bœuf style Philadelphie, fromage fondu et garnitures dans un pain à burger. Hamburger au steak et fromage.",
-   "image": null,
+   "image": "/menu/popoulet/philly-burger.webp",
    "visual_ref": "« Philly Burger — Seul » (DAHL32H1mGc)"
   },
   {
@@ -1492,7 +1492,7 @@
    "price": 3.5,
    "formats": [],
    "description": "Pâté jamaïcain : chausson de pâte dorée avec farce épicée. Bouchée des Caraïbes, en entrée.",
-   "image": null,
+   "image": "/menu/popoulet/pate-jamaicain.webp",
    "visual_ref": "« 0ppp pate jamaicain » (DAGUasMzmqo)"
   },
   {
@@ -1627,7 +1627,7 @@
    "price": 14.99,
    "formats": [],
    "description": "Assiette shawarma : viande shawarma, riz et accompagnements. Assiette libanaise au shawarma.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-shawarma.webp",
    "visual_ref": "« Assiette Shawarma poulet avec pepsi » (DAGMYsnvSGg)"
   },
   {
@@ -1687,7 +1687,7 @@
    "price": 15.5,
    "formats": [],
    "description": "Assiette végétarienne : légumes, riz et accompagnements végétariens. Assiette repas sans viande.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-vegetarien.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1697,7 +1697,7 @@
    "price": 15.99,
    "formats": [],
    "description": "Assiette mixte shish taouk et shawarma : poulet shish taouk mariné et viande shawarma, riz et accompagnements. Assiette libanaise mixte.",
-   "image": null,
+   "image": "/menu/popoulet/assiette-mixte-shish-taouk-shawarma.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -1880,7 +1880,7 @@
    "price": 15.99,
    "formats": [],
    "description": "Nachos au steak : croustilles de maïs, morceaux de steak, fromage fondu et garnitures. Plateau de nachos mexicains.",
-   "image": null,
+   "image": "/menu/popoulet/nachos-steak.webp",
    "visual_ref": "« Nachos Poulet » (DAHMt6xh1U4)"
   },
   {
@@ -1890,7 +1890,7 @@
    "price": 12.99,
    "formats": [],
    "description": "Quesadillas au steak : tortilla grillée avec steak et fromage fondu. Quesadilla mexicaine au bœuf.",
-   "image": null,
+   "image": "/menu/popoulet/quesadillas-steak.webp",
    "visual_ref": "« PPP quesadillas » (DAGShPTU9-0)"
   },
   {
@@ -1915,7 +1915,7 @@
    "price": 12.49,
    "formats": [],
    "description": "Quesadillas au bœuf : tortilla grillée avec bœuf et fromage fondu. Quesadilla mexicaine.",
-   "image": null,
+   "image": "/menu/popoulet/quesadillas-buf.webp",
    "visual_ref": "« X quesadillas » (DAGQkcYeLV0)"
   },
   {
@@ -1935,7 +1935,7 @@
    "price": 14.99,
    "formats": [],
    "description": "Nachos au bœuf : croustilles de maïs, bœuf assaisonné, fromage fondu et garnitures. Plateau de nachos mexicains.",
-   "image": null,
+   "image": "/menu/popoulet/nachos-buf.webp",
    "visual_ref": "« Nachos Poulet » (DAHMt6xh1U4)"
   },
   {
@@ -1945,7 +1945,7 @@
    "price": 15.99,
    "formats": [],
    "description": "Nachos au poulet : croustilles de maïs, poulet, fromage fondu et garnitures. Plateau de nachos mexicains.",
-   "image": null,
+   "image": "/menu/popoulet/nachos-poulet.webp",
    "visual_ref": "« Nachos Poulet » (DAHMt6xh1U4)"
   },
   {
@@ -2000,7 +2000,7 @@
    "price": 11.49,
    "formats": [],
    "description": "Quesadillas aux haricots noirs : tortilla grillée avec haricots noirs et fromage fondu. Quesadilla végétarienne mexicaine.",
-   "image": null,
+   "image": "/menu/popoulet/quesadillas-haricots-noirs.webp",
    "visual_ref": "« pita X quesadillas » (DAGShPdZbCU)"
   },
   {
@@ -2060,7 +2060,7 @@
    "price": 9.99,
    "formats": [],
    "description": "Nachos fromage en sauce : croustilles de maïs nappées de sauce au fromage. Plateau de nachos au fromage.",
-   "image": null,
+   "image": "/menu/popoulet/nachos-fromage-en-sauce.webp",
    "visual_ref": "« Nachos Poulet » (DAHMt6xh1U4)"
   },
   {
@@ -2070,7 +2070,7 @@
    "price": 16.99,
    "formats": [],
    "description": "Lasagne : feuilles de pâtes en étages, sauce et fromage gratiné au four. Plat de pâtes italien.",
-   "image": null,
+   "image": "/menu/popoulet/lasagne.webp",
    "visual_ref": "« Trio #16 — Lasagne + salade du chef + breuvage » (DAHMtQfs-p4)"
   },
   {
@@ -2269,7 +2269,7 @@
     }
    ],
    "description": "Slush : breuvage de glace pilée aromatisé aux fruits. Breuvage glacé, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/slush.webp",
    "visual_ref": "« PITA X slush » (DAGSXYjbG3g)"
   },
   {
@@ -2279,7 +2279,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Root beer : breuvage à la racinette, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/root-beer.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2289,7 +2289,7 @@
    "price": 3.0,
    "formats": [],
    "description": "7UP : breuvage citron-lime, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/7up.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2299,7 +2299,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Orange Crush : breuvage à l'orange, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/orange-crush.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2309,7 +2309,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Cream soda : breuvage à la vanille, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/cream-soda.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2319,7 +2319,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Ginger ale : breuvage au gingembre, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/ginger-ale.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2329,7 +2329,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Coca-Cola : breuvage cola, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/coca-cola-coke.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2339,7 +2339,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Bouteille d'eau : eau en bouteille, servie froide.",
-   "image": null,
+   "image": "/menu/popoulet/bouteille-d-eau.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2349,7 +2349,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Pepsi : breuvage cola, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/pepsi.webp",
    "visual_ref": "à identifier"
   },
   {
@@ -2359,7 +2359,7 @@
    "price": 3.0,
    "formats": [],
    "description": "Diet Pepsi : breuvage cola diète, servi froid.",
-   "image": null,
+   "image": "/menu/popoulet/diet-pepsi.webp",
    "visual_ref": "à identifier"
   },
   {
