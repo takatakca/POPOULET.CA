@@ -2704,7 +2704,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 2.99,
     compareAtPrice: null,
     posterPrice: 2.99,
-    image: "",
+    image: "/menu/popoulet/hot-dog-toaste.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3014,7 +3014,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 9.0,
     compareAtPrice: null,
     posterPrice: 9.0,
-    image: "",
+    image: "/menu/popoulet/sloppy-joe.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3058,7 +3058,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 2.29,
     compareAtPrice: null,
     posterPrice: 2.29,
-    image: "",
+    image: "/menu/popoulet/hot-dog-vapeur.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3102,7 +3102,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 4.79,
     compareAtPrice: null,
     posterPrice: 4.79,
-    image: "",
+    image: "/menu/popoulet/hot-dog-michigan.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3146,7 +3146,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 5.25,
     compareAtPrice: null,
     posterPrice: 5.25,
-    image: "",
+    image: "/menu/popoulet/hot-dog-supreme.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3234,7 +3234,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.0,
     compareAtPrice: null,
     posterPrice: 7.0,
-    image: "",
+    image: "/menu/popoulet/hamburger.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -3278,7 +3278,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 8.3,
     compareAtPrice: null,
     posterPrice: 8.3,
-    image: "",
+    image: "/menu/popoulet/cheeseburger.webp",
     modifierGroups: [
       {
         id: "formule",
@@ -5367,7 +5367,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 7.99,
     compareAtPrice: null,
     posterPrice: 7.99,
-    image: "",
+    image: "/menu/popoulet/gateau-citron.webp",
     modifierGroups: [],
   },
   {
@@ -5762,7 +5762,7 @@ export const generatedItems: GeneratedItem[] = [
     price: 1.5,
     compareAtPrice: null,
     posterPrice: 1.5,
-    image: "",
+    image: "/menu/popoulet/salade-de-choux.webp",
     modifierGroups: [],
   },
   {

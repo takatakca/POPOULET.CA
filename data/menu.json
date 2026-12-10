@@ -1382,7 +1382,7 @@
    "price": 2.99,
    "formats": [],
    "description": "Hot-dog toasté : saucisse dans un pain à hot-dog toasté. Hot-dog de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/hot-dog-toaste.webp",
    "visual_ref": "« Hot-Dog Toasté — Combo » (DAHL_NOq_ps)"
   },
   {
@@ -1452,7 +1452,7 @@
    "price": 9.0,
    "formats": [],
    "description": "Sloppy Joe : préparation de bœuf haché en sauce dans un pain à burger. Burger de bœuf haché américain.",
-   "image": null,
+   "image": "/menu/popoulet/sloppy-joe.webp",
    "visual_ref": "« Sloppy Joe — Combo » (DAHL371Xw7I)"
   },
   {
@@ -1462,7 +1462,7 @@
    "price": 2.29,
    "formats": [],
    "description": "Hot-dog vapeur : saucisse dans un pain à hot-dog cuit à la vapeur. Hot-dog de casse-croûte québécois.",
-   "image": null,
+   "image": "/menu/popoulet/hot-dog-vapeur.webp",
    "visual_ref": "« Hot-Dog Vapeur — Combo » (DAHL_AITXHU)"
   },
   {
@@ -1472,7 +1472,7 @@
    "price": 4.79,
    "formats": [],
    "description": "Hot-dog Michigan : saucisse avec sauce à la viande style Michigan dans un pain à hot-dog. Hot-dog de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/hot-dog-michigan.webp",
    "visual_ref": "« Hot-Dog Michigan — Combo » (DAHL-0kk318)"
   },
   {
@@ -1482,7 +1482,7 @@
    "price": 5.25,
    "formats": [],
    "description": "Hot-dog suprême : saucisse avec garnitures complètes, fromage et bacon, dans un pain à hot-dog. Hot-dog garni de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/hot-dog-supreme.webp",
    "visual_ref": "« Hot-Dog Suprême — Combo » (DAHL_Dhivl0)"
   },
   {
@@ -1502,7 +1502,7 @@
    "price": 7.0,
    "formats": [],
    "description": "Hamburger : galette de bœuf et garnitures dans un pain à burger. Burger de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/hamburger.webp",
    "visual_ref": "« Hamburger — Combo » (DAHL35J-HY4)"
   },
   {
@@ -1512,7 +1512,7 @@
    "price": 8.3,
    "formats": [],
    "description": "Cheeseburger : galette de bœuf avec fromage fondu et garnitures dans un pain à burger. Burger au fromage de casse-croûte.",
-   "image": null,
+   "image": "/menu/popoulet/cheeseburger.webp",
    "visual_ref": "« Cheeseburger — Combo » (DAHLx4FFkvY)"
   },
   {
@@ -2140,7 +2140,7 @@
    "price": 7.99,
    "formats": [],
    "description": "Gâteau au citron : gâteau parfumé au citron. Dessert et pâtisserie.",
-   "image": null,
+   "image": "/menu/popoulet/gateau-citron.webp",
    "visual_ref": "« Gâteau Citron » (DAHL9XjjKT4)"
   },
   {
@@ -2389,7 +2389,7 @@
    "price": 1.5,
    "formats": [],
    "description": "Salade de choux : chou râpé avec vinaigrette crémeuse. Accompagnement pour poulet frit.",
-   "image": null,
+   "image": "/menu/popoulet/salade-de-choux.webp",
    "visual_ref": "« SALADE DE CHOUX » (DAHMt0VMHwE)"
   },
   {
