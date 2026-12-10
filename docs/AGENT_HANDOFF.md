@@ -136,3 +136,9 @@ Salade Shawarma : variante Canva DAHIa_Dp5YY page 1 contrôlée et associée. Re
 ### Combo nº 5 et recette Nitro isolée
 
 Combo nº 5 : huit designs et leurs pages comparés. DAHMtouyPMA montre deux Pepsi, des frites et de la salade de chou ; DAHIa0esXFU n’affiche pas de breuvage ; DAGXnKQC120 représente un ensemble pizza 8 po, ailes et frites ; DAHML4Fe070 offre Pepsi ou frites sans quantités certaines. Pas d’association. Catalogue 132/198. Aucun projet Po Poulet visible parmi les projets Lovable des espaces Takatak et Mathieu ; PPP MTL Revamp est distinct. Cible Coolify, manifeste et archive historique introuvables. Nouveau contrôle CI du serveur Nitro compilé : /healthz au SHA CI, menu SSR, catalogue mobile, livraison WebP et cartes désactivées sans clés. Contrôle isolé en lecture seule, sans commande, paiement ou déploiement. Clover 0/19 LIVE, relevé Matt attendu. PR nº 2 brouillon.
+
+## Reprise 2026-12-10 — Taktak (Claude)
+- Réconciliation des succursales de Jack Le Coq faite depuis les notes seulement (docs/CONCURRENT_JACK-LE-COQ-2026-12-08.md, section du 2026-12-10) : Verdun confirmée ; Villeray, Mile End, Laval, Châteauguay « à confirmer ». Aucun code touché. Commit de code relu : `960432e` (docs). Tête avant ma note : f43e03f, CI success (runs 48590941922 / 48590966497).
+- Vérifié en local sur f43e03f + ma doc : tests 303 réussis / 14 ignorés, tsc propre, build Nitro réussi.
+- À noter : un composant de consentement GA4 (analytics-consent.tsx, monté dans __root.tsx) a été ajouté par un autre agent avec la mention « Décision Matt 2026-12-10 ». Je ne l'ai ni activé ni modifié et je n'ai pas la preuve écrite de cette décision dans les notes : à confirmer par Matt.
+- Inchangé et toujours bloqué : Clover LIVE, Coolify/PostgreSQL, logo/photos officiels, liens DoorDash/Uber Eats, 22 articles Clover, zones/frais de livraison, tableau d'allergènes, heures NDG Google/Apple. Aucun déploiement ni fusion.
