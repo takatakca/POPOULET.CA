@@ -1,5 +1,11 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Récupération partielle du 23 octobre, après le commit dc6086d5
+
+19/73 noms historiques documentés, 8/73 copies JPG récupérées et vérifiées sur les sites Pi Pita, Café Bolon et OOEUF. Le [CSV de provenance](PHOTO_RECOLTE_23_OCTOBRE_PARTIEL.csv) et le [ZIP vérifié sur Drive](https://drive.google.com/file/d/1u4RbHeL9LdubdKya_YapmjZJdipY46Yv/view) conservent les URL, tailles et empreintes. Le manifeste intégral, les dix fichiers Po Poulet et les huit affiches restent à retrouver dans la sauvegarde du répertoire `photos-premium` ou du lot de profils Google d’octobre. Aucun de ces huit fichiers ne justifie une attribution aux 64 fiches ouvertes.
+
+La CI 129/130 a réussi sur le correctif `dc6086d5`. Le domaine nu et www servent la page d’attente ; les deux routes /healthz renvoient 404. Résultats de la CI documentaire dans la conversation de la PR nº 2. Clover : 19 identifiants au prix v3, 13 prix de variantes en attente pour cinq articles. Aucun des 19 identifiants dans le menu public observé.
+
 ## Reprise du 10 décembre 2026, depuis la CI 127/128 de la PR nº 2
 
 Le [relevé marchand du 10 décembre à 12 h 19 HNE](PREMIUM_AND_CLOVER_REVIEW.md) identifie les 19 articles au prix de base v3, y compris huit sous-marins de 14 po distincts des 7 po. Les 13 valeurs de variantes de cinq articles et la présence des 19 dans la vitrine publique restent à prouver. La prochaine passe peut comparer ces identifiants directement, sans recréer d’articles ni solliciter Matt.

@@ -23,6 +23,23 @@ Le [manifeste du 26 octobre](https://drive.google.com/file/d/1ZPnenIEvw1OkL4X6r0
 
 La branche de la PR utilise désormais seulement les images attribuées dans le catalogue, sur le web, sur mobile et dans l’adaptateur de menu Clover. Les offres de trois et quatre morceaux utilisent les identifiants exacts de leurs fiches. Les 43 fiches en réserve qui recevaient automatiquement une photo Clover restent sans image. La consultation des déploiements et des environnements du dépôt GitHub a renvoyé zéro entrée. La cible Coolify et le SHA servi par Po Poulet restent inconnus.
 
+## Récolte du 23 octobre — 19 noms et 8 copies publiées retrouvés
+
+Le message de Taktak du 23 octobre à 14 h 25 confirme la réalisation du manifeste et ses champs (source Canva, plat, texte et résolution). Le manifeste Google Business du 27 octobre nomme 12 chemins de la banque historique. Les README de livraison du 24 octobre et les trois sites de marque fournissent sept noms de plus. La [liste partielle de 19 noms](PHOTO_RECOLTE_23_OCTOBRE_PARTIEL.csv) réunit les références par fichier. [Transcription du 23 octobre](https://drive.google.com/file/d/1SxvTsGjyFlSOB5cwMvuXgroSQ9QM85g5/view) et [manifeste des profils Google](https://drive.google.com/file/d/1f7nd7e9JPK_X6nUSpyWuh8SxqDr9McoJ/view).
+
+| Marque | Noms identifiés | Copies JPG récupérées |
+|---|---:|---:|
+| OOEUF | 6 | 3 |
+| Pi Pita | 2 | 2 |
+| Café Bolon | 3 | 3 |
+| Taco Mexicano | 4 | 0 |
+| Gâteaux/Viennoise | 4 | 0 |
+| **Total des plats** | **19/73** | **8/73** |
+
+Les huit JPG ont été ouverts, inspectés et conservés dans le [ZIP de récupération partielle](https://drive.google.com/file/d/1u4RbHeL9LdubdKya_YapmjZJdipY46Yv/view). Les sites de marque servent directement ces huit fichiers. Les 11 autres chemins testés ont rendu HTTP 404. Le ZIP relu depuis Drive contient 2 398 258 octets. Son SHA-256 est `4fe5aa44f53a8987ddc456e10ddb01e10ca9d76a5c361ada21f69f1eaaab4b89`. Les empreintes individuelles portent sur les octets servis le 10 décembre. L’égalité avec les octets du lot de 34,7 Mo d’octobre reste à vérifier.
+
+Les dix fichiers Po Poulet et les huit affiches restent à retrouver. La note Photos de la marque situe un autre lot de copies dans `~/workspace/google-profils/`. Le manifeste intégral et ces répertoires historiques restent les sources nécessaires pour rapprocher les noms et les fichiers. Le catalogue Po Poulet conserve ses 134 visuels approuvés.
+
 ## Photos premium
 
 Le [pack du 26 octobre](https://drive.google.com/file/d/1VKQJGArd6wWCBETHxIt5YsjCma0nZ2Nn/view) et le [notepad Canva Po Poulet](https://drive.google.com/file/d/1GSHLFwS9CrN4rc7YbtTB0swKKX2bhHiD/view) situent la récolte du 23 octobre dans `~/workspace/photos-premium/`. Le pack détaille 81 JPG, dont 73 photos de plats et 8 affiches. Les 10 fichiers Po Poulet font partie des 73. Les archives accessibles, Drive, Canva, GitHub et les pièces jointes retrouvées ne donnent ni copie du lot ni manifeste nominatif exploitable. Le dossier Canva de marque contient des médias sans lien documentaire avec cette récolte.
