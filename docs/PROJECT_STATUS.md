@@ -44,3 +44,7 @@ Le nouveau code après le HEAD a2279cd4 (privacy disclosures, footer, SEO pickup
 - PR #2 reste brouillon ; aucune fusion, aucun déploiement, aucun courriel TERMINÉ.
 
 - 2026-12-08 : le fichier Drive « Logo Po-Poulet suggestion.png » a été ouvert et inspecté visuellement ; il reste candidat et n'a pas été publié sans approbation explicite.
+
+## Vérification publique du 10 décembre
+
+La page publique popoulet.ca affiche encore l’annonce « Notre nouveau site arrive bientôt ». /healthz et /menu n’ont pas produit de réponse exploitable dans cette vérification, donc SHA LIVE inconnu. Le code du brouillon expose /healthz (service, commit), et la documentation prévient que les paramètres Coolify hérités sont ceux de PPP. La cible Po Poulet reste à obtenir avant toute recette LIVE. Côté visuels, les pages alternatives de pizzas sont des affiches avec prix ou des menus, et le poulet popcorn isolé n’est pas une preuve d’un combo. Aucun nouveau visuel conforme retrouvé ; 131/198. Le manifeste nominatif et le lot original ne sont pas retrouvés dans les sources accessibles. Un test CI vérifie la concordance source/catalogue généré et la signature WebP de chaque fichier référencé. Clover reste 0/19 LIVE en attente du relevé Matt. PR nº 2 brouillon.
