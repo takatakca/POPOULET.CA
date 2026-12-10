@@ -1,3 +1,4 @@
+2026-12-10 | Taktak | taktak/site-v1 → PR #2 | active | vérification publique liens (sous-agent) + correction 2e ronde BMBD (19, pas 22 ; Oréo 7,99 $) consignées dans BLOCAGES/TASK_QUEUE/AGENT_HANDOFF | retour navigateur Clover, puis heures Google/Apple
 2026-12-09 | Taktak (Claude) | taktak/site-v1 → PR #2 | partial | /allergens + revérif. Jack Le Coq, commit 39f6ea1 | CI du SHA, puis gates Matt (voir AGENT_HANDOFF)
 2026-12-08 | ChatGPT | taktak/site-v1 → PR #2 | partial | code head a7d64db5 : privacy FR/EN/ES, instructions droits manuelles exactes, consentement inactif retiré, newsletter inerte retirée, SEO ramassage-only, test disclosures, benchmark Jack Le Coq ; CI #40/#41 QUEUED sur HEAD pré-doc 60a3e618 | certifier CI exacte du nouveau code ; fermer seulement les gates autonomes, aucune fusion/LIVE sans Matt
 2026-12-07 | ChatGPT | taktak/site-v1 → PR #2 | partial | popup bdbaac0c, aide 2bee4a38 | certifier CI, droits et mobile
