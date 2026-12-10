@@ -1,0 +1,46 @@
+# Relevé premium et préparation Clover — Po Poulet
+
+## Photos premium
+
+Le [pack du 26 octobre](https://drive.google.com/file/d/1VKQJGArd6wWCBETHxIt5YsjCma0nZ2Nn/view) et le [notepad Canva Po Poulet](https://drive.google.com/file/d/1GSHLFwS9CrN4rc7YbtTB0swKKX2bhHiD/view) situent la récolte du 23 octobre dans `~/workspace/photos-premium/`. Le pack détaille 81 JPG, dont 73 photos de plats et 8 affiches. Les 10 fichiers Po Poulet font partie des 73. Les archives accessibles, Drive, Canva, GitHub et les pièces jointes retrouvées ne donnent ni copie du lot ni manifeste nominatif exploitable. Le dossier Canva de marque contient des médias sans lien documentaire avec cette récolte.
+
+| Sous-dossier historique | Nombre | Motif d’attente |
+|---|---:|---|
+| `ppp/` | 13 | Provenance PPP, aucune attribution Po Poulet établie |
+| `pi-pita/` | 11 | Provenance Pi Pita, aucune attribution Po Poulet établie |
+| `cafe-bolon/` | 11 | Provenance Café Bolon, aucune attribution Po Poulet établie |
+| `ooeuf/` | 10 | Provenance O’oeuf, aucune attribution Po Poulet établie |
+| `po-poulet/` | 10 | Fichiers et manifeste requis pour vérifier chaque plat et son format. Quatre sans texte, six avec bannière ou logo selon le pack |
+| `gateaux-viennoise/` | 10 | Provenance Viennoise, aucune attribution Po Poulet établie |
+| `taco-mexicano/` | 8 | Provenance Taco Mexicano, aucune attribution Po Poulet établie |
+| `affiches/` | 8 | Affiches de marque, hors des 73 photos de plats |
+
+Reporter les identifiants et les motifs par produit dans [la table de correspondance](PHOTO_MAPPING_REVIEW.csv) dès que les fichiers et le manifeste permettent d’identifier la fiche. La table conserve les 198 fiches et les 96 associations vérifiées antérieurement.
+
+## Clover en lecture seule
+
+Les 19 entrées de [la liste à préparer](CLOVER_CREATE_19_REVIEW.csv) correspondent aux lignes 4 à 22 de [la liste initiale](CLOVER_ADD_ITEMS.csv). Les trois promotions téléphoniques restent hors de ce périmètre. Aucun nom exact des 19 n’apparaît dans les 178 articles de [l’instantané du 29 octobre 2026](../src/data/clover/inventory.snapshot.json), après normalisation des accents, de la casse et de la ponctuation. Les identifiants des huit sous-marins historiques sont déjà attribués aux fiches 7 pouces dans [la table du site](../src/config/clover-item-map.ts). Les groupes proches sont des pistes de vérification et leurs prix historiques ne prouvent pas le prix courant.
+
+| Fiche exacte du maître v3 | Prix d’affiche v3 | Preuve ou piste historique | Contrôle marchand restant |
+|---|---|---|---|
+| Sous-marin Pepperoni — 14" | 16,00 $ | Sous-marin Pepperoni — 7", catalogue 9,00 $, Clover `X2501K0GG3NEM` à 9,00 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Shawarma — 14" | 17,50 $ | Sous-marin Shawarma — 7", catalogue 9,50 $, Clover `DMXXWSMB26250` à 9,50 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Shish Taouk — 14" | 17,50 $ | Sous-marin Shish Taouk — 7", catalogue 9,50 $, Clover `8QY1VZ96HGJKR` à 9,50 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Steak — 14" | 16,75 $ | Sous-marin Steak — 7", catalogue 9,35 $, Clover `81JCAM9M1V9QJ` à 9,35 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Poulet — 14" | 16,75 $ | Sous-marin Poulet — 7", catalogue 9,35 $, Clover `0Z5KZ937VXPGW` à 9,35 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Gyros — 14" | 16,75 $ | Sous-marin Gyros — 7", catalogue 9,35 $, Clover `YVZKRHA5SZWCP` à 9,35 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Tacos — 14" | 16,75 $ | Sous-marin Tacos — 7", catalogue 9,35 $, Clover `9CJ0N85E1WPNY` à 9,35 $ | Vérifier un ID et un format 14 po distincts |
+| Sous-marin Végétarienne — 14" | 16,00 $ | Sous-marin Végétarienne — 7", catalogue 9,00 $, Clover `Z2T5680QW33EA` à 9,00 $ | Vérifier un ID et un format 14 po distincts |
+| Brochette de Poulet | 5,00 $ · Assiette 15,99 $, Duo (2) 21,99 $ | Trio nº 12 `H5QAG8XDM7KC0`, une offre de deux assiettes | Vérifier nature, identifiant, formats et prix actuels |
+| Brochette de Porc | 5,00 $ · Assiette 15,99 $, Duo (2) 21,99 $ | Trio nº 12 `H5QAG8XDM7KC0`, une offre de deux assiettes | Vérifier nature, identifiant, formats et prix actuels |
+| Gâteau entier — au choix | 58,95 $ | Groupe `4ACY1YPZQNT1G` (nom et chandelles), aucun gâteau entier identifié | Vérifier nature, identifiant, formats et prix actuels |
+| Cheesecake entier — au choix | 60,00 $ | Aucun cheesecake entier identifié | Vérifier nature, identifiant, formats et prix actuels |
+| Sauce extra | 1,50 $ | Groupe Extra condiments `5W6F9RB416EME`, tarifs par option | Vérifier nature, identifiant, formats et prix actuels |
+| Extra garniture — salades | 3,50 $ | Groupe Ajout de garnitures `VNF1ZRQDG9QZ2`, portée salade à vérifier | Vérifier nature, identifiant, formats et prix actuels |
+| Extra sauce — burgers | 1,00 $ | Groupe Extra condiment burger `607HW2TFGATE4`, sauce Michigan historique à 2,71 $ | Vérifier nature, identifiant, formats et prix actuels |
+| Extra pizza — Fromage | 3,99 $ · 10" 4,99 $, 12" 6,29 $, 14" 7,49 $ | Groupes `QF0JHS5TP5SFG`, `RWWSP51JWRWQ6`, `T4JG4ZCJ2SHME`, tailles et prix à confirmer | Vérifier nature, identifiant, formats et prix actuels |
+| Extra pizza — Garniture | 2,00 $ · 10" 3,00 $, 12" 4,00 $, 14" 5,00 $ | Groupes `ZJVCSQJ3C04R0`, `X3CPC1K6DZ7WJ`, `Q4ESA8JAFSN4C`, tailles et prix à confirmer | Vérifier nature, identifiant, formats et prix actuels |
+| Extra pizza — Viande | 3,99 $ · 10" 4,99 $, 12" 6,29 $, 14" 7,49 $ | Groupes `DJV7T22E00QVG`, `F2FXQZMXHZXET`, `YVBCF1J60G856`, tailles et prix à confirmer | Vérifier nature, identifiant, formats et prix actuels |
+| Substitution — petite poutine | 4,00 $ | COMBO `R7GHZXQY7WSFM` avec breuvage à 7,00 $ ; la substitution à 4,00 $ reste à établir | Vérifier nature, identifiant, formats et prix actuels |
+
+**Résultat LIVE : 0/19 certifiés.** Pour chaque fiche, obtenir un relevé actuel du marchand actif On2GO.CA, relever l’ID, le type article ou modificateur, les tailles, le prix et la disponibilité. Pour un modificateur, relever aussi le groupe et ses rattachements. Une connexion ou un export du marchand fourni par Matt est nécessaire pour ce contrôle. Cette passe n’a utilisé ni compte marchand ni transaction.
