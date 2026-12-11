@@ -1,5 +1,27 @@
 # Po Poulet — recette de mise en ligne
 
+## Re-vérification publique — 2026-12-11 14:30 EST (ChatGPT)
+
+**NON LIVE.** `https://popoulet.ca/` affiche encore « Notre nouveau site arrive bientôt » et renvoie le bouton de commande vers On2Go. Le nouveau site de la PR #2 n'est pas prouvé sur le domaine public; aucun SHA servi n'est connu.
+
+Le contrôle web n'a pas pu obtenir de réponse exploitable sur `/healthz` ni `/menu`. Une note antérieure date un HTTP 404 sur `/healthz`; le résultat courant est donc consigné comme non vérifié, et non comme un code HTTP nouvellement observé.
+
+### Candidat GitHub — ne pas confondre avec LIVE
+
+- PR #2 : OPEN / DRAFT, branche `taktak/site-v1`, tête `359e34c4c92359fc024d0868222b4d002ec329d7`, base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`.
+- Runs push `48801854563` et pull_request `48801857786` : SUCCESS. Le job a validé PostgreSQL 16 éphémère, migrations, tests, typecheck, build Nitro Node et smoke test local compilé.
+- Le seul workflow dans `.github/workflows/` est `verify-branch.yml`; aucun workflow GitHub de publication n'est versionné.
+- L'arbre actuel ne contient pas de `Dockerfile` à la racine. Le README documente Bun/Nitro; la CI utilise `NITRO_PRESET=node_server`. Le mode de build/configuration Coolify reste à établir sur la ressource exacte.
+
+### Piste DNS et limites
+
+La ligne active de Taktak dans `WORKLOG.md` indique une cible Coolify « localisée (DNS) », mais les notes ne fournissent aucun nom d'application Coolify, FQDN de preview, record A/AAAA, IP serveur, TTL ou correspondance de ressource. Cette mention ne permet pas à elle seule de prouver que `popoulet.ca` pointe vers le bon serveur, ni que Coolify route le hostname vers l'application Po Poulet. Ne pas utiliser les configurations héritées PPP.
+
+Aucune inspection authentifiée de Coolify ni de sa base n'est disponible via la connexion GitHub actuelle. Google Drive n'est pas connecté dans cette session; aucune lecture ni écriture Drive n'a été effectuée. Aucun secret, MFA, compte marchand, paiement, achat, test réel, fusion, déploiement ou envoi externe n'a été touché.
+
+**Gate restant :** le développeur de Matt doit confirmer la ressource Coolify exacte, sa correspondance DNS et la cible PostgreSQL/sauvegarde/rollback; il doit piloter le déploiement. Après cette opération autorisée, exécuter le test en lecture seule déjà défini ci-dessus et consigner le SHA servi. La CI verte, l'existence d'une PR ou la mise à jour des notes ne sont pas des preuves LIVE.
+
+
 ## Vérification de production — 2026-12-10 17:36 EST
 
 **Résultat : NON LIVE.** Une lecture publique de `https://popoulet.ca/` affiche encore « Notre nouveau site arrive bientôt » et renvoie le client vers On2Go. Aucun SHA de l'application Po Poulet servie n'est vérifié. Les routes `/healthz` et `/menu` n'ont pas renvoyé de preuve exploitable lors du contrôle de cette reprise; les notes précédentes consignent un HTTP 404 pour `/healthz`. Aucune preuve ne permet de déclarer l'application déployée.

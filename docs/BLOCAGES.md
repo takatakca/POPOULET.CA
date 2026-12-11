@@ -1,5 +1,16 @@
 # Blocages et décisions en attente — Po Poulet (popoulet.ca)
 
+## Mise à jour PP-07 — contrôle public du 2026-12-11 à 14:30 EST
+
+Le domaine principal sert encore une page d'attente « Notre nouveau site arrive bientôt » et un lien On2Go. Aucun SHA public n'est visible; les routes `/healthz` et `/menu` ne fournissent pas de réponse exploitable dans le contrôle web de cette date. La PR #2 est toujours OPEN / DRAFT. CI verte sur le candidat ne signifie pas déploiement.
+
+La ligne active du WORKLOG Taktak mentionne une cible Coolify « localisée (DNS) », mais sans record DNS, FQDN, IP, ID de ressource/application Coolify ni correspondance avec la base PostgreSQL. Le statut PP-07 reste donc **bloqué / non certifié** tant que le développeur responsable ne confirme pas précisément la cible. Aucune configuration PPP héritée ne sera utilisée.
+
+Vérification de l'arbre GitHub à la tête `359e34c` : seul workflow `verify-branch.yml`; aucun workflow de déploiement; aucun `Dockerfile` à la racine. La chaîne Bun/Nitro est testée en CI locale à runner, pas sur Coolify. Ne pas dire « Dockerfile prêt » comme fait actuel sans l'ajouter et le tester dans un changement distinct.
+
+Les runs `48801854563` (push) et `48801857786` (PR) sont SUCCESS sur la tête candidate. Aucun changement de main, aucune fusion ni publication. Prochaine action de déploiement : obtenir l'identifiant de ressource Coolify, la correspondance DNS et la preuve de PostgreSQL/sauvegarde/rollback du développeur de Matt; après son déploiement autorisé, vérifier le SHA exact via `/healthz` et le corroborer avec `/menu` et le catalogue mobile.
+
+
 ## Réconciliation des blocages — état au 2026-12-10 17:36 EST
 
 Cette section prévaut sur les lignes historiques plus anciennes ci-dessous lorsqu'elles indiquent encore qu'une décision ou un travail de code est en attente. Elle ne vaut **pas** preuve de production.

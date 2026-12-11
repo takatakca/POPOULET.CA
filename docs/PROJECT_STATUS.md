@@ -1,5 +1,21 @@
 # État du projet — 2026-12-06
 
+## Vérification du déploiement — 2026-12-11 14:30 EST
+
+| Élément | État courant | Preuve |
+|---|---|---|
+| Site public | **NON LIVE** | La racine affiche « Notre nouveau site arrive bientôt » et un lien On2Go; aucun SHA Po Poulet n'est visible. |
+| `/healthz` et `/menu` | non vérifiés | Le contrôle web ne parvient pas à obtenir de réponse exploitable; une note antérieure indique `/healthz` 404. |
+| PR #2 | ouverte / brouillon | Tête `359e34c4c92359fc024d0868222b4d002ec329d7`; base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. |
+| CI | verte sur le candidat | Runs push `48801854563` et PR `48801857786`; PostgreSQL 16 éphémère, migrations, typecheck, tests, build et smoke test local réussis. |
+| Déploiement GitHub | aucun workflow de déploiement versionné | Le seul workflow trouvé est `.github/workflows/verify-branch.yml`. |
+| Coolify / DNS | **non certifié** | Le WORKLOG mentionne une cible localisée via DNS, mais aucun record, IP, nom de ressource ou identifiant d'application n'est enregistré. |
+| Artefact de build | à confirmer dans Coolify | Aucun Dockerfile à la racine dans le tree actuel; README et CI documentent Bun/Nitro Node. Configuration Coolify exacte inconnue. |
+| Drive | non accessible dans cette session | Aucune connexion Google Drive exposée; aucune pièce Drive lue ou modifiée. |
+
+**Décision :** ne pas marquer le projet LIVE et ne pas fusionner/déployer. Continuer seulement après preuve de l'identité de la ressource Coolify par le développeur responsable, correspondance DNS vérifiée, DB/sauvegarde/rollback et déploiement autorisé. Le SHA de production devra être lu sur le domaine public par `/healthz`, puis corroboré sur le menu et le catalogue mobile.
+
+
 ## État de finalisation — vérifié le 2026-12-10 à 17:36 EST
 
 | Domaine | État | Preuve / réserve |

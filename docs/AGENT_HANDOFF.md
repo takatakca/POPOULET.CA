@@ -1,5 +1,24 @@
 # Passation agent — 2026-12-06 (Taktak)
 
+## Re-vérification du déploiement public — 2026-12-11 14:30 EST (ChatGPT)
+
+**Verdict : NON LIVE confirmé.** La page publique `https://popoulet.ca/` répond avec la marque « Po Poulet — Montréal », le message « Notre nouveau site arrive bientôt » et un lien de commande vers On2Go. Ce n'est pas le site candidat livré par la PR #2. Aucun SHA de production n'est affiché ni exposé par un endpoint vérifiable.
+
+Les ouvertures web en lecture seule de `/healthz` et `/menu` n'ont fourni aucune réponse exploitable le 11 décembre. La note du 10 décembre consignait déjà un `/healthz` HTTP 404. Ne pas convertir l'échec d'accès du navigateur web en un nouveau code HTTP supposé : l'état courant de ces deux routes est **non vérifié**. Aucun triplet `status=ok, service=popoulet, commit=<SHA exact>` n'est obtenu.
+
+**GitHub :** dépôt `takatakca/POPOULET.CA`, branche `taktak/site-v1`, PR #2 OPEN / DRAFT / non fusionnée, tête `359e34c4c92359fc024d0868222b4d002ec329d7`, base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. Les runs push `48801854563` et PR `48801857786` sont SUCCESS. Le job `verify` a passé Bun install, les quatre migrations sur PostgreSQL 16 éphémère, typecheck, tests, test durable-orders PostgreSQL, build, build Nitro Node et smoke test local (boucle locale 127.0.0.1:4173). Cela ne prouve aucun déploiement public, aucune DB de production ni aucune opération Clover. Le seul workflow présent dans `.github/workflows/` est `verify-branch.yml`; aucun workflow GitHub de déploiement n'est présent dans l'arbre actuel.
+
+**Cible Coolify / DNS :** la première ligne actuelle de `WORKLOG.md` (Taktak, 11 décembre) dit « cible Coolify localisée (DNS) ». Les notes accessibles ne consignent toutefois ni nom de ressource/app Coolify, ni FQDN de prévisualisation, ni type/valeur/TTL du record DNS, ni IP du serveur, ni correspondance entre serveur, ressource, domaine et base PostgreSQL. Cette mention est une piste à documenter, pas une preuve suffisante pour identifier sans ambiguïté la cible Po Poulet. Les cibles Coolify héritées PPP ne sont toujours pas réutilisables sans preuve. La connexion GitHub présente uniquement le dépôt et ses CI, pas une inspection de la ressource Coolify.
+
+**Préparation de déploiement :** le tree GitHub à la tête ci-dessus ne contient pas de `Dockerfile` à la racine; il ne contient qu'un workflow `verify-branch.yml`. Le README documente une exécution Bun/Nitro `node_server`; le chemin effectivement testé reste celui de la CI. La configuration/build exact(e) dans Coolify n'est donc pas prouvée. Les mentions historiques « Dockerfile prêt » ne doivent pas être prises pour une preuve d'artefact présent dans la branche courante.
+
+**Drive :** aucune connexion Google Drive n'est disponible dans cette session. Seules les notes GitHub ont pu être relues et mises à jour; aucune pièce Drive n'a été consultée ou modifiée. Ne pas tenter de connexion ou de récupération de données personnelles depuis le navigateur.
+
+**Sécurité / limites respectées :** aucun secret, MFA, compte marchand, paiement, commande réelle, donnée personnelle, déconnexion, reset, fusion, déploiement ou courriel touché. La PR et le domaine sont laissés intacts.
+
+**Preuves requises pour fermer PP-07 :** identifiant et nom exacts de la ressource Coolify Po Poulet; preuve DNS A/AAAA (nom, valeur, TTL) et correspondance avec l'IP du serveur de cette ressource; domaine configuré dans la ressource; build/deployment log horodaté et SHA du conteneur; DB PostgreSQL dédiée avec preuve de sauvegarde/restauration et retour arrière; puis seulement, une fois le déploiement autorisé et achevé par le responsable, lecture `/healthz` HTTP 200 sans redirection avec `status=ok`, `service=popoulet` et le SHA attendu, puis contrôle `/menu` et `/api/mobile/v1/catalog`.
+
+
 ## Audit de finalisation — 2026-12-10 17:36 EST (ChatGPT)
 
 **Verdict : NON LIVE / NON FINALISÉ.** Le dépôt exact est `takatakca/POPOULET.CA`. `main` ne contient que `README.md` et `COMPANY-INFORMATION.md`. Le site applicatif est sur `taktak/site-v1`, PR #2 ouverte et en brouillon. Au début de cette reprise, la tête de PR était `dbf0ce09ae05e5db94a2a5a793762b8d5f5e5bf2`; la prise en charge documentaire a été inscrite dans `WORKLOG.md` au commit `19533e482d31c7abd0068e39c99ebee3f083b756`. Les mises à jour documentaires de cette reprise sont un changement sans modification applicative.
