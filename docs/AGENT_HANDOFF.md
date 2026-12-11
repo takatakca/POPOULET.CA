@@ -232,3 +232,12 @@ Combo nº 5 : huit designs et leurs pages comparés. DAHMtouyPMA montre deux Pep
 ### Desserts entiers et contrôle marchand du 10 décembre
 
 Deux rendus Canva illustrent des variantes entières offertes au maître v3 : gâteau Oreo (DAGeHzj48VA p. 1) pour le gâteau entier et cheesecake pistache (DAGeH2voHW8 p. 1) pour le cheesecake entier. Chaque bannière nomme la saveur photographiée. Catalogue 134/198. Six autres réserves précisées au CSV. L’onglet Clover du marchand affiche le formulaire de connexion, les 19 entrées attendent leur certification LIVE. HTTPS /healthz renvoie 404 sur popoulet.ca. La cible Coolify, le manifeste et les originaux du 23 octobre restent à retrouver. Les résultats CI du commit sont consignés dans la PR nº 2 et sur Drive.
+
+
+## Vérification finale de la reprise — 2026-12-11 09:23 EST
+
+La branche a reçu une autre passe documentaire après l'audit du 10 décembre : tête actuelle observée `20b751364dd0ad29043689ff556a54a9dc4c9b94`, commit de prise en charge Claude/Taktak. Le compare avec `58b31d7eebed551480d8e8460ca18b2561837f7d` montre uniquement une nouvelle ligne de WORKLOG; aucun changement applicatif n'est introduit par ce commit. Les runs push `48724836116` et PR `48724844669` sur la tête `20b7513` sont SUCCESS. La PR #2 demeure OPEN / DRAFT / mergeable. La CI verte et la PR mergeable ne changent pas le verdict LIVE.
+
+Le commit `58b31d7` qui portait les notes de marque et de statut a aussi reçu ses runs push `48665147748` et PR `48665158161` en SUCCESS. Le WORKLOG de la tête montre une nouvelle passe de polissage en cours par Claude/Taktak; ne pas écraser son travail. Cette reprise ChatGPT est close comme bloquée par les gates de production, pas comme projet terminé.
+
+Tentative de création du brouillon Gmail avec le destinataire `takatak@muse.ai` et le sujet exact `TERMINÉ — POPOULET.CA` : le connecteur a exigé une autorisation et l'accès a été refusé. Aucun brouillon n'a été créé et aucun courriel n'a été envoyé. Ne pas réessayer sans nouvel accès/autorisation.
