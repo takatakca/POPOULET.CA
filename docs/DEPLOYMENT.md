@@ -8,8 +8,8 @@ Le contrôle web n'a pas pu obtenir de réponse exploitable sur `/healthz` ni `/
 
 ### Candidat GitHub — ne pas confondre avec LIVE
 
-- PR #2 : OPEN / DRAFT, branche `taktak/site-v1`, tête `359e34c4c92359fc024d0868222b4d002ec329d7`, base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`.
-- Runs push `48801854563` et pull_request `48801857786` : SUCCESS. Le job a validé PostgreSQL 16 éphémère, migrations, tests, typecheck, build Nitro Node et smoke test local compilé.
+- PR #2 : OPEN / DRAFT, branche `taktak/site-v1`, HEAD courant `7c7f4f47adf5b831963e7a42ffa74773f96cf331` (commit documentaire seulement), base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. Le SHA du code applicatif examiné avant cette mise à jour est `359e34c4c92359fc024d0868222b4d002ec329d7`.
+- Runs push `48801854563` et pull_request `48801857786` sur le SHA de code `359e34c` : SUCCESS. Les runs documentaires push `48859554848` et PR `48859564572` sur `7c7f4f4` étaient encore en cours au dernier relevé. Le job a validé PostgreSQL 16 éphémère, migrations, tests, typecheck, build Nitro Node et smoke test local compilé.
 - Le seul workflow dans `.github/workflows/` est `verify-branch.yml`; aucun workflow GitHub de publication n'est versionné.
 - L'arbre actuel ne contient pas de `Dockerfile` à la racine. Le README documente Bun/Nitro; la CI utilise `NITRO_PRESET=node_server`. Le mode de build/configuration Coolify reste à établir sur la ressource exacte.
 

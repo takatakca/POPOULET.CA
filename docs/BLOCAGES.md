@@ -8,7 +8,7 @@ La ligne active du WORKLOG Taktak mentionne une cible Coolify « localisée (DNS
 
 Vérification de l'arbre GitHub à la tête `359e34c` : seul workflow `verify-branch.yml`; aucun workflow de déploiement; aucun `Dockerfile` à la racine. La chaîne Bun/Nitro est testée en CI locale à runner, pas sur Coolify. Ne pas dire « Dockerfile prêt » comme fait actuel sans l'ajouter et le tester dans un changement distinct.
 
-Les runs `48801854563` (push) et `48801857786` (PR) sont SUCCESS sur la tête candidate. Aucun changement de main, aucune fusion ni publication. Prochaine action de déploiement : obtenir l'identifiant de ressource Coolify, la correspondance DNS et la preuve de PostgreSQL/sauvegarde/rollback du développeur de Matt; après son déploiement autorisé, vérifier le SHA exact via `/healthz` et le corroborer avec `/menu` et le catalogue mobile.
+Les runs `48801854563` (push) et `48801857786` (PR) sont SUCCESS sur le SHA de code candidat `359e34c`. Le HEAD PR/branche ultérieur `7c7f4f4` est documentaire seulement; ses runs `48859554848` et `48859564572` étaient en cours au dernier contrôle. Aucun changement de main, aucune fusion ni publication. Prochaine action de déploiement : obtenir l'identifiant de ressource Coolify, la correspondance DNS et la preuve de PostgreSQL/sauvegarde/rollback du développeur de Matt; après son déploiement autorisé, vérifier le SHA exact via `/healthz` et le corroborer avec `/menu` et le catalogue mobile.
 
 
 ## Réconciliation des blocages — état au 2026-12-10 17:36 EST

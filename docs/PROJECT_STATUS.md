@@ -6,8 +6,8 @@
 |---|---|---|
 | Site public | **NON LIVE** | La racine affiche « Notre nouveau site arrive bientôt » et un lien On2Go; aucun SHA Po Poulet n'est visible. |
 | `/healthz` et `/menu` | non vérifiés | Le contrôle web ne parvient pas à obtenir de réponse exploitable; une note antérieure indique `/healthz` 404. |
-| PR #2 | ouverte / brouillon | Tête `359e34c4c92359fc024d0868222b4d002ec329d7`; base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. |
-| CI | verte sur le candidat | Runs push `48801854563` et PR `48801857786`; PostgreSQL 16 éphémère, migrations, typecheck, tests, build et smoke test local réussis. |
+| PR #2 | ouverte / brouillon | HEAD courant `7c7f4f47adf5b831963e7a42ffa74773f96cf331` (documentation seulement); SHA de code applicatif candidat `359e34c4c92359fc024d0868222b4d002ec329d7`; base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. |
+| CI | candidate verte; documentation en cours de validation | Runs push `48801854563` et PR `48801857786` sur le code `359e34c` : SUCCESS. Runs `48859554848` et `48859564572` sur le commit documentaire `7c7f4f4` encore en cours au dernier relevé. |
 | Déploiement GitHub | aucun workflow de déploiement versionné | Le seul workflow trouvé est `.github/workflows/verify-branch.yml`. |
 | Coolify / DNS | **non certifié** | Le WORKLOG mentionne une cible localisée via DNS, mais aucun record, IP, nom de ressource ou identifiant d'application n'est enregistré. |
 | Artefact de build | à confirmer dans Coolify | Aucun Dockerfile à la racine dans le tree actuel; README et CI documentent Bun/Nitro Node. Configuration Coolify exacte inconnue. |
