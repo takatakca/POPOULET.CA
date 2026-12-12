@@ -6,7 +6,10 @@
    seulement, « ordre du propriétaire », 2026-12-06). Le LIVE montre les deux de façon incohérente.
 3. **BMBD (autre dépôt) — résidus visibles sur popoulet.ca :** « APPELER BMBD », itinéraire « Bin Molle & Bin Dure,
    6280 », titre `/locations` BMBD, logo Po Poulet absent, bulle d'aide et fenêtre d'inscription absentes, titres
-   anglais sur pages FR. Correctifs à faire dans `takatakca/BMBD.CA`, puis redéploiement (jeton Coolify, Matt).
+   anglais sur pages FR. **Patch prêt et testé** : `docs/bmbd-patches/2026-12-12-alias-brand-residue.patch`
+   (4 premiers défauts). À appliquer dans `takatakca/BMBD.CA` par son agent/développeur, puis redéploiement
+   (jeton Coolify, Matt). Restent côté BMBD : logo Po Poulet, bulle d'aide, fenêtre d'inscription hors BMBD,
+   titres EN sur pages FR, et le point de préparation unique NDG (décision Matt).
 4. Inchangé : Clover MFA (Matt), Google Business/Apple Maps (sessions Matt), portails livraison, photos/allergènes
    (cuisine). PP-02, PP-09, PP-10, PP-17 : décision Matt. **PP-11 : résolu** (voir BLOCAGES).
 

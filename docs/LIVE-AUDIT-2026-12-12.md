@@ -46,6 +46,12 @@ Contrôle navigateur Chrome sans session, 1366 px et 390 px, `fr-CA` :
 7. Titres anglais sur pages françaises : `/menu` « Full menu | Po Poulet Montréal », `/order`
    « Order online | Po Poulet — Pickup & Delivery ».
 
+**Correctif préparé (2026-12-12 05:30 HNE)** : `docs/bmbd-patches/2026-12-12-alias-brand-residue.patch`
+corrige les points 1, 2 et 3 ci-dessus et retire la bande d'avis Google de BMBD affichée sous Po Poulet
+(lien vers les avis de BMBD). Testé sur une copie de BMBD (343 tests, build, rendu `Host: popoulet.ca`).
+Non poussé : pas d'accès en écriture à BMBD.CA. Le point 4 dépend d'une décision : la commande en ligne de
+BMBD n'a qu'un point de préparation (NDG), d'où « PO POULET NDG » dans le sélecteur.
+
 Conforme : sélecteur FR/EN/ES visible ; `/privacy.html` 200 avec le responsable Loi 25 Pierre Lévesque ;
 téléphone (450) 999-4999 ; horaires 11 h–23 h ; aucun lien DoorDash 27982486 ; Hochelaga absent.
 

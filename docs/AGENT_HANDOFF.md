@@ -22,6 +22,11 @@ propriétaire » ; le LIVE affiche les deux de façon incohérente) ; (3) jeton 
 « APPELER BMBD », itinéraire « Bin Molle & Bin Dure, 6280 », titre `/locations` BMBD, pas de logo Po Poulet,
 pas de bulle d'aide ni de fenêtre d'inscription, titres anglais sur pages FR.
 
+**Ajout 05:30 HNE.** Correctif BMBD préparé et testé (pas d'accès en écriture à BMBD.CA, refusé) :
+`docs/bmbd-patches/2026-12-12-alias-brand-residue.patch` + `docs/bmbd-patches/README.md` — enlève « APPELER BMBD »,
+l'itinéraire « Bin Molle & Bin Dure », la bande d'avis Google BMBD et le titre `/locations` BMBD sur popoulet.ca.
+Nouveau point Matt : la commande en ligne BMBD n'a qu'un point de préparation (NDG) ; « PO POULET NDG » en découle.
+
 Aucune fusion, aucun déploiement, aucun paiement, aucune signature, aucun changement de compte, aucun courriel.
 — Taktak (Claude), 2026-12-12 04:40 HNE
 
