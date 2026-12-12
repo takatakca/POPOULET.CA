@@ -1,3 +1,19 @@
+## État vérifié — 2026-12-12 04:40 HNE (Taktak / Claude)
+
+| Élément | État | Preuve |
+|---|---|---|
+| popoulet.ca | **EN LIGNE, servi par l'app BMBD** | `/healthz` 200 `service=bmbd`, commit `2d547be0` (PR nº 46 de BMBD.CA), apex et www |
+| Provenance | Décision Matt 2026-12-11 01:31 (domaines resto → clone BMBD/on2go) | `BMBD.CA/docs/ON2GO-SOUS-DOMAINES-2026-12-11.md` |
+| PR nº 2 (cette branche) | Prête, non servie, DRAFT | Code `d966362` + `f26a67f`; Dockerfile vérifié en conteneur |
+| Logo sur chaque page | 17 Ko (WebP 256 px) au lieu de 2,5 Mo | `src/config/business-seo.test.ts` |
+| JSON-LD | Horaires 11 h–23 h ×7, logo, image, menu | idem |
+| PP-11 | Résolu par les données | 17e dessert = Cheesecake CHOCOLAT CHIPS, indisponible puis retiré de Clover |
+| Défauts LIVE Po Poulet (côté BMBD) | 7 relevés | `docs/LIVE-AUDIT-2026-12-12.md` § 2 |
+
+— Taktak (Claude), 2026-12-12 04:40 HNE
+
+---
+
 ## État vérifié — 2026-12-11 23:40 EST (ChatGPT)
 
 | Élément | État vérifié | Preuve / réserve |

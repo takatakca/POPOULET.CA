@@ -1,3 +1,32 @@
+## Reprise exacte — 2026-12-12 04:40 HNE (Taktak / Claude, écran 3)
+
+**Production prouvée.** `https://popoulet.ca/healthz` et `https://www.popoulet.ca/healthz` → HTTP 200
+`{"status":"ok","service":"bmbd","commit":"2d547be0f50e200a4da926d0d208ee5696ef772a"}` (relevé 09:19:43 UTC).
+popoulet.ca est donc EN LIGNE mais servi par l'application **BMBD** (`takatakca/BMBD.CA`, PR nº 46 de BMBD),
+marque `popoulet`, selon la décision de Matt du 2026-12-11 01:31 HNE (domaines resto servis par le clone
+pppmtl/BMBD, alias `popoulet.on2go.ca`). DNS : popoulet.ca, www, coolify.takatak.ca et pppmtl.com → A
+`209.145.49.63`. App Coolify nommée par les notes BMBD : `td7hwku7bjyfq5gb82fotapc`. Les « 193 articles »
+publics viennent du menu partagé BMBD. Détail et preuves : `docs/LIVE-AUDIT-2026-12-12.md`.
+
+**Cette branche (PR nº 2, DRAFT, non servie).** Code `d966362` (logo 17 Ko au lieu de 2,5 Mo, carte de
+partage, horaires JSON-LD, titres FR d'abord, test) et `f26a67f` (`Dockerfile` vérifié localement :
+conteneur healthy, `/healthz` 200 avec SHA exact, routes principales 200). Typecheck propre, 307 tests
+réussis / 14 ignorés en local. CI GitHub : voir WORKLOG.
+
+**PP-11 résolu par les données Clover du dépôt** (voir BLOCAGES).
+
+**Ce qui demande Matt :** (1) quel build sert popoulet.ca (BMBD aujourd'hui, PR nº 2 prête) ; (2) Po Poulet
+NDG affiché ou non (ce dépôt : deux adresses ; config BMBD : Saint-Léonard seulement « par ordre du
+propriétaire » ; le LIVE affiche les deux de façon incohérente) ; (3) jeton Coolify BMBD pour redéployer ;
+(4) Clover MFA, Google/Apple, portails livraison. Défauts Po Poulet visibles en LIVE (côté BMBD) : bouton
+« APPELER BMBD », itinéraire « Bin Molle & Bin Dure, 6280 », titre `/locations` BMBD, pas de logo Po Poulet,
+pas de bulle d'aide ni de fenêtre d'inscription, titres anglais sur pages FR.
+
+Aucune fusion, aucun déploiement, aucun paiement, aucune signature, aucun changement de compte, aucun courriel.
+— Taktak (Claude), 2026-12-12 04:40 HNE
+
+---
+
 ## Reprise exacte — vérification du 2026-12-11 23:40 EST (ChatGPT)
 
 **État GitHub certain.** Dépôt `takatakca/POPOULET.CA`, branche `taktak/site-v1`, PR #2 ouverte / DRAFT / non fusionnée. HEAD = `e4944579f73c4020fcefb7adff02867e6ad89fcb`; base = `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. CI liée à ce HEAD : push [48859874299](https://github.com/takatakca/POPOULET.CA/actions/runs/48859874299) et pull_request [48859885017](https://github.com/takatakca/POPOULET.CA/actions/runs/48859885017), tous deux COMPLETED / SUCCESS. Leur seul job verify et toutes ses étapes passent : installation Bun, PostgreSQL 16 et migrations, typecheck, tests, tests PostgreSQL des commandes durables, build, build Node/Nitro et smoke test local compilé. Ceci prouve le build/test CI uniquement, pas le déploiement.

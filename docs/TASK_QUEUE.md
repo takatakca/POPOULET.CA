@@ -1,3 +1,19 @@
+## File à jour — 2026-12-12 04:40 HNE (Taktak / Claude)
+
+1. **Matt — choix du build servi sur popoulet.ca.** Aujourd'hui : app BMBD (`2d547be0`). Cette PR nº 2 est prête
+   (Dockerfile vérifié). Ne rien basculer sans Matt.
+2. **Matt — Po Poulet NDG affiché ou non.** Conflit entre ce dépôt (deux adresses) et la config BMBD (Saint-Léonard
+   seulement, « ordre du propriétaire », 2026-12-06). Le LIVE montre les deux de façon incohérente.
+3. **BMBD (autre dépôt) — résidus visibles sur popoulet.ca :** « APPELER BMBD », itinéraire « Bin Molle & Bin Dure,
+   6280 », titre `/locations` BMBD, logo Po Poulet absent, bulle d'aide et fenêtre d'inscription absentes, titres
+   anglais sur pages FR. Correctifs à faire dans `takatakca/BMBD.CA`, puis redéploiement (jeton Coolify, Matt).
+4. Inchangé : Clover MFA (Matt), Google Business/Apple Maps (sessions Matt), portails livraison, photos/allergènes
+   (cuisine). PP-02, PP-09, PP-10, PP-17 : décision Matt. **PP-11 : résolu** (voir BLOCAGES).
+
+— Taktak (Claude), 2026-12-12 04:40 HNE
+
+---
+
 ## Reprise priorisée — 2026-12-11 23:40 EST (état exact, sans doublons)
 
 1. **Développeur/opérateur — identité de production (bloquant LIVE).** Le domaine sert maintenant une vitrine Po Poulet, mais son SHA n'est pas connu. Fournir l'ID exact de l'application Coolify qui dessert popoulet.ca, FQDN/record DNS/IP associés, base PostgreSQL, sauvegarde et rollback. Le WORKLOG dit « cible localisée DNS », mais les valeurs vérifiables manquent. Ne pas utiliser une cible PPP héritée et ne pas fusionner/déployer depuis cette session.

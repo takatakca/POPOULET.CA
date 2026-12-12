@@ -1,3 +1,24 @@
+## PP-07 — preuve de la cible — 2026-12-12 04:19 HNE (Taktak / Claude)
+
+Relevé `Sat Dec 12 09:19:43 UTC 2026` :
+- DNS A : `popoulet.ca` = `www.popoulet.ca` = `coolify.takatak.ca` = `pppmtl.com` = `209.145.49.63`.
+- `GET https://popoulet.ca/healthz` et `https://www.popoulet.ca/healthz` → 200
+  `{"status":"ok","service":"bmbd","commit":"2d547be0f50e200a4da926d0d208ee5696ef772a"}`.
+- Donc l'app qui répond pour popoulet.ca sur ce Coolify est l'app **BMBD** (`takatakca/BMBD.CA`, commit de
+  sa PR nº 46). Ses notes nomment l'app Coolify `td7hwku7bjyfq5gb82fotapc` et la décision de Matt du
+  2026-12-11 01:31 HNE (domaines resto servis par le clone BMBD/on2go).
+
+Pour servir CETTE branche à la place (décision de Matt seulement) : nouvelle ressource Coolify depuis
+`takatakca/POPOULET.CA`, build pack **Dockerfile** (fichier racine, commit `f26a67f`), port 3000, variables
+d'exécution de `.env.example` (DATABASE_URL PostgreSQL Coolify, clés Clover LIVE, SMTP), puis retirer
+`popoulet.ca`/`www` du FQDN de l'app BMBD et les ajouter à la nouvelle. Recette : `/healthz` doit répondre
+`service":"popoulet"` et le SHA exact. Vérifié localement le 2026-12-12 : image construite, conteneur
+healthy, `/healthz` 200 avec SHA, `/`, `/menu`, `/order`, `/locations`, `/sitemap.xml`,
+`/api/mobile/v1/catalog` en 200.
+— Taktak (Claude)
+
+---
+
 ## Contrôle de reprise — 2026-12-11 23:40 EST
 
 **La vitrine publique a changé; la publication du candidat reste non certifiée.** La racine `https://popoulet.ca/` sert une vraie page Po Poulet avec menu/catégories, choix cueillette/livraison, deux emplacements et 193 articles annoncés. Le statut « page d'attente » des notes de 14:30 EST n'est plus le constat public courant. Cette page seule ne donne cependant aucun SHA de build.
