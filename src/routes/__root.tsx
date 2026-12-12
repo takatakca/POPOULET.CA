@@ -23,6 +23,7 @@ import { BrandProvider } from "../context/brand";
 import { currentBrand, currentBrandId, currentIsPreview } from "../lib/brand/current";
 import { brandMarkDataUrl } from "../components/brand/brand-mark";
 import { brandSeo } from "../lib/brand/facts";
+import { canonicalUrl } from "../config/site";
 import type { Brand, BrandId } from "../config/brands";
 
 function NotFoundComponent() {
@@ -151,14 +152,22 @@ function pppHead() {
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Po Poulet | Fried Chicken in NDG & Saint-Léonard" },
+      { title: "Po Poulet | Poulet frit · Fried Chicken — NDG & Saint-Léonard" },
       {
         name: "description",
         content:
-          "Order Po Poulet for pickup: fried chicken, wings, nuggets, burgers and the full menu, in Notre-Dame-de-Grâce and Saint-Léonard. Open every day 11 a.m. to 11 p.m. Gift cards and Po Poulet Rewards.",
+          "Poulet frit, ailes, croquettes, burgers et menu complet à Notre-Dame-de-Grâce et Saint-Léonard — fried chicken, wings and burgers. Tous les jours, 11 h à 23 h.",
       },
       { name: "author", content: "Po Poulet" },
-      { property: "og:title", content: "Po Poulet | Fried Chicken in NDG & Saint-Léonard" },
+      { property: "og:site_name", content: "Po Poulet" },
+      { property: "og:locale", content: "fr_CA" },
+      { property: "og:locale:alternate", content: "en_CA" },
+      // Default share card for every page that does not set its own picture.
+      { property: "og:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
+      { property: "og:title", content: "Po Poulet | Poulet frit · NDG · Saint-Léonard" },
       {
         property: "og:description",
         content:

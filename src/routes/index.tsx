@@ -66,20 +66,28 @@ export const Route = createFileRoute("/")({
 function pppHomeHead() {
   return {
     meta: [
-      { title: "Po Poulet | Fried Chicken in NDG & Saint-Léonard" },
+      // French first (Québec), English kept for the anglophone NDG clientele.
+      { title: "Po Poulet | Poulet frit · Fried Chicken — NDG & Saint-Léonard" },
       {
         name: "description",
         content:
-          "Order from Po Poulet: fried chicken, wings, nuggets, burgers and the full menu. 6280 Av. Somerled (NDG) and 5839 Jean-Talon E (Saint-Léonard). Open every day 11 a.m. to 11 p.m.",
+          "Poulet frit, ailes, croquettes, burgers et menu complet — fried chicken, wings and burgers. 6280 av. Somerled (NDG) et 5839 Jean-Talon E (Saint-Léonard). Tous les jours, 11 h à 23 h.",
       },
       { property: "og:title", content: "Po Poulet | Poulet frit · NDG · Saint-Léonard" },
       {
         property: "og:description",
         content:
-          "Voice and text food search, combos and Po Poulet Rewards — NDG and Saint-Léonard.",
+          "Poulet frit, ailes, trios et menu complet à emporter — NDG et Saint-Léonard, tous les jours de 11 h à 23 h.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "fr_CA" },
+      { property: "og:locale:alternate", content: "en_CA" },
+      { property: "og:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Po Poulet" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
       { property: "og:url", content: canonicalUrl("/") },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/") }],

@@ -135,13 +135,42 @@ export const pppBusiness = {
 /** Confirmed Po Poulet profiles only. */
 export const businessSameAs = [pppBusiness.website, ...currentBrandSameAs];
 
+const SCHEMA_DAY: Record<DayKey, string> = {
+  monday: "Monday",
+  tuesday: "Tuesday",
+  wednesday: "Wednesday",
+  thursday: "Thursday",
+  friday: "Friday",
+  saturday: "Saturday",
+  sunday: "Sunday",
+};
+
+/** schema.org opening hours from the confirmed weekly schedule only (none when hours are unconfirmed). */
+export function openingHoursJsonLd(hours: HoursConfig = pppBusiness.hours) {
+  if (!hours.weekly) return undefined;
+  const specs = (Object.keys(SCHEMA_DAY) as DayKey[]).flatMap((day) =>
+    (hours.weekly?.[day] ?? []).map((slot) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: `https://schema.org/${SCHEMA_DAY[day]}`,
+      opens: slot.opens,
+      closes: slot.closes,
+    })),
+  );
+  return specs.length ? specs : undefined;
+}
+
 /** Restaurant / LocalBusiness JSON-LD built only from confirmed fields. */
 export function businessJsonLd() {
+  const site = pppBusiness.website.replace(/\/$/, "");
   return {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     name: pppBusiness.displayName,
     url: pppBusiness.website,
+    logo: `${site}/brand/po-poulet-logo-256.png`,
+    image: `${site}/brand/po-poulet-og-1200x630.jpg`,
+    hasMenu: `${site}/menu`,
+    openingHoursSpecification: openingHoursJsonLd(),
     telephone: pppBusiness.phone.e164,
     priceRange: pppBusiness.googleProfile.priceRange ?? undefined,
     servesCuisine: ["Fried Chicken", "Chicken Wings", "Chicken Burgers"],

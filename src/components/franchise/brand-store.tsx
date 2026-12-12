@@ -49,7 +49,9 @@ export function BrandMark({ brand, className = "" }: { brand: Brand; className?:
   if (brand.id === "popoulet") {
     return (
       <img
-        src="/brand/po-poulet-logo.png"
+        src="/brand/po-poulet-logo-256.webp"
+        width={256}
+        height={256}
         alt="Po Poulet"
         className={`bg-black object-contain p-1 ${className}`}
         loading="lazy"
