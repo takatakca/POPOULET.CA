@@ -1,0 +1,20 @@
+site_id,nom_marchand,categorie,id_clover,prix_base_cents,disponible_inventaire,groupes_rattaches,id_7_po,prix_7_po_cents,variantes_v3_non_attestees,id_visible_vitrine
+sous-marin-pepperoni-14,"Sous-marin Pepperoni — 14""",Sous-Marins,MA94T8HJVCM40,1600,true,0,X2501K0GG3NEM,900,,non
+sous-marin-shawarma-14,"Sous-marin Shawarma — 14""",Sous-Marins,CH90NGA9NDR7W,1750,true,0,DMXXWSMB26250,950,,non
+sous-marin-shish-taouk-14,"Sous-marin Shish Taouk — 14""",Sous-Marins,1K48X4WH0KPB0,1750,true,0,8QY1VZ96HGJKR,950,,non
+sous-marin-steak-14,"Sous-marin Steak — 14""",Sous-Marins,QFCRG1Q716GVR,1675,true,0,81JCAM9M1V9QJ,935,,non
+sous-marin-poulet-14,"Sous-marin Poulet — 14""",Sous-Marins,55JQW3ETTZRHW,1675,true,0,0Z5KZ937VXPGW,935,,non
+sous-marin-gyros-14,"Sous-marin Gyros — 14""",Sous-Marins,XATXFN638RDTT,1675,true,0,YVZKRHA5SZWCP,935,,non
+sous-marin-tacos-14,"Sous-marin Tacos — 14""",Sous-Marins,F2P3J8SMZ6B2A,1675,true,0,9CJ0N85E1WPNY,935,,non
+sous-marin-vegetarienne-14,"Sous-marin Végétarienne — 14""",Sous-Marins,BXFGTD1EFK3XC,1600,true,0,Z2T5680QW33EA,900,,non
+brochette-de-poulet,Brochette de Poulet,Pita / Wrap / Assiette,A2NDPMHHJ1HXG,500,true,0,,,Assiette=15.99; Duo (2)=21.99,non
+brochette-de-porc,Brochette de Porc,Pita / Wrap / Assiette,KWV4YK19EB2SP,500,true,0,,,Assiette=15.99; Duo (2)=21.99,non
+gateau-entier-au-choix,Gâteau entier — au choix,Desserts,S0FPE1V152D96,5895,true,0,,,,non
+cheesecake-entier-au-choix,Cheesecake entier — au choix,Desserts,2AGCM8TRCJ4H2,6000,true,0,,,,non
+sauce-extra,Sauce extra,EXTRA,035CF7FXSVT8M,150,true,0,,,,non
+extra-garniture-salades,Extra garniture — salades,EXTRA,NCE8SSAC7AZPM,350,true,0,,,,non
+extra-sauce-burgers,Extra sauce — burgers,EXTRA,417DVN1P6BRQ0,100,true,0,,,,non
+extra-pizza-fromage,Extra pizza — Fromage,EXTRA,QSDKK3V7G0QVM,399,true,0,,,"10""=4.99; 12""=6.29; 14""=7.49",non
+extra-pizza-garniture,Extra pizza — Garniture,EXTRA,HPQVSR4FMTAYT,200,true,0,,,"10""=3.0; 12""=4.0; 14""=5.0",non
+extra-pizza-viande,Extra pizza — Viande,EXTRA,RFM3JDQDXNE56,399,true,0,,,"10""=4.99; 12""=6.29; 14""=7.49",non
+substitution-petite-poutine,Substitution — petite poutine,EXTRA,0R7QXJAEN3YBE,400,true,0,,,,non

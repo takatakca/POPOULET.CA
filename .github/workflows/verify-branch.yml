@@ -1,0 +1,142 @@
+name: Verify draft branch
+on:
+  push:
+    branches: [taktak/site-v1]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: popoulet_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d popoulet_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      PPP_TEST_DATABASE_URL: postgres://ppp_app:ppp_ci_password@127.0.0.1:5432/popoulet_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: bun install --frozen-lockfile
+      - name: Wait for PostgreSQL
+        run: |
+          for attempt in {1..30}; do
+            pg_isready -h 127.0.0.1 -U postgres -d popoulet_test && break
+            sleep 2
+          done
+      - name: Apply PostgreSQL migrations and provision least-privilege role
+        env:
+          PGPASSWORD: postgres
+        run: |
+          set -euo pipefail
+          psql "postgres://postgres:postgres@127.0.0.1:5432/popoulet_test" -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE ROLE ppp_app LOGIN PASSWORD 'ppp_ci_password' NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT NOREPLICATION NOBYPASSRLS;
+          SQL
+          for migration in db/migrations/0001_ppp_orders.sql db/migrations/0002_ppp_atomic_payments.sql db/migrations/0003_ppp_fulfillment_leases.sql db/migrations/0004_ppp_integration_tokens.sql; do
+            psql "postgres://postgres:postgres@127.0.0.1:5432/popoulet_test" -v ON_ERROR_STOP=1 -f "$migration"
+          done
+          psql "postgres://postgres:postgres@127.0.0.1:5432/popoulet_test" -v ON_ERROR_STOP=1 <<'SQL'
+          GRANT USAGE ON SCHEMA ppp TO ppp_app;
+          GRANT SELECT, INSERT, UPDATE ON ALL TABLES IN SCHEMA ppp TO ppp_app;
+          GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA ppp TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.create_order_once(text,text,text,text,jsonb,text) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.record_verified_clover_payment(text,text,text,text,text) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.claim_due_fulfillment(integer,integer) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.finish_fulfillment(bigint,uuid,boolean,boolean,text,boolean) TO ppp_app;
+          GRANT EXECUTE ON FUNCTION ppp.quarantine_expired_prints() TO ppp_app;
+          SQL
+      - run: bun run typecheck
+      - run: bun run test
+      - name: Run durable-order integration tests against PostgreSQL
+        run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts
+      - run: bun run build
+      - name: Build Node server for isolated smoke test
+        run: bun run build
+        env:
+          NITRO_PRESET: node_server
+      - name: Smoke test compiled Po Poulet server
+        run: |
+          set -euo pipefail
+          server_log="$(mktemp)"
+          NITRO_HOST=127.0.0.1 NITRO_PORT=4173 node .output/server/index.mjs >"$server_log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true; cat "$server_log"' EXIT
+
+          node --input-type=module <<'JS'
+          import assert from "node:assert/strict";
+          import { readFileSync } from "node:fs";
+          import { setTimeout as delay } from "node:timers/promises";
+
+          const origin = "http://127.0.0.1:4173";
+          const get = (path) => fetch(new URL(path, origin), { signal: AbortSignal.timeout(3000) });
+
+          let health;
+          for (let attempt = 0; attempt < 25; attempt++) {
+            health = await get("/healthz").catch(() => null);
+            if (health?.ok) break;
+            await delay(500);
+          }
+          assert.equal(health?.status, 200, "Compiled Nitro process must serve /healthz");
+          assert.deepEqual(await health.json(), {
+            status: "ok",
+            service: "popoulet",
+            commit: process.env.GITHUB_SHA,
+          });
+
+          const menu = await get("/menu");
+          assert.equal(menu.status, 200);
+          assert.match(await menu.text(), /Po Poulet/i);
+
+          for (const path of ["/support", "/faq"]) {
+            const page = await get(path);
+            assert.equal(page.status, 200, path);
+            const markup = await page.text();
+            assert.doesNotMatch(markup, /This page didn.t load/i, path);
+            assert.match(markup, /DoorDash/i, path);
+          }
+
+          const response = await get("/api/mobile/v1/catalog");
+          assert.equal(response.status, 200);
+          const catalog = await response.json();
+          assert.equal(catalog.brands[0]?.id, "popoulet");
+          assert.equal(catalog.checkout.card, false);
+
+          const sourceItems = JSON.parse(readFileSync("data/menu.json", "utf8")).items;
+          const approved = new Map(sourceItems.map(({ id, image }) => [id, image ? origin + image : ""]));
+          for (const item of catalog.items) {
+            assert.equal(item.image, approved.get(item.id), item.id);
+            assert.equal(item.thumb, item.image.replace(/-1200\.webp$/, "-400.webp"), item.id);
+          }
+          for (const [offerId, itemId] of [
+            ["off-3mcx", "3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
+            ["off-4mcx", "4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
+            ["off-poutine", "poutine-classique"],
+          ]) {
+            const offer = catalog.offers.find((entry) => entry.id === offerId);
+            assert.equal(offer?.image, approved.get(itemId), offerId);
+            const item = catalog.items.find((entry) => entry.id === itemId);
+            if (item) assert.equal(offer.price, item.price, offerId);
+          }
+
+          const branded = catalog.items.find((item) => item.image?.startsWith(origin + "/menu/popoulet/"));
+          assert.ok(branded, "The mobile catalog must expose an approved local image");
+          const image = await get(branded.image);
+          assert.equal(image.status, 200);
+          assert.match(image.headers.get("content-type") ?? "", /^image\/webp\b/i);
+          await image.arrayBuffer();
+          console.log("Verified compiled SHA, web menu, mobile catalog, disabled card checkout and WebP delivery.");
+          JS

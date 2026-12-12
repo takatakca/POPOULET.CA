@@ -1,0 +1,14 @@
+site_id,id_article_marchand,variante,maitre_affiche_cents,maitre_plateforme_cents,groupes_rattaches_article,prix_variante_marchand_atteste_cents,autre_article_consulte,autre_groupe_consulte,nature_du_montant_autre,montant_autre_cents
+brochette-de-poulet,A2NDPMHHJ1HXG,Assiette,1599,1919,0,,H5QAG8XDM7KC0,55YCF2CM617TY,option du Trio nº 12,0
+brochette-de-poulet,A2NDPMHHJ1HXG,Duo (2),2199,2639,0,,H5QAG8XDM7KC0,55YCF2CM617TY,option du Trio nº 12,313
+brochette-de-porc,KWV4YK19EB2SP,Assiette,1599,1919,0,,H5QAG8XDM7KC0,55YCF2CM617TY,option du Trio nº 12,0
+brochette-de-porc,KWV4YK19EB2SP,Duo (2),2199,2639,0,,H5QAG8XDM7KC0,55YCF2CM617TY,option du Trio nº 12,313
+extra-pizza-fromage,QSDKK3V7G0QVM,"10""",499,599,0,,4S0M1DB4NDS30,7ZKZ5KR2E1NW8,supplément sur la première des deux pizzas,416
+extra-pizza-fromage,QSDKK3V7G0QVM,"12""",629,755,0,,EMNACV94ZBWBM,NEXVEXM8WD8N6,supplément sur la première des deux pizzas,524
+extra-pizza-fromage,QSDKK3V7G0QVM,"14""",749,899,0,,WYEF3AJ5BY34P,3BCN890KVKHY0,supplément sur la première des deux pizzas,624
+extra-pizza-garniture,HPQVSR4FMTAYT,"10""",300,360,0,,4S0M1DB4NDS30,S5ZQ1BGZ2B8RR,supplément sur la première des deux pizzas,250
+extra-pizza-garniture,HPQVSR4FMTAYT,"12""",400,480,0,,EMNACV94ZBWBM,0BZ24GXH94MCJ,supplément sur la première des deux pizzas,333
+extra-pizza-garniture,HPQVSR4FMTAYT,"14""",500,600,0,,WYEF3AJ5BY34P,Y08516WSKMK32,supplément sur la première des deux pizzas,417
+extra-pizza-viande,RFM3JDQDXNE56,"10""",499,599,0,,4S0M1DB4NDS30,7M0V38X57AQVY,supplément sur la première des deux pizzas,416
+extra-pizza-viande,RFM3JDQDXNE56,"12""",629,755,0,,EMNACV94ZBWBM,GA33HW0DNZP2Y,supplément sur la première des deux pizzas,524
+extra-pizza-viande,RFM3JDQDXNE56,"14""",749,899,0,,WYEF3AJ5BY34P,CR3BZ5G2YKY28,supplément sur la première des deux pizzas,624
