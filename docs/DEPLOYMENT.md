@@ -1,3 +1,30 @@
+## Contrôle de reprise — 2026-12-11 23:40 EST
+
+**La vitrine publique a changé; la publication du candidat reste non certifiée.** La racine `https://popoulet.ca/` sert une vraie page Po Poulet avec menu/catégories, choix cueillette/livraison, deux emplacements et 193 articles annoncés. Le statut « page d'attente » des notes de 14:30 EST n'est plus le constat public courant. Cette page seule ne donne cependant aucun SHA de build.
+
+Le contrôle web de cette reprise n'a pas obtenu de réponse exploitable sur `/healthz` ni `/menu`; ne pas convertir cette limite en code HTTP supposé. Les deux routes existent dans le code de `taktak/site-v1`. La route `/healthz` renvoie en source `status=ok`, `service=popoulet` et la valeur `commit` compilée ou fournie par `SOURCE_COMMIT`; seul un HTTP 200 public avec SHA complet identique permet de rapprocher le domaine au candidat. Le smoke test CI local de l'artefact compilé ne prouve pas que Coolify sert cet artefact.
+
+### GitHub / CI exacte
+
+- PR #2 : OPEN / DRAFT / non fusionnée; branche `taktak/site-v1`; HEAD `e4944579f73c4020fcefb7adff02867e6ad89fcb`; base `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`.
+- Push [48859874299](https://github.com/takatakca/POPOULET.CA/actions/runs/48859874299) et pull_request [48859885017](https://github.com/takatakca/POPOULET.CA/actions/runs/48859885017) : COMPLETED / SUCCESS, job verify vert et toutes les étapes réussies : Bun install, PostgreSQL 16/migrations, typecheck, tests, tests d'intégration PostgreSQL des commandes durables, build, serveur Node/Nitro compilé et smoke test local.
+- Le dernier changement de code identifié dans la séquence des commits récents est `768947c493022a0e6486a4329bc7010d9bc02a80`; `e494457` et les commits documentaires qui le précèdent sont des révisions de suivi, pas des déploiements.
+- L'unique workflow est `.github/workflows/verify-branch.yml`; il vérifie la branche et ne déploie pas. Aucun `Dockerfile` à la racine.
+
+### Catalogue, actif et provenance
+
+Le fichier maître `data/menu.json` de la branche compte 198 IDs uniques. Le compteur de la page est calculé depuis les articles disponibles pour l'emplacement choisi. Les 193 articles affichés publiquement peuvent donc correspondre à une sélection disponibilité/emplacement, mais il faut le SHA live et le catalogue runtime pour le prouver; ne pas réduire le master ni modifier les fiches à partir du seul chiffre public. Le logo `public/brand/po-poulet-logo.png` est effectivement présent sur la branche (blob `8096917be387b4ef38f2c2c8ea1eb4f882cd6cc4`, 2 553 564 octets). L'ancien blocage « binaire non poussé » est fermé; présence du fichier n'égale pas vérification visuelle en production.
+
+### Gate externe encore bloquant
+
+Le WORKLOG fait allusion à une cible Coolify « localisée (DNS) », mais aucun nom/ID d'application, FQDN, valeur d'enregistrement DNS/IP, rattachement PostgreSQL, sauvegarde ou procédure de retour arrière n'est consigné dans les éléments GitHub disponibles. La connexion GitHub ne donne pas accès à Coolify. Drive n'est pas accessible : plugin Google Drive marqué DISABLED_BY_ADMIN / NOT_AVAILABLE. Aucune valeur de secret, configuration Clover LIVE ou `DATABASE_URL` ne doit être publiée dans le dépôt ou le chat. Le déploiement reste la responsabilité du développeur autorisé et n'est pas lancé par cette reprise.
+
+**Après déploiement autorisé seulement :** vérifier en GET public `/healthz` (HTTP 200, JSON exact `status=ok`, `service=popoulet`, `commit=<SHA complet attendu>`), puis `/menu` et `/api/mobile/v1/catalog`; contrôler le nombre d'articles par lieu et quelques identifiants sans placer de commande. Les essais de paiement, webhooks, remboursements ou impression ne sont pas inclus.
+
+Aucun merge, déploiement, compte, secret, commande, achat, transaction, reset, déconnexion ou courriel n'a été touché. Note attribuée à ChatGPT @ ChatGPT — 2026-12-11 23:40 EST.
+
+---
+
 # Po Poulet — recette de mise en ligne
 
 ## Re-vérification publique — 2026-12-11 14:30 EST (ChatGPT)

@@ -1,3 +1,24 @@
+## État vérifié — 2026-12-11 23:40 EST (ChatGPT)
+
+| Élément | État vérifié | Preuve / réserve |
+|---|---|---|
+| Site public | **Vitrine Po Poulet active**, provenance du build non certifiée | La racine montre le menu, 193 articles, cueillette/livraison et deux emplacements; elle ne montre plus la page « bientôt disponible ». Aucun SHA de production lisible. |
+| Routes de santé et menu | Non vérifiées publiquement | Le contrôle web n'a obtenu aucune réponse exploitable et ne fournit aucun code HTTP. Les deux routes existent dans la branche. SHA live inconnu. |
+| PR #2 | OPEN / DRAFT / non fusionnée | HEAD e4944579f73c4020fcefb7adff02867e6ad89fcb; base e28d883b7e9ee34da5e53a526a07e2fc0db1b134. |
+| CI HEAD e494457 | **2/2 SUCCESS** | Push 48859874299 et PR 48859885017; job verify et toutes étapes vertes, dont PostgreSQL 16, migrations, typecheck, tests, intégration commandes durables, build Node/Nitro et smoke test local. |
+| Code vs catalogue | 198 fiches master, 193 affichées publiquement | data/menu.json contient 198 IDs uniques; le code du compteur filtre sur disponibilité/emplacement. Le chiffre public n'est pas encore rapproché au SHA live : ne rien supprimer/réécrire avant preuve. |
+| Logo de marque | **Fichier présent sur la branche** | public/brand/po-poulet-logo.png, blob 8096917be387b4ef38f2c2c8ea1eb4f882cd6cc4, 2 553 564 octets. Ancienne note « binaire non poussé » dépassée; affichage public non vérifié. |
+| Déploiement | Non prouvé | Seul workflow = verify-branch.yml; aucun workflow de déploiement ni Dockerfile racine. Aucune ressource Coolify/DNS/DB/backup/rollback attribuée de façon vérifiable. |
+| Accès Drive | Bloqué par configuration de l'application | Plugin Google Drive = DISABLED_BY_ADMIN / NOT_AVAILABLE; aucune pièce ni note Drive lue ou mise à jour. |
+
+**Prochain gate de production :** opérateur/développeur doit identifier l'application Coolify qui sert réellement popoulet.ca, la correspondance DNS, le service PostgreSQL, la sauvegarde et le rollback; puis fournir/autoriser le SHA livré. Après cela seulement, vérifier les routes de santé, menu et catalogue mobile en lecture seule.
+
+**Autres gates :** Clover nécessite MFA de Matt; ne pas recréer les 19 items déjà inventoriés. Variantes et taxes encore à certifier. Huit écarts Uber et profil Skip NDG demandent portail/ID autorisé; DoorDash 27982486 reste interdit. Mapping précédent : 138/198 fiches avec visuel contrôlé, 60 sans visuel et quatre photos principales de parts à compléter; matrice allergènes et recettes doivent venir de la cuisine. Décisions métier PP-02, PP-09, PP-10, PP-11, PP-17 à trancher dans leurs sources officielles. Fiches Google/Apple nécessitent accès propriétaire et autorisation d'écriture.
+
+Aucune fusion, publication, opération marchande, commande, achat, transaction, modification de compte, secret, reset, déconnexion ou courriel dans cette reprise. Attribution horodatée : ChatGPT @ ChatGPT — 2026-12-11 23:40 EST.
+
+---
+
 # État du projet — 2026-12-06
 
 ## Vérification du déploiement — 2026-12-11 14:30 EST

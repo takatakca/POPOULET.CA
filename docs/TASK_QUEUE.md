@@ -1,3 +1,18 @@
+## Reprise priorisée — 2026-12-11 23:40 EST (état exact, sans doublons)
+
+1. **Développeur/opérateur — identité de production (bloquant LIVE).** Le domaine sert maintenant une vitrine Po Poulet, mais son SHA n'est pas connu. Fournir l'ID exact de l'application Coolify qui dessert popoulet.ca, FQDN/record DNS/IP associés, base PostgreSQL, sauvegarde et rollback. Le WORKLOG dit « cible localisée DNS », mais les valeurs vérifiables manquent. Ne pas utiliser une cible PPP héritée et ne pas fusionner/déployer depuis cette session.
+2. **Recette publique après publication autorisée.** Depuis l'URL de production vérifiée, obtenir /healthz HTTP 200, JSON status=ok, service=popoulet, SHA complet; comparer au commit effectivement livré. Ensuite tester /menu et /api/mobile/v1/catalog uniquement en GET. Réconcilier alors les 193 annoncés sur la page et les 198 du master, par emplacement et disponibilité, sans supprimer d'article sur simple différence de compteur.
+3. **Matt — Clover/MFA (aucun doublon).** Après connexion du propriétaire et MFA dans le portail autorisé, contrôler les 19 fiches déjà listées, leurs variantes, taxes et présence réelle en vitrine. Ne pas recréer ces 19 fiches. Ne pas transmettre de code MFA/secret dans le chat.
+4. **Portails de commande.** Corriger les huit écarts Uber seulement après session marchande autorisée et comparaison source; obtenir l'ID exact du magasin Skip NDG. DoorDash 27982486 reste interdit. Ne pas inventer ni publier de lien de boutique.
+5. **Photos et cuisine.** Le mapping de référence indique 138/198 avec visuel contrôlé, 60 sans visuel et quatre photos principales de parts à compléter. Retrouver le manifeste et originaux Po Poulet du 23 octobre; associer uniquement les visuels authentifiés. Obtenir recettes/portions et matrice allergènes de la cuisine avant toute allégation.
+6. **Décisions et fiches externes.** PP-02 statut/adresse Hochelaga, PP-09 périmètre master 198, PP-10 format du prix de base, PP-11 écart desserts 17 vs 16, PP-17 API mobile; fiches Google/Apple à mettre à jour uniquement depuis les sessions propriétaires autorisées.
+
+**État accompli dans cette reprise :** HEAD PR e494 vérifié; PR #2 OPEN/DRAFT/non fusionnée; CI push/PR 48859874299 et 48859885017 SUCCESS sur ce HEAD; étapes détaillées relues; vitrine publique racine relue; existence des routes source vérifiée; fichier de logo retrouvé dans la branche; six notes de suivi proposées en un seul commit GitHub. **Non accompli :** SHA public, preuve/identité Coolify, routes de santé et menu GET exploitables, Clover live, portail des marketplaces, Google/Apple, Drive.
+
+Google Drive reste indisponible (plugin DISABLED_BY_ADMIN / NOT_AVAILABLE); ne pas substituer Box/SharePoint ni changer de compte. Aucun email, achat, commande, transaction, modification de compte, reset, déconnexion, merge ou déploiement. Attribution horodatée : ChatGPT @ ChatGPT — 2026-12-11 23:40 EST.
+
+---
+
 # File des tâches (ordre)
 
 ## Priorités de reprise — état au 2026-12-10 17:36 EST

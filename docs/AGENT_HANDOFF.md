@@ -1,3 +1,21 @@
+## Reprise exacte — vérification du 2026-12-11 23:40 EST (ChatGPT)
+
+**État GitHub certain.** Dépôt `takatakca/POPOULET.CA`, branche `taktak/site-v1`, PR #2 ouverte / DRAFT / non fusionnée. HEAD = `e4944579f73c4020fcefb7adff02867e6ad89fcb`; base = `e28d883b7e9ee34da5e53a526a07e2fc0db1b134`. CI liée à ce HEAD : push [48859874299](https://github.com/takatakca/POPOULET.CA/actions/runs/48859874299) et pull_request [48859885017](https://github.com/takatakca/POPOULET.CA/actions/runs/48859885017), tous deux COMPLETED / SUCCESS. Leur seul job verify et toutes ses étapes passent : installation Bun, PostgreSQL 16 et migrations, typecheck, tests, tests PostgreSQL des commandes durables, build, build Node/Nitro et smoke test local compilé. Ceci prouve le build/test CI uniquement, pas le déploiement.
+
+**État public révisé.** La racine `https://popoulet.ca/` affiche désormais la vitrine Po Poulet et un menu de 193 articles, avec cueillette/livraison et deux emplacements; l'ancienne note « page bientôt disponible + On2Go » est obsolète. Toutefois, le site public ne retourne pas de preuve lisible pour `/healthz` ni `/menu` via le contrôle web de cette reprise. Il n'y a donc ni code HTTP constaté par ce contrôle, ni SHA servi certifié. Les routes `/healthz` et `/menu` existent dans la source de la branche. Ne pas assimiler l'existence des routes ou le succès d'un smoke test local à la réponse LIVE.
+
+**Écart de provenance à résoudre.** Le master `data/menu.json` contient 198 fiches avec IDs uniques. La page calcule son nombre depuis les articles disponibles pour l'emplacement courant; le chiffre public de 193 peut être filtré selon disponibilité/emplacement, mais cela reste une hypothèse de code, pas une réconciliation prouvée avec le domaine. Le titre et l'emplacement mis en avant sur la racine ne suffisent pas à déterminer le SHA déployé. Obtenir le SHA via `/healthz` sur la vraie application et confronter au HEAD candidat; sinon le développeur d'hébergement doit confirmer la ressource et la publication.
+
+**Correction d'inventaire des actifs.** `public/brand/po-poulet-logo.png` est présent sur la branche actuelle, blob Git SHA `8096917be387b4ef38f2c2c8ea1eb4f882cd6cc4`, taille 2 553 564 octets. Ne plus reporter le binaire comme absent/non poussé; le transfert du fichier est acquis, mais son affichage réel en production et son poids utilisateur restent à vérifier. Le dernier changement de code repéré dans les commits récents est `768947c493022a0e6486a4329bc7010d9bc02a80`; les HEAD successifs depuis celui-ci sont des commits de documentation et/ou données de suivi, pas un nouveau changement fonctionnel repéré.
+
+**Déploiement et accès externes.** Le seul workflow versionné est `.github/workflows/verify-branch.yml` (vérification, pas déploiement); aucun `Dockerfile` à la racine. Une ligne WORKLOG dit que la cible Coolify est « localisée (DNS) », mais aucun identifiant application, FQDN, record/IP ni rattachement PostgreSQL/sauvegarde/rollback ne permet de la certifier. Ne pas déduire la cible des paramètres PPP hérités. Le connecteur Google Drive est désactivé par l'administrateur et non disponible; aucun accès/écriture Drive ne peut être fait dans cette session. Clover reste verrouillé par MFA de Matt; ne pas recréer les 19 articles déjà recensés. Ne pas toucher aux comptes, secrets ou portails marchands.
+
+**Prochaine séquence autorisée, sans opération de production :** (1) développeur responsable : fournir la ressource Coolify exacte, son domaine/DNS, DB, sauvegarde et rollback; (2) propriétaire : authentifier Clover lui-même, puis contrôler les 19 fiches, variantes/taxes et vitrine sans doublon; (3) après déploiement autorisé seulement, vérifier `/healthz` (HTTP 200, status ok, service popoulet et SHA complet), puis `/menu` et `/api/mobile/v1/catalog` en lecture seule; (4) continuer les portails et données cuisine/photos avec leurs sources officielles. DoorDash NDG 27982486 demeure interdit de lien.
+
+Aucune fusion, aucun déploiement, aucune commande, aucun achat, paiement, secret, action Clover, modification de compte, reset, déconnexion ou courriel n'a été effectué. Attribution de cette note : ChatGPT @ ChatGPT — 2026-12-11 23:40 EST.
+
+---
+
 # Passation agent — 2026-12-06 (Taktak)
 
 ## Re-vérification du déploiement public — 2026-12-11 14:30 EST (ChatGPT)

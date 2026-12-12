@@ -1,3 +1,23 @@
+## Mise à jour de reprise — 2026-12-11 23:40 EST
+
+### PP-07 — la vitrine est désormais active, mais le SHA live n'est toujours pas prouvé
+
+Le constat de 14:30 EST (« page d'attente / lien On2Go ») est dépassé. La racine publique montre maintenant la vitrine Po Poulet et annonce 193 articles, avec cueillette/livraison et deux emplacements. Cela prouve qu'une vitrine est servie sur le domaine, **pas** qu'il s'agit du build de la PR #2. Les contrôles web des routes de santé et de menu n'ont retourné aucune réponse exploitable ni code HTTP constaté. Le code branché contient ces routes; SHA de production inconnu.
+
+La branche/PR #2 reste OPEN / DRAFT et non fusionnée au HEAD e4944579f73c4020fcefb7adff02867e6ad89fcb. Runs du même HEAD : push 48859874299 et pull_request 48859885017, tous deux COMPLETED / SUCCESS; chaque étape verify est verte, notamment PostgreSQL/migrations, tests, tests durables, build et smoke local. Ces runs ne publient rien.
+
+Le fichier data/menu.json contient 198 produits uniques. Le compteur de l'application se base sur la disponibilité pour l'emplacement sélectionné; 193 affichés en public n'est pas à lui seul une preuve d'article manquant. Relever le SHA live et le catalogue runtime avant toute correction. Le logo public/brand/po-poulet-logo.png est présent sur la branche (blob 8096917be387b4ef38f2c2c8ea1eb4f882cd6cc4, 2 553 564 octets); classer l'ancien blocage « binaire absent » comme dépassé, sans conclure sur son rendu live.
+
+Le WORKLOG contient toujours une assertion « cible Coolify localisée (DNS) ». Aucun identifiant d'application, FQDN, record/IP, mapping vers PostgreSQL, sauvegarde ou rollback n'est disponible pour vérifier cette assertion. Le développeur/opérateur autorisé doit fournir ces éléments et conduire la publication; aucune action vers une cible supposée ni configuration PPP héritée.
+
+### Accès / opérations externes
+
+Google Drive est indisponible dans les outils utilisables parce que le plugin est DISABLED_BY_ADMIN / NOT_AVAILABLE; aucune modification ni connexion alternative. Clover n'a pas de connecteur disponible ici et le MFA est sous le contrôle de Matt; aucun secret lu, aucune fiche recréée. Les portails Uber/Skip/Google/Apple nécessitent les sessions appropriées; aucune écriture ou envoi externe. DoorDash 27982486 reste explicitement interdit de lien.
+
+**Aucune fusion, déploiement, commande, achat, paiement, changement de compte/email, secret, reset, déconnexion ou courriel n'a eu lieu.** Le statut général reste PARTIEL / NON FINALISÉ tant que le SHA live et les gates externes ne sont pas prouvés. — Attribution ChatGPT @ ChatGPT, 2026-12-11 23:40 EST.
+
+---
+
 # Blocages et décisions en attente — Po Poulet (popoulet.ca)
 
 ## Mise à jour PP-07 — contrôle public du 2026-12-11 à 14:30 EST
