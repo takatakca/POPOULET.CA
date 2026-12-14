@@ -1,17 +1,25 @@
 # Po Poulet
 
-**Po Poulet** — une des 18 franchises de restaurants du groupe. Voir [COMPANY-INFORMATION.md](COMPANY-INFORMATION.md) pour l'information complète de la compagnie et la liste des 18 franchises.
+**Po Poulet** — une des 18 franchises de restaurants du groupe. Voir [COMPANY-INFORMATION.md](COMPANY-INFORMATION.md) pour l'information maître de la compagnie et des franchises.
 
 | Élément | Information |
 |---|---|
 | Marque | Po Poulet |
-| Domaine | popoulet.ca |
-| Courriel de marque | popoulet.ca@gmail.com |
-| Téléphone | +1 450-999-4999 |
-| Heures | 11:00 – 23:00, tous les jours |
-| NDG | 6280 av. Somerled, Montréal QC H3X 2B6 |
-| Saint-Léonard | 5839 rue Jean-Talon E, Montréal QC H1S 1M4 |
-| Hochelaga | 3583 rue Sainte-Catherine E, Montréal QC H1W 3E4 |
-| Nom public | Groupe TAKATAK |
+| Domaine | [popoulet.ca](https://popoulet.ca/) |
+| Téléphone public du groupe | +1 450-999-4999 |
+| Heures générales publiées dans le fichier maître | 11:00–23:00, tous les jours |
+| Emplacement actuellement déclaré par la configuration de marque de production | Saint-Léonard — 5839 rue Jean-Talon E, Montréal QC H1S 1M4 |
+| Source actuelle du code de production | [takatakca/BMBD.CA](https://github.com/takatakca/BMBD.CA) (application partagée multi-marque) |
 
-> Information légale : Quadro Holdings Ltée, NEQ 1176760537.
+> **Important — source de production :** ce dépôt contient les renseignements de marque et les notes de suivi. Le domaine popoulet.ca est servi par l'application partagée du dépôt takatakca/BMBD.CA; ne pas déployer ce dépôt comme remplacement ni modifier le DNS pour contourner le chemin de publication.
+
+> **Politique de marque à appliquer dans l'application de production :** Po Poulet ne doit présenter que Saint-Léonard tant que les autres emplacements ne sont pas explicitement approuvés et ajoutés à sa configuration propre. Les anciennes références NDG/Hochelaga dans des copies ou pages publiques ne constituent pas une autorisation de les afficher pour Po Poulet.
+
+## Suivi de la publication
+
+- [État LIVE du 14 décembre 2026](LIVE-STATUS-2026-12-14.md)
+- Correctif source intégré : [PR #55](https://github.com/takatakca/BMBD.CA/pull/55)
+- Commit de fusion : beb82694f5e6848d0394cd25641eba28e87f2320
+- Statut : **correctif source fusionné; production non certifiée et déploiement non prouvé**.
+
+> L'ancien tableau des emplacements ne doit pas servir à produire des liens ou des fiches Po Poulet. Utiliser uniquement la configuration de marque et les preuves de production récentes.
