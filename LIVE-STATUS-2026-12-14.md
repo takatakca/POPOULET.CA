@@ -313,3 +313,11 @@ P2 — SEO, sécurité, accessibilité, performance :
 - Correction au statut inscrit ci-dessus : le run BMBD CI #622 / 49300919705 sur SHA 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9 est maintenant IN_PROGRESS (et non plus QUEUED).
 - Le job PostgreSQL schema/tenant isolation est SUCCESS. Dans le job TypeScript/lint/tests/server build, build Nitro et validation TypeScript sont terminés SUCCESS; Prettier/ESLint est encore IN_PROGRESS; les tests sécurité/commandes/marque et les tests des garde-fous Coolify attendent encore. Aucun résultat global de CI n'est revendiqué.
 - Les trois workflows de déploiement #559, #560, #561 restent SKIPPED. Ce changement d'état CI n'autorise aucun déploiement et ne modifie pas le verdict Po Poulet NON FINALISÉ.
+
+
+### Final correction — CI partagé #622 terminé — ~08:49 EST
+
+- Mise à jour après le dernier read-back : BMBD CI #622 / 49300919705 sur le commit documentaire 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9 est maintenant COMPLETED / SUCCESS.
+- Les deux jobs sont SUCCESS : PostgreSQL schema/tenant isolation; Typecheck, lint, tests and server build. Dans le second job, génération du serveur Nitro, TypeScript, lint, tests sécurité/commande/marque/intégration et contrôles offline des garde-fous Coolify ont tous terminé SUCCESS.
+- Ce résultat est une réussite CI sur la tête partagée (compare confirme les commits entre le code 187046c6 et cette tête uniquement documentaires); il ne change pas le code de production et ne remplace pas la preuve d'un déploiement. Les workflows Coolify #559, #560 et #561 restent SKIPPED; aucun SHA LIVE exact n'est prouvé.
+- Le garde-fou credential du run #552 et son erreur exacte restent non résolus. Statut final Po Poulet : NON FINALISÉ.
