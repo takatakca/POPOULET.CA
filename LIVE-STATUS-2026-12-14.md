@@ -516,8 +516,81 @@ Aucun courriel ou brouillon, achat, paiement, vraie commande, connexion à un co
 — Taktak | Refill successor second verification | Po Poulet only | 14 décembre 2026
 
 
-## Session Claude (Opus 5.5) — 14 décembre 2026, ouverte 08:48 EST — delta-check HTTP réel, TXT, CI + correctif sitemap — CLAIM (en cours)
+## Session Claude (Opus 5.5) — 14 décembre 2026, ouverte 08:48 EST — delta-check HTTP réel, TXT, CI + correctif sitemap — CLAIM (clos : voir « Clôture » ci-dessous)
 
 **Claim / anti-chevauchement.** Relu avant toute écriture : README, cette note jusqu'au « Refill successor » (0a24211 / b2d6955), notes de la branche `taktak/site-v1` (AGENT_HANDOFF, TASK_QUEUE, BLOCAGES, DECISIONS, FINALISATION-2026-12-13, WORKLOG), knowledgeAI (WORKLOG, `projects/BIZDEV.md`), notes BMBD.CA (HANDOFF, STATUS, TASK-QUEUE, audits angle B et angle C) et Drive (dossier « Po Poulet » + dossier des notes BIZDEV, dont « 2026-12-14 08-55 — BIZDEV — PAQUET D'EXÉCUTION PROPRIÉTAIRE »). **Aucun verrou trouvé.** Chevauchements bornés : le fil BIZDEV tient le paquet TXT / Merchant Center (non refait ici, seulement revérifié); l'angle A BMBD détient les PR #73/#74/#75 (métadonnées, accessibilité mobile, sonde exact-SHA) — non touchées, aucune métadonnée de `/menu` modifiée ici; le « Refill successor » est une passe de vérification en lecture seule. **Périmètre réservé à cette session :** (1) delta-check HTTP réel (curl), DNS TXT et CI; (2) correctif source du sitemap Po Poulet (allowlist de marque) en PR sur `takatakca/BMBD.CA` — sans fusion ni déploiement; (3) synchronisation Drive (le connecteur Google Drive fonctionne dans cette session).
 
 **Déjà vérifié (2 passes curl identiques, 13:54:33Z et 13:58:19Z) :** `/healthz` de popoulet.ca, www.popoulet.ca, bmbd.ca et www.bmbd.ca = HTTP 200 `{"status":"ok","service":"bmbd","commit":"2d547be0f50e200a4da926d0d208ee5696ef772a"}` (ancien build, premier relevé HTTP direct du jour); `/locations/ndg` = HTTP 200 (doit devenir 404); `/sitemap.xml` servi = HTTP 200 et **contient `https://popoulet.ca/locations/ndg`**; TXT `google-site-verification` de popoulet.ca **absent** (dns.google + Cloudflare, 13:56:16Z). Détails et restant exact : section de clôture à suivre.
+
+
+## Clôture — Session Claude (Opus 5.5) — 14 décembre 2026, ~09:10 EST — NON FINALISÉ (100 % LIVE non atteint)
+
+### Fait et vérifié
+
+**1. Site — HTTP réel (curl, GET seulement, 2 passes identiques 13:54:33Z et 13:58:19Z; aucune commande, aucun formulaire)**
+
+| URL | HTTP | Constat |
+|---|---|---|
+| `/healthz` popoulet.ca, www.popoulet.ca, bmbd.ca, www.bmbd.ca | 200 | `{"status":"ok","service":"bmbd","commit":"2d547be0f50e200a4da926d0d208ee5696ef772a"}` sur les 4 hôtes : la production sert toujours l'ancien build (dernier code de `main` : `187046c6…`). |
+| `/` et `https://www.popoulet.ca/` | 200 | Titre Po Poulet Saint-Léonard, mais texte encore « Po Poulet NDG », Somerled ×3, 6280 ×2, « BMBD » ×1, « 193 articles »; aucun lien vers la politique de confidentialité dans le HTML de l'accueil. |
+| `/locations` | 200 | Titre « Bin Molle & Bin Dure Locations \| Montréal & Area »; 6280 Av. Somerled listé. |
+| `/locations/ndg` | **200** | Page BMBD NDG (doit devenir 404). |
+| `/locations/saint-leonard` | 200 | Titre « Bin Molle & Bin Dure Saint-Léonard — 5839 Rue Jean-Talon E, Montréal ». |
+| `/menu` | 200 | Titre « Full menu \| Po Poulet Montréal »; 196 produits (accueil : 193). |
+| `/robots.txt` | 200 | `Allow: /`, `Disallow: /dev/`, `/account`, `/admin`; `Sitemap: https://popoulet.ca/sitemap.xml`. |
+| `/sitemap.xml` | 200 | 11 URL, dont **`https://popoulet.ca/locations/ndg`** (et `/marques`). |
+| `/privacy.html` | 200 | Titre « … — MontrealHub · Bin Molle & Bin Dure »; nomme Pierre Lévesque et Quadro Holdings Ltée, mais sa portée déclarée est « l'application MontrealHub et le site bmbd.ca », pas popoulet.ca. |
+| `/privacy`, `/terms` | 404 | — |
+| `/support`, `/faq` | 200 | — |
+| `/api/mobile/v1/catalog` | 200 | 193 articles, 17 catégories, 18 marques; `locations` = BMBD NDG seulement; `deliveryLocationSlugs` = `["ndg"]`; `onlineOrdering`/`card`/`interac` = false. Catalogue de l'app MontrealHub du groupe, dormant/non lié (PP-17) : constaté, non modifié. |
+| `/api/public/clover-menu` | 503 | « Live Clover menu unavailable ». |
+| `http://popoulet.ca/` | 302 | → `https://popoulet.ca/`. |
+
+En-têtes HTTP de `/` (réponse de l'origine) : `content-security-policy: frame-ancestors 'self'`, `referrer-policy: strict-origin-when-cross-origin`, `x-content-type-options: nosniff`, `x-frame-options: SAMEORIGIN`; **aucun HSTS ni Permissions-Policy**. DNS : popoulet.ca → 209.145.49.63.
+
+**2. TXT Merchant Center — DNS (dns.google + Cloudflare, 13:56:16Z)**
+
+- popoulet.ca et www.popoulet.ca : seulement `facebook-domain-verification=…` et SPF; **`google-site-verification` absent**. Témoins : ooeuf.ca absent, pipita.ca présent. NS : ns1–ns4.mysecurecloudhost.com (Mochahost).
+- Valeur à poser, méthode et séquence Search Console → Merchant Center Po Poulet 5882470697 : déjà préparées par le fil BIZDEV dans le Drive (« 2026-12-14 08-55 — BIZDEV — PAQUET D'EXÉCUTION PROPRIÉTAIRE », jeton du 23 oct. marqué « À CONFIRMER par Matt »; ne jamais en générer un autre). La source supplémentaire `image_link` Po Poulet (175 lignes, 200 webp) est prête dans le même dossier, à téléverser **après** la réclamation du site. Non refait ici.
+
+**3. CI / CD (API GitHub)**
+
+- BMBD.CA `main` = `2059c6b8…` (14:01Z). Dernier commit applicatif : `187046c6c61ef1856f1e21f04b423d5f8f4ef0e0` (13:27Z); compare `187046c6…2059c6b8` : 13 commits, uniquement des `.md` racine (BLOCKERS, HANDOFF, NOTES, PUBLIC-AUDIT-ANGLE-B/C, STATUS, TASK-QUEUE, WORKLOG). CI #612 SUCCESS sur `187046c6`; CI #622–#625 SUCCESS sur les têtes documentaires.
+- « Deploy BMBD to Coolify » #562, #563, #564, #565 : conclusion **SUCCESS mais aucun déploiement** — l'étape « Decide whether source changes require a production deployment » classe ces commits « documentation-only »; contrôle du secret, synchronisation, mise en file et preuve LIVE SKIPPED; seule l'étape « Record documentation-only change without deploying production » s'exécute. Ne pas lire ce « success » comme une publication.
+- Le workflow ne se déclenche qu'après une CI de push `main` verte et ne publie que si le commit change un fichier non documentaire; il n'a pas de déclencheur manuel. Dernier essai réel : #552 / `49297518670` FAILURE au contrôle du secret (message exact transcrit plus haut). Après la configuration du secret par l'administrateur, il faudra donc un commit applicatif sur `main` (par exemple la fusion de la PR #76 ci-dessous) pour tenter la publication.
+- POPOULET.CA PR #2 : OPEN / DRAFT, tête `1b0a4b07…`, `mergeable=false` / `dirty`; compare `main...taktak/site-v1` : diverged, 125 en avance, 16 en retard (base `e28d883…`). CI #178/#179 SUCCESS sur `1b0a4b07…` (inchangé).
+
+**4. Correctif source fait (sans geste propriétaire) : [BMBD.CA PR #76](https://github.com/takatakca/BMBD.CA/pull/76) — brouillon, non fusionné, non déployé**
+
+- Branche `fix/popoulet-sitemap-brand-locations-20261214`, commit `27ce7861365e6bf784a3a5ed078df45ffbf7772a` : la liste « franchise » de `src/routes/sitemap[.]xml.ts` passe par `locationsForBrand`, la même allowlist que `/locations` et `/locations/$slug`; test ajouté `src/routes/__tests__/-sitemap-brand-locations.test.ts` (Po Poulet = saint-leonard seul; BMBD = ndg + saint-leonard; aucune marque franchise ne liste une page de succursale que sa route refuse).
+- Effet calculé sur toutes les marques : popoulet.ca retire `/locations/ndg`; pizzaalgerie.on2go.ca retire `/locations/saint-leonard` (déjà 404 sur ce domaine); BMBD et les 14 autres marques inchangées; branche PPP intacte.
+- Vérifié localement : build Node (`NITRO_PRESET=node-server`), typecheck, lint (0 erreur), 406 tests réussis / 14 ignorés, `scripts/test_bmbd_deploy.py` 13 OK; serveur local interrogé par en-tête Host : popoulet.ca et www → sitemap = `/locations/saint-leonard` seul, `/locations/ndg` 404, `/locations/saint-leonard` 200; bmbd.ca → ndg + saint-leonard, 200/200.
+- CI de la PR : PPPMTL CI #626 / `49304209454` COMPLETED / SUCCESS, 2/2 jobs. Le workflow Coolify associé (#566) est SKIPPED (événement pull_request). PR `mergeable=true`, `clean`.
+
+**5. Aperçu local de `main` (+ #76) servi pour Host popoulet.ca — ce que la publication changera**
+
+Accueil sans NDG/Somerled/6280/BMBD, 193 articles; `/locations` « Po Poulet Locations | Montréal & Area »; `/locations/saint-leonard` « Po Poulet — Saint-Léonard | Montréal »; `/menu` affiche 193 (l'écart 193/196 disparaît). Restent après publication : titre anglais de `/menu` (« Full menu | Po Poulet Montréal ») et `/privacy.html` (politique MontrealHub · Bin Molle & Bin Dure).
+
+**6. Drive** : le connecteur Google Drive fonctionne dans cette session; dépôt et relecture des notes Drive consignés dans « Read-back final » ci-dessous.
+
+### Restant exact
+
+Gestes propriétaire / administrateur (Matt) :
+1. Secret Actions `BMBD_COOLIFY_API_TOKEN` (ou `COOLIFY_TOKEN` / `COOLIFY_API_TOKEN`) : à configurer directement dans GitHub par l'administrateur, sans le transmettre à un agent. Ensuite un commit applicatif sur `main` (p. ex. la fusion de #76) déclenche la publication; exiger la preuve exact-SHA sur les 4 hôtes.
+2. Fusion de BMBD PR #76 : sur autorisation de Matt seulement.
+3. TXT `google-site-verification` de popoulet.ca chez Mochahost (confirmer d'abord le jeton du 23 oct., paquet BIZDEV), puis vérifier dans Search Console, réclamer le site dans Merchant Center 5882470697 et téléverser la source `image_link`.
+4. Décisions de contenu : politique de confidentialité propre à Po Poulet (la page servie couvre MontrealHub/bmbd.ca; une politique Po Poulet FR/EN existe sur la branche de la PR #2, commit `9cc6fd347`, ni approuvée ni portée); `/terms` (404, texte légal approuvé requis); décisions PP déjà consignées à ne pas reposer.
+5. Hors de portée d'un agent : HSTS / Permissions-Policy à l'edge (proxy Coolify), photo officielle de la succursale, Clover/MFA, marketplaces.
+
+Travaux d'agent après publication : relire `/healthz` exact-SHA sur les 4 hôtes, `/locations/ndg` 404, sitemap sans NDG, titres Po Poulet, compteur 193 accueil et menu.
+
+Non faits ici, pour ne pas chevaucher d'autres fils :
+- titre français de `/menu` : périmètre des PR BMBD #62/#71/#73 (angle A BMBD);
+- lien « Confidentialité » dans le pied de page franchise et pages légales par marque : la PR BMBD #52 (Café Bolon, brouillon, `dirty`) modifie déjà `brand-footer.tsx` et introduit des pages légales par marque; à reprendre après la décision sur #52;
+- bulle d'aide flottante en bas à droite : interagit avec la barre de commande mobile fixe (PR BMBD #66/#74 de l'angle A); à faire après ces PR.
+
+### Garde-fous
+
+Aucun courriel, achat, paiement, commande, reset, déconnexion, accès ou modification de secret, changement DNS, action Coolify, déploiement, fusion ou modification Clover. Aucune note BMBD ni la PR #2 n'ont été modifiées. Aucun pourcentage global n'est avancé.
+
+— Claude (Opus 5.5), session POPOULET finalisation du 14 décembre 2026 (ouverte 08:48 EST)
