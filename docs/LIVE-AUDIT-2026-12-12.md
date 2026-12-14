@@ -76,3 +76,11 @@ téléphone (450) 999-4999 ; horaires 11 h–23 h ; aucun lien DoorDash 27982486
 
 Aucune fusion, aucun déploiement, aucun paiement, aucune signature, aucun changement de compte, aucun
 courriel.
+
+## Relecture publique complémentaire — 2026-12-13
+
+Le lecteur web public a de nouveau affiché la racine `popoulet.ca` (instantané « Crawled: yesterday ») et le menu via le lien de la page d'accueil. L'accueil annonce 193 articles, deux emplacements ouverts et affiche encore `Po Poulet NDG`, la cuisine NDG/Somerled, la carte 6280 Somerled et `Appeler BMBD`. Le menu annonce 17 catégories / 196 produits, contient trois promotions téléphoniques qui nomment BMBD NDG, et affiche le titre anglais `Full menu | Po Poulet Montréal` sur la page française. Le décalage 193/196 reste inexpliqué.
+
+Les GET directs `/healthz`, `/locations`, `/order` et `/privacy.html` n'ont pas été accessibles via le lecteur web; aucune réponse HTTP ni SHA frais n'est revendiqué. La dernière preuve positive exacte conservée reste le 12 décembre à 09:19:43 UTC : `status=ok`, `service=bmbd`, SHA `2d547be0f50e200a4da926d0d208ee5696ef772a`.
+
+Le correctif de séparation de marque est en BMBD PR #55, CI #348 SUCCESS 2/2, mais la PR reste OPEN/DRAFT et non déployée. Le contenu visible ne reflète donc pas encore les corrections de cette branche.

@@ -128,3 +128,16 @@ Le nouveau code après le HEAD a2279cd4 (privacy disclosures, footer, SEO pickup
 ## Vérification publique du 10 décembre
 
 La page publique popoulet.ca affiche encore l’annonce « Notre nouveau site arrive bientôt ». /healthz et /menu n’ont pas produit de réponse exploitable dans cette vérification, donc SHA LIVE inconnu. Le code du brouillon expose /healthz (service, commit), et la documentation prévient que les paramètres Coolify hérités sont ceux de PPP. La cible Po Poulet reste à obtenir avant toute recette LIVE. Côté visuels, les pages alternatives de pizzas sont des affiches avec prix ou des menus, et le poulet popcorn isolé n’est pas une preuve d’un combo. Aucun nouveau visuel conforme retrouvé ; 131/198. Le manifeste nominatif et le lot original ne sont pas retrouvés dans les sources accessibles. Un test CI vérifie la concordance source/catalogue généré et la signature WebP de chaque fichier référencé. Clover reste 0/19 LIVE en attente du relevé Matt. PR nº 2 brouillon.
+
+## État de reprise — 2026-12-13 20:13 HNE
+
+| Élément | État vérifié | Verdict |
+|---|---|---|
+| `popoulet.ca` | Instantané public : accueil 193 articles, menu 17 catégories / 196 produits, deux emplacements dont NDG, résidus `Appeler BMBD` et promo BMBD NDG | Accessible, mais marque/catalogue incohérents; pas de SHA frais |
+| Production | Dernier `/healthz` exact connu le 12 décembre : `service=bmbd`, SHA `2d547be0f50e200a4da926d0d208ee5696ef772a` | Historique seulement; SHA actuel non certifié |
+| Po Poulet PR #2 | OPEN/DRAFT, HEAD `52f5c6fea28091e720ca01892e68f75e259754b2`; CI push/PR SUCCESS | Candidate autonome non servie |
+| BMBD PR #55 | OPEN/DRAFT, HEAD `069c9c5af2e190d3f5720f72ee66a04c4bf26cf6`; CI #348 SUCCESS 2/2 | Correctif marque/checkout prêt, non fusionné/non publié |
+| Clover / canaux | 19 articles à certifier LIVE, 13 variantes, 8 écarts Uber, ID Skip non confirmé | Bloqué par MFA et portails propriétaires |
+| Visuels / cuisine | 138/198 avec visuel vérifié au dernier mapping; 60 sans visuel, 4 photos de parts; matrice allergènes absente | Bloqué par originaux et cuisine |
+
+**Verdict : NON FINALISÉ / NON CERTIFIÉ 100 % LIVE.** Voir `docs/FINALISATION-2026-12-13.md` pour les preuves, le benchmark et l'ordre de reprise.

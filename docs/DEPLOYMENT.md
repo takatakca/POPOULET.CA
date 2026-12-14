@@ -127,3 +127,13 @@ JS
 ```
 
 Sur la même cible, ouvrir `/menu` et `/api/mobile/v1/catalog` et confirmer l’identité Po Poulet, le rendu mobile et l’affichage d’un visuel approuvé. Consigner les URL, le SHA observé, l’heure et le résultat de chaque lecture. Le statut `ok` de `/healthz` couvre le processus HTTP. La recette PostgreSQL, Clover, webhooks et impression requiert ses propres preuves dans l’environnement cible. La certification des 19 fiches Clover attend le relevé marchand actuel. Les commandes et paiements réels sont hors périmètre de cette recette en lecture seule.
+
+## Clarification de cible — 2026-12-13
+
+`popoulet.ca` est actuellement servi par l'application partagée `takatakca/BMBD.CA`, identifiée dans les notes BMBD comme Coolify app `td7hwku7bjyfq5gb82fotapc`. La PR #2 de ce dépôt est un candidat autonome et n'est pas la révision actuellement servie; ne pas basculer le domaine vers elle sans décision explicite du propriétaire.
+
+La correction de marque la plus récente est BMBD PR #55, HEAD `069c9c5af2e190d3f5720f72ee66a04c4bf26cf6`, CI `49179571918` SUCCESS 2/2, encore OPEN/DRAFT. Aucun déploiement n'a été fait. La cible Coolify n'est pas une application Po Poulet distincte.
+
+Le dernier credential gate actif connu a échoué avant l'appel Coolify : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.` Les contrôles ultérieurs ont été skipped; la présence actuelle du secret est inconnue. Ne jamais lire ni demander sa valeur dans le chat. Après review/autorisation et configuration administrative, exécuter un CD contrôlé puis prouver `status=ok`, `service=bmbd` et le SHA complet approuvé sur chaque domaine Po Poulet. Le dernier SHA santé historiquement observé est `2d547be0f50e200a4da926d0d208ee5696ef772a` le 12 décembre, non une preuve actuelle.
+
+Les contrôles post-déploiement sont GET-only : `/healthz`, `/`, `/menu`, `/order`, `/api/mobile/v1/catalog`, `/api/public/clover-menu`, `/terms`. Aucun paiement, commande, remboursement ou impression réelle dans cette recette.

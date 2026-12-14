@@ -131,3 +131,16 @@ Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP 
 ## Clover : connexion bloquée par l'authentificateur — 2026-12-10 ~02:08 EST
 - Tâche navigateur Clover (marchand On2GO.CA, compte takatak.ca@gmail.com) BLOQUÉE à la connexion : mot de passe accepté, mais Clover exige le code à 6 chiffres de l'application d'authentification — le service de connexion n'a pas pu compléter cette étape (deux tentatives, flux de connexion toujours tenu). RIEN n'a été créé ni modifié : aucun des 19 articles, aucune promo, prix Oréo intact à 7,99 $.
 - Il faut le code actuel de l'application d'authentification de Matt pour le compte Clover takatak.ca@gmail.com (ou qu'il le tape lui-même dans l'onglet Clover ouvert). Dès le code fourni, la tâche reprend : vérifier l'inventaire en direct, créer les 19 (nº 4–22), sans doublon.
+
+## Blocages de clôture — 2026-12-13 20:13 HNE
+
+1. **BMBD release gate :** PR #55 (`069c9c5af2e190d3f5720f72ee66a04c4bf26cf6`) OPEN/DRAFT, CI `49179571918` SUCCESS 2/2, review/autorisation écrite requise avant merge. Aucun déploiement.
+2. **Coolify :** app partagée BMBD `td7hwku7bjyfq5gb82fotapc`. Dernier credential gate actif #230 échoué avec `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.` Runs #285/#286/#287 skipped; présence actuelle inconnue. Secret jamais lu ni demandé dans le chat.
+3. **SHA LIVE :** le dernier `/healthz` positif exact remonte au 12 décembre et servait `2d547be0f50e200a4da926d0d208ee5696ef772a`; le lecteur web ne donne pas de réponse HTTP fraîche le 13 décembre.
+4. **Résidus de marque :** instantané public montre Po Poulet NDG, cuisine et carte Somerled, 2 emplacements, `Appeler BMBD`, 3 promotions téléphoniques BMBD/NDG; PR #55 non déployée.
+5. **Catalogue :** accueil 193 vs menu 196; 17 catégories. Le feed Clover n'est pas certifié; 19 articles et 13 variantes à vérifier sans doublon après MFA.
+6. **Marketplaces :** 8 écarts Uber; magasin Skip NDG à identifier; DoorDash 27982486 interdit de lien.
+7. **Cuisine et visuels :** dernier mapping 138/198, 60 sans visuel, 4 photos principales de parts manquantes; allergènes réels à fournir par cuisine.
+8. **Fiches/choix Matt :** Google Business et Apple Maps; PP-02 Hochelaga, PP-09 périmètre 198, PP-10 libellé « dès », PP-17 API mobile. PP-11 est résolu (16 desserts exacts après retrait du Cheesecake CHOCOLAT CHIPS).
+
+Aucun courriel, achat, paiement, commande, modification Clover, secret, reset, DNS, merge ou déploiement effectué.

@@ -100,3 +100,19 @@ Relecture du site officiel et des parcours publics de Jack Le Coq, sans commande
 - Le formulaire de contact oriente les clients ayant commandé via une application tierce vers cette application, au lieu de traiter leur remboursement directement : https://jacklecoq.com/contact-2/.
 
 Écart actuel : Po Poulet possède une page `/allergens` prudente qui indique d'appeler la cuisine, mais ne dispose toujours pas d'une matrice d'allergènes vérifiée. La recommandation reste de fournir une matrice alimentée et approuvée par la cuisine, puis de structurer l'aide par canal de commande. Ne recopier ni les produits ni les prix de Jack Le Coq dans le catalogue Po Poulet. Aucun classement de ventes ou de qualité n'est déduit.
+
+## Revalidation publique — 2026-12-13
+
+Sources relues :
+- Site officiel : https://jacklecoq.com/
+- Succursale Mile End : https://jacklecoq.com/succursales/mile-end/
+- Succursale Villeray : https://jacklecoq.com/succursales/villeray/
+- Succursale Verdun : https://jacklecoq.com/succursales/verdun/
+- Contact et routage des commandes tierces : https://jacklecoq.com/contact-2/
+- Fiche Uber Eats Jarry : https://www.ubereats.com/ca/store/jack-le-coq-jarry-e/jUV-9ps5WzKSGq7eYEjI2A
+
+Le site officiel met toujours de l'avant une identité québécoise et une offre de poulet frit ou grillé, burgers, poutines et sauces maison. Les pages de succursales donnent des adresses et des horaires détaillés : Mile End, 200 rue Saint-Viateur O (11 h–23 h 30 plusieurs jours, jusqu'à 4 h du jeudi au samedi); Villeray, 618 rue Jarry E (11 h jusqu'à 4 h certains soirs); Verdun, 4501 rue Wellington (11 h–23 h 30 plusieurs jours, jusqu'à 4 h vendredi/samedi). Ces horaires sont ceux publiés par le concurrent et doivent être revalidés avant un déplacement.
+
+La fiche Uber Eats Jarry affichait 4,6 avec 7 000+ évaluations et des exemples de prix de 19,95 $ / 24,95 $ / 30,95 $ pour les trios de tenders, 18,95 $ pour un combo poulet frit et 14,95 $ pour une poutine aux tendres. C'est un instantané de plateforme tierce, pas une liste de prix garantie en restaurant ni une mesure indépendante de qualité.
+
+Le concurrent relie clairement marque, succursales, horaires, commande à emporter/livraison et information allergènes; son support demande de préciser si la commande provient du restaurant ou d'une application tierce. Pour Po Poulet, les priorités différenciantes restent une identité sans résidu BMBD, des lieux exacts, une commande réellement opérationnelle, une matrice allergènes approuvée et des visuels authentiques. Ne pas copier les prix ou les produits du concurrent.

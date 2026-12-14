@@ -312,3 +312,13 @@ La branche a reçu une autre passe documentaire après l'audit du 10 décembre :
 Le commit `58b31d7` qui portait les notes de marque et de statut a aussi reçu ses runs push `48665147748` et PR `48665158161` en SUCCESS. Le WORKLOG de la tête montre une nouvelle passe de polissage en cours par Claude/Taktak; ne pas écraser son travail. Cette reprise ChatGPT est close comme bloquée par les gates de production, pas comme projet terminé.
 
 Tentative de création du brouillon Gmail avec le destinataire `takatak@muse.ai` et le sujet exact `TERMINÉ — POPOULET.CA` : le connecteur a exigé une autorisation et l'accès a été refusé. Aucun brouillon n'a été créé et aucun courriel n'a été envoyé. Ne pas réessayer sans nouvel accès/autorisation.
+
+## Reprise finale — 2026-12-13 20:13 HNE
+
+Reprise sans recommencer de zéro : notes GitHub et les deux notes Drive PENDANT/APRÈS du 12 décembre relues. Le rapport détaillé et le prochain point de reprise sont dans [`docs/FINALISATION-2026-12-13.md`](FINALISATION-2026-12-13.md).
+
+État courant : `popoulet.ca` est servi par l'application partagée BMBD, pas par la PR #2. La PR #2 reste OPEN/DRAFT à `52f5c6f` avec CI push/PR `48958716492` et `48958719356` SUCCESS. BMBD PR #55 est OPEN/DRAFT à `069c9c5`, CI `49179571918` SUCCESS 2/2, non fusionnée/non déployée. L'instantané public garde encore les mentions NDG/BMBD et l'écart 193 accueil vs 196 menu.
+
+Le dernier SHA `/healthz` historiquement prouvé est `2d547be0f50e200a4da926d0d208ee5696ef772a` (12 décembre), pas une preuve fraîche du 13 décembre. Dernier credential gate actif BMBD #230 : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.` Les contrôles suivants sont skipped; présence actuelle inconnue.
+
+Aucun email, achat, paiement, commande, reset, secret, changement DNS, merge ou déploiement. Ne pas clore comme terminé : les gates P0 et marchand/cuisine restent ouverts.

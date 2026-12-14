@@ -57,3 +57,15 @@ Google Drive reste indisponible (plugin DISABLED_BY_ADMIN / NOT_AVAILABLE); ne p
 8. FAIT (code, 2026-12-10) : analyse Jack Le Coq + page /allergens. Reste : tableau d'allergènes réel (aucune donnée au catalogue v3 — à fournir par la cuisine).
 9. Photos des plats. 134 fiches ont une photo principale et quatre autres une photo de l’option Gâteau Complet. Contrôler les 60 fiches sans aucun visuel et les quatre parts individuelles et retrouver le manifeste nominatif de la récolte du 23 octobre, 73 plats dont 10 Po Poulet, et 8 affiches. [État par fiche](PHOTO_MAPPING_REVIEW.csv).
 10. OUVERT : PP-02 Hochelaga, PP-09 198 items, PP-10 format du prix de base, PP-11 dessert manquant (17 déclarés / 16 présents), PP-17 API mobile.
+
+## File P0 actualisée — 2026-12-13 20:13 HNE
+
+1. **Matt/mainteneur :** review et autorisation écrite de BMBD PR #55 (`069c9c5af2e190d3f5720f72ee66a04c4bf26cf6`, CI #348 / `49179571918` SUCCESS 2/2). Rester DRAFT tant que la revue n'est pas faite.
+2. **Administrateur GitHub :** configurer directement `BMBD_COOLIFY_API_TOKEN` limité à l'app `td7hwku7bjyfq5gb82fotapc`; ne jamais copier la valeur dans le chat. Dernier échec actif #230 : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.`
+3. **Opérateur autorisé :** après autorisation/merge, lancer le vrai CD et vérifier le SHA exact sur `popoulet.ca`, `www.popoulet.ca` et l'alias retenu; GET uniquement sur health, menu, catalogue mobile, Clover et terms. Aucun POST/checkout.
+4. **Matt — Clover :** session MFA; vérifier les 19 articles existants sans les recréer, rattacher les 13 variantes prouvées et compléter taxes/prix; obtenir le reçu ventilé.
+5. **Matt — livraison :** corriger les 8 écarts Uber dans le portail authentifié; confirmer l'ID Skip NDG par capture/export officiel; ne jamais lier DoorDash 27982486.
+6. **Cuisine / Matt :** retrouver les originaux et le manifeste Po Poulet; compléter 60 visuels + 4 photos principales de parts; produire et approuver la matrice allergènes.
+7. **Matt — fiches externes et décisions :** Google Business/Apple Maps; PP-02, PP-09, PP-10 et PP-17. PP-11 résolu.
+
+Po Poulet PR #2 reste OPEN/DRAFT et n'est pas la cible de production actuelle. Voir `docs/FINALISATION-2026-12-13.md`. Aucun email, achat, commande, paiement, reset, merge ou déploiement.
