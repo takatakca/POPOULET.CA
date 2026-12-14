@@ -96,3 +96,33 @@ No external email, purchase, customer order, payment, DNS change, manual Coolify
 - Google Drive still `DISABLED_BY_ADMIN / NOT_AVAILABLE / installed=false`; no Drive read, write or read-back is possible in this session.
 
 **Current verdict:** source fix commits are pushed, but CI #609 is queued and deployment is skipped. **NOT 100% LIVE.** No percentage is asserted without approved acceptance weighting. No email, order, payment, purchase, DNS change, Coolify mutation, credential/secret access or account/service reset was performed.
+
+
+## Follow-up checkpoint — 14 December 2026, 08:25 EST (13:25 UTC)
+
+### Latest source commit and CI
+
+- Current production source: `takatakca/BMBD.CA` `main` = `4f41b301fba4bfd8f45cd5dae2527bab2e55dcda`.
+- Commit `7502ef606dae11828e0bda13094444d66d0a1bc3` fixed a single Prettier lint error in the `brandCanViewLocation` function signature. CI #610 / `49296146058` then passed server build, TypeScript, lint, and the PostgreSQL schema/tenant-isolation job, but failed one stale regression assertion.
+- Exact #610 app test results: 53 test files passed, 1 failed, 4 skipped; 402 tests passed, 1 failed, 14 skipped. Failure: `src/components/home/__tests__/popoulet-brand-isolation.test.ts` expected the previous `brandKitchenOptions(brand)` and `visibleLocationIds` route implementation. The current route correctly calls `brandCanViewLocation(brand, loc.id)`. The test had not been updated with the route refactor.
+- Corrected the test and committed `4f41b301fba4bfd8f45cd5dae2527bab2e55dcda`: it now asserts the route uses `brandCanViewLocation`, throws 404 for a non-owned location, accepts `loc-saint-leonard`, and rejects `loc-ndg-somerled`.
+- Current exact-main CI #611 / `49296814505` is **QUEUED** on the exact current SHA `4f41b301...`; both app and PostgreSQL jobs are queued, with no runner steps or test results yet.
+
+### Deployment state
+
+- Coolify workflow #550 / `49296579518` for SHA `7502ef60...` is **SKIPPED** because the corresponding source CI #610 failed. It did not reach secret validation, Dockerfile synchronization, Coolify deploy request, or live proof.
+- No workflow has yet deployed SHA `4f41b301...`. Current Coolify credential state is not known. Historical #323 missing-token failure remains historical only and is not proof of current secret state.
+- The code-only CI fixes and test changes remain on application `main`; the official release workflow remains fail-closed.
+
+### Public evidence / other gates
+
+- The latest public page observations remain the prior crawl: homepage still shows Po Poulet NDG / NDG-Somerled wording; `/locations` still has BMBD title and NDG; NDG direct details and Saint-Léonard detail remain BMBD branded. The production app has not been updated.
+- The homepage/menu catalogue count difference (193 vs 196) still needs rechecking after deployment. Source notes explain three BMBD-only phone pickup offers are excluded for franchises, so the post-release expected Po Poulet count should be 193 if no other changes intervene.
+- The deployment gate requires exact SHA health for the four brand hosts and checks the Po Poulet root/index/detail routes, with NDG detail 404 and Saint-Léonard title/address proof.
+- Po Poulet checkout remains intentionally read-only at Saint-Léonard until a verified ordering provider and durable order configuration exist. Keep checkout disabled; do not create an order/payment to test.
+- GitHub test log shows mocked Clover API failures (missing config and 401) inside unit tests; these are **test fixtures**, not production credential evidence. The previous production Clover 503 probe remains old and the current public reader cannot retrieve the feed or health endpoints.
+- The shared app design note says each franchise home is a PPP clone with only logo/name changes; the main shared menu catalogue is intentional. Do not shrink/change it to Po Poulet-only items without an explicit owner decision. The Po Poulet-specific menu/store configuration is separate.
+- `/terms` remains an earlier HTTP 404 observation; no final legal terms or Loi 25 approval was found. Do not publish draft terms without approved content.
+- Google Drive remains `DISABLED_BY_ADMIN`, policy `NOT_AVAILABLE`, `installed=false`. No Drive write/read-back was possible.
+
+**Current verdict:** source fixes are on `main`; exact-main CI #611 is pending; production remains on the old build. **NOT 100% LIVE.** No weighted project percentage is asserted because no approved acceptance weighting exists. No email, order, payment, purchase, DNS edit, manual Coolify change, credential/secret access, account reset, sign-out, or disconnect was performed.
