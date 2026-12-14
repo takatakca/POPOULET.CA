@@ -201,3 +201,98 @@ No external email, purchase, customer order, payment, DNS change, manual Coolify
 - BMBD PR #55 reste CLOSED / MERGED (beb82694f5e6848d0394cd25641eba28e87f2320). Aucun résultat de CI n'est encore disponible sur le tip BMBD courant; le seul succès CI #612 cité plus haut est sur un SHA antérieur.
 - La branche Po Poulet taktak/site-v1 reste à 1b0a4b0770989a38c81ce522733cb02e73ae50a5; PR #2 demeure OPEN/DRAFT/non fusionnée et ses runs #178/#179 demeurent SUCCESS sur ce HEAD. Le tip de POPOULET.CA/main après cet append sera un commit de documentation uniquement.
 - NON FINALIZED. La prochaine lecture doit reprendre sur le tip BMBD exact et attendre CI #615 ou un run du tip qui le remplace; ne pas inférer LIVE du merge BMBD #55, d'un CI précédent, ou d'un workflow de release SKIPPED.
+
+
+## Successor slot 8/15 — angle B — audit public, sécurité, SEO, accessibilité et performance
+**Checkpoint : 14 décembre 2026, ~08:46 EST — Taktak**
+**Verdict : NON FINALISÉ.** Contrôles en lecture seule; aucune action sur la production.
+
+### 1. Périmètre et séparation de l'angle A
+
+- Dépôt marque/note : [takatakca/POPOULET.CA](https://github.com/takatakca/POPOULET.CA), branche main. Le relevé d'angle A du slot 3/15 est déjà présent dans cette note, avec son addendum de réconciliation et le correctif de nom de dépôt; cette passe ne le réécrit pas et ne reprend pas ses vérifications de catalogue, médias, marchand, ni la revue de la PR #2.
+- PR #2 reste OPEN / DRAFT, branche taktak/site-v1, dernier HEAD observé 1b0a4b0770989a38c81ce522733cb02e73ae50a5; ni fusion ni autorisation de déployer. Aucun changement à la PR.
+- Le domaine https://popoulet.ca/ est servi par l'application multi-marque partagée du dépôt [takatakca/BMBD.CA](https://github.com/takatakca/BMBD.CA). Ne jamais déployer POPOULET.CA comme application, déplacer DNS, ni prendre les changements BMBD pour une décision Po Poulet.
+- PR BMBD #55 est CLOSED / MERGED, merge commit beb82694f5e6848d0394cd25641eba28e87f2320. Le dernier commit de code applicatif vérifié au cours de l'inspection est 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0. Les commits BMBD plus récents examinés sont des mises à jour de notes uniquement : main a atteint 1d514f368af514a1f5084d9b382d7429e353ea7f (HANDOFF.md, STATUS.md, TASK-QUEUE.md, WORKLOG.md). Run CI #612 / 49297102635 est SUCCESS sur 187046c6; #613 / #614 annulés lors du remplacement de SHA; #615 / 49300645970 est QUEUED au contrôle courant. Le déploiement #553 / 49300525899 et #554 / 49300666478 sont SKIPPED.
+
+### 2. Cycles de vérification indépendants, en lecture seule
+
+1. Identité et notes : relu le README, LIVE-STATUS-2026-12-14 et les commits de POPOULET.CA; confirmé l'architecture runtime BMBD et l'angle A déjà noté.
+2. PR angle A : relu PR #2; OPEN / DRAFT, pas de fusion. Aucun travail existant d'angle A n'est revendiqué comme angle B.
+3. Provenance runtime : relu README Po Poulet et main BMBD; confirmé l'application partagée.
+4. Source/CI : vérifié main BMBD, le dernier commit applicatif 187046c6 et CI #612 SUCCESS (deux jobs réussite).
+5. Déploiement : vérifié le job Coolify #552 / 49297518670; échec au contrôle du secret, étapes de synchronisation / mise en file / observation ignorées. Message exact : "Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret."
+6. Santé de version : le journal du même run observe bmbd.ca /healthz avec status=ok mais commit 2d547be0f50e200a4da926d0d208ee5696ef772a, au lieu du SHA attendu 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0. C'est une ancienne version servie, pas une panne globale. Le workflow n'a pas établi le SHA live Po Poulet.
+7. Accueil https://popoulet.ca/ : contenu lisible; le titre visible est Po Poulet, mais le sélecteur / contenu de recherche et la prévisualisation mobile comportent encore NDG; l'accueil annonce 193 articles. Le contenu cite encore une cuisine NDG/Somerled.
+8. Index https://popoulet.ca/locations : titre de page "Bin Molle & Bin Dure Locations"; les fiches listent NDG et Saint-Léonard.
+9. Route NDG https://popoulet.ca/locations/ndg : page directe consultable; titre "Bin Molle & Bin Dure NDG", adresse 6280 Av. Somerled. Elle ne devrait pas être accessible sur le domaine Po Poulet.
+10. Route Saint-Léonard https://popoulet.ca/locations/saint-leonard : adresse et téléphone correspondent à Po Poulet Saint-Léonard, mais titre et sous-titre visibles restent "Bin Molle & Bin Dure".
+11. Menu https://popoulet.ca/menu : 17 catégories et 196 produits; titre "Full menu | Po Poulet Montréal" alors que le contenu lu est en français. L'accueil annonce 193, écart de 3 articles.
+12. Lien d'itinéraire depuis l'accueil : la destination Google Maps porte l'identité Bin Molle & Bin Dure et 6280 Av. Somerled, donc renvoi croisé erroné.
+13. Soutien https://popoulet.ca/support : indique que les messages de support et l'historique des commandes ne sont pas encore reliés à cette marque; renvoie vers téléphone / plateforme.
+14. FAQ https://popoulet.ca/faq : indique que les réponses propres à la franchise sur commandes, prix, fidélité et cartes-cadeaux ne sont pas encore vérifiées.
+15. Cartes-cadeaux https://popoulet.ca/gift-cards : précise que disponibilité et conditions ne sont pas confirmées et qu'aucun achat/émission/envoi n'est possible ici.
+16. robots/sitemap/health : lectures directes tentées sur https://popoulet.ca/robots.txt, /sitemap.xml, /healthz et www.popoulet.ca/healthz; l'outil web retourne Internal Error. L'accès direct du conteneur a échoué à la résolution DNS ("curl: (6) Could not resolve host: popoulet.ca"). Ceci décrit une limite de ces outils; ne prouve ni une panne DNS publique ni les statuts HTTP des endpoints.
+17. En-têtes HTTP : aucune réponse d'en-têtes réels n'a pu être collectée; aucune conclusion sur les en-têtes edge/CDN ou ceux servis en production.
+18. Accessibilité et mobile : lecture du texte public et revue ciblée des composants de source effectuées; aucun test navigateur clavier/tactile, lecteur d'écran, zoom, contraste automatisé ou viewport mobile réel n'a été réalisé.
+19. Performance : essai de lecture PageSpeed Insights mobile non accessible dans cet environnement; aucune métrique LCP, INP, CLS, poids total réseau ou score Lighthouse n'est affirmée.
+20. Sources sitemap/SEO/sécurité relues dans BMBD.CA au SHA de code 187046c6; ces constats sont des constats de code, pas une preuve que cette version est en production.
+
+### 3. Inspection ciblée du code source (distincte de la preuve LIVE)
+
+- Filtrage des succursales : src/lib/brand/selected-location.ts définit l'allowlist par marque; src/routes/locations.$slug.tsx appelle brandCanViewLocation et retourne notFound quand l'emplacement n'appartient pas à la marque; src/routes/locations.index.tsx filtre ses cartes avec les kitchens déclarées. Le code actuel limite Po Poulet à Saint-Léonard, mais l'ancienne page publique reste visible : correctif source non livré.
+- Risque SEO sitemap : src/routes/sitemap[.]xml.ts crée la liste de franchise à partir de toutes les restaurantLocations dont le lifecycleStatus est open, sans filtrer la liste par brandKitchenOptions. Le code source pourrait donc inclure /locations/ndg dans le sitemap Po Poulet alors que le loader de la route détail est conçu pour le refuser. Corriger la sélection brand-scoped avant de revendiquer un sitemap conforme. Réponse publique /sitemap.xml non vérifiée.
+- Canonical et titres : le code des routes accueil/index/détail fournit les liens canonical et les meta Open Graph; la lecture publique ne permet pas d'inspecter les balises effectives. src/lib/brand/menu-seo.ts donne un titre anglais générique à la plupart des marques, ce qui concorde avec le titre anglais observé sur le menu français. Localiser le titre et l'Open Graph selon lang.
+- Robots : src/routes/robots[.]txt.ts génère un robots.txt dépendant du domaine, avec exclusion des prévisualisations et des chemins sensibles; publication effective et contenu HTTP restent non confirmés.
+- Sécurité : src/lib/security/http-response-headers.server.ts applique au niveau de l'application nosniff, Referrer-Policy strict-origin-when-cross-origin, X-Frame-Options SAMEORIGIN, CSP frame-ancestors 'self', no-store pour API/chemins privés et X-Robots-Tag pour chemins privés. HSTS et Permissions-Policy ne sont pas définis dans ce helper; la couche proxy/CDN n'a pas été vérifiée. Pas de scan d'intrusion.
+- A11y : le composant PoPouletFraudAlert utilise role=alertdialog, aria-modal, aria-labelledby, une fermeture Escape et un bouton Fermer étiqueté. Aucun verrouillage/restauration du focus n'est visible dans ce composant; un test clavier/lecteur d'écran est requis avant certification.
+- Média / performance source : le composant LocationsSection conserve encore storefront = "" comme emplacement réservé à la photo officielle. Les assets source observés incluent logo WebP 17 074 octets, PNG 80 490 octets et image OG JPG 68 200 octets; ils ne prouvent pas les assets réellement servis.
+- Aperçu mobile : le texte public contient encore une prévisualisation affichant Po Poulet NDG / panier 0; elle ne doit pas être présentée comme un test de l'application mobile réelle.
+
+Liens de source (code, SHA 187046c6) :
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/lib/brand/selected-location.ts
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/routes/locations.index.tsx
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/routes/locations.$slug.tsx
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/routes/sitemap%5B.%5Dxml.ts
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/routes/robots%5B.%5Dtxt.ts
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/lib/brand/menu-seo.ts
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/lib/security/http-response-headers.server.ts
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/components/security/po-poulet-fraud-alert.tsx
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/components/home/locations-section.tsx
+- https://github.com/takatakca/BMBD.CA/blob/187046c6c61ef1856f1e21f04b423d5f8f4ef0e0/src/components/home/app-preview.tsx
+
+### 4. Correctifs préparés — aucun changement de code/production appliqué
+
+Priorité P0 — blocage de release :
+1. L'administrateur GitHub/autorité Coolify doit régler le secret requis via le chemin autorisé, sans jamais transmettre ou exposer sa valeur dans un chat. Rejouer seulement le workflow officiel après CI verte et autorisation requise. Le message exact reste : "Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret."
+2. Après déploiement autorisé, exiger le SHA exact /healthz sur bmbd.ca, www.bmbd.ca, popoulet.ca et www.popoulet.ca et les preuves de non-régression BMBD. Aucune prétention LIVE avant preuves.
+
+P1 — identité et routes Po Poulet :
+3. Exclure NDG de tous les sélecteurs, aperçus mobiles, listes, liens, itinéraires, metadata et surfaces Po Poulet; confirmer le seul local Saint-Léonard.
+4. Obtenir HTTP 404 sur /locations/ndg pour Po Poulet; corriger le titre, description, partage social et données structurées de /locations et /locations/saint-leonard afin qu'ils disent Po Poulet, pas Bin Molle & Bin Dure.
+5. Corriger le lien Google Maps NDG pour qu'aucun lien NDG ne soit affiché sous Po Poulet; vérifier la destination du seul local approuvé.
+6. Réconcilier 193 produits accueil vs 196 menu à partir de la source catalogue autorisée; ne pas supprimer/ajouter d'articles ou changer les prix pour masquer l'écart.
+7. Corriger le générateur sitemap pour l'allowlist de chaque marque et valider son XML public; vérifier la canonical et robots sur les hôtes réels.
+
+P2 — SEO, sécurité, accessibilité, performance :
+8. Localiser titres/descriptions/Open Graph pour le français, l'anglais et l'espagnol; inspecter canonical, hreflang (si applicable), schema.org, sitemap et robots en HTTP.
+9. Mesurer les vrais en-têtes HTTP à la périphérie (HSTS, CSP complète compatible, Permissions-Policy, X-Content-Type-Options, Referrer-Policy, X-Frame-Options) et vérifier le cache privé; ne pas imposer une CSP plus stricte sans valider cartes, polices, iframes et fournisseurs.
+10. Tester WCAG 2.2 AA sur mobile et bureau : clavier/focus/piège et restitution du focus dans l'alertdialog, labels et erreurs de formulaires, ordre de titres, alt, contraste, zoom, mouvement réduit et cible tactile.
+11. Remplacer le placeholder photo de succursale par un visuel officiel approuvé; mesurer Lighthouse/PageSpeed mobile LCP, INP, CLS, JS/CSS, images, cache et réseau avant d'optimiser.
+12. Vérifier réellement les parcours d'aide/FAQ/cartes-cadeaux et leur propriétaire sans tester de commande, paiement, remboursement ou opération commerciale.
+
+### 5. Drive, restrictions et résultat
+
+- Google Drive reste DISABLED_BY_ADMIN / NOT_AVAILABLE / installed=false dans les notes projet. La recherche de bibliothèque et la découverte des connecteurs de cette session n'ont fourni aucun moyen disponible de lire/écrire Drive. Aucun sync ni read-back Drive réalisé.
+- Aucun courriel envoyé. Aucun achat, paiement, commande, action de compte marchand, secret lu/copier/modifié, écriture de production, DNS, Coolify, redémarrage, déploiement, suppression, fusion ou décision de Matt supposée.
+- Aucune mesure PageSpeed, aucun test complet de navigateur mobile, aucune inspection réelle d'en-têtes HTTP, aucune preuve exacte du SHA public Po Poulet; ces points restent explicitement UNVERIFIED.
+- Pas de pourcentage global : aucun modèle de pondération approuvé. **NON FINALISÉ — 100% LIVE non atteint.**
+
+### 6. File suivante / handoff
+
+1. Maintenir PR #2 OPEN / DRAFT; l'angle B ne donne aucune autorisation de fusionner cette PR ni de déployer POPOULET.CA.
+2. Obtenir la résolution administrative autorisée du secret Coolify, puis relire CI sur la tête BMBD courante (au dernier contrôle 1d514f368af514a1f5084d9b382d7429e353ea7f, run #615 QUEUED; le commit est documentation-only) et du vrai code applicatif; ne pas contourner le contrôle.
+3. Déploiement uniquement via workflow officiel après approbations, puis exact-SHA GET sur les quatre hôtes et preuves de routes brand-scoped.
+4. Corriger P1 sitemap/NDG/identité/metadata et faire une relecture publique complète; ensuite P2 en-têtes, WCAG et performance mesurée.
+5. Quand Drive sera réactivé par l'administrateur, synchroniser cette note et confirmer un read-back. Ce checkpoint n'a pas eu de synchronisation Drive.
+
+— Taktak | Successor slot 8/15 | Angle B | NON FINALISÉ
