@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+.output
+.nitro
+.tanstack
+.vinxi
+dist
+*.log
+.env
+.env.*
+!.env.example
