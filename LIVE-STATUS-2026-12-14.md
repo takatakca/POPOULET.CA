@@ -459,3 +459,58 @@ Aucun courriel ou brouillon, achat, paiement, vraie commande, connexion à un co
 À inscrire après l'écriture : relecture immédiate du fichier et des SHAs/PR/CI/déploiement et des routes publiques; aucune revendication ne sera basée uniquement sur le succès CI. **Verdict maintenu : NON FINALISÉ.**
 
 — Taktak | Refill successor | Po Poulet only | 14 décembre 2026
+
+
+### Seconde passe terminée — read-back indépendant après la première écriture — 14 décembre 2026, ~08:56 EST
+
+**Confirmation de l'écriture précédente :** read-back intégral de cette note sur main, blob SHA 254f5d8e0c0fdde2d31f666289c5a9dd7d3285ad; le claim « Refill successor — 14 décembre 2026 » et le message Coolify exact y sont présents. Commit de la première écriture : 0a24211c98832fd013ea576773fcedb6fe5f08f4.
+
+**Seconde passe, lectures séparées (toutes read-only; aucun merge, CD, secret ou compte touché) :**
+1. Relecture intégrale du fichier de continuité après commit : SHA ci-dessus, claim et texte de blocage présents.
+2. Relecture indépendante des métadonnées de POPOULET.CA : même dépôt public/non archivé, main par défaut, permissions disponibles confirmées.
+3. Relecture du commit main : 0a24211c98832fd013ea576773fcedb6fe5f08f4, message docs(popoulet): record refill successor verification and queue.
+4. Relecture des branches : main au commit documentaire ci-dessus; taktak/site-v1 toujours 1b0a4b0770989a38c81ce522733cb02e73ae50a5.
+5. Relecture de la collection PR : seule PR ouverte observée = #2.
+6. Relecture de la ressource REST PR #2 : OPEN/DRAFT, dirty/non-mergeable, même HEAD/base, 125 commits, 938 fichiers.
+7. Relecture indépendante des revues PR #2 : deux commentaires, aucun APPROVED.
+8. Relecture des derniers commits PR #2 : aucun changement de HEAD observé, même tête de branche.
+9. Relecture du workflow run #179 : COMPLETED/SUCCESS, HEAD exact 1b0a4b0770989a38c81ce522733cb02e73ae50a5.
+10. Relecture distincte des étapes du job #179 : toutes les étapes attendues SUCCESS.
+11. Relecture du HEAD BMBD.CA/main : celui-ci avait avancé à 4a721eb8e683ec62bc5b5e6798c9f414d70c51fb après la note initiale.
+12. Nouveau compare BMBD depuis le dernier SHA de code 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0 : 12 commits en avance, 0 en retard; fichiers modifiés uniquement documentaires.
+13. Relecture du run runtime CI #622 : COMPLETED/SUCCESS sur 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9.
+14. Relecture distincte des deux jobs #622 : PostgreSQL/schema/isolation SUCCESS et typecheck/lint/tests/server build SUCCESS.
+15. Relecture du workflow Coolify #559 : COMPLETED/SKIPPED.
+16. Relecture indépendante du workflow Coolify #560 : COMPLETED/SKIPPED.
+17. Relecture indépendante du workflow Coolify #561 : COMPLETED/SKIPPED.
+18. Relecture du workflow historique Coolify #552 : FAILURE sur le SHA 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0.
+19. Relecture de src/config/brands.ts : même SHA c4280a66245ca61b77cd21d91f7bfab82d5bb28d; seule cuisine st-leonard; DoorDash store 34494017 toujours live:false.
+20. Relecture de src/routes/sitemap[.]xml.ts : même SHA a547eff847a7e561ae3e93a756f1fff8ab9a29ce; aucune fonction brandKitchenOptions/filtre allowlist dans la construction actuelle de la liste franchise.
+21. Relecture de src/lib/security/http-response-headers.server.ts : même SHA 1d2e13ddf2ffe61c1d7d6c3bcb7996028cde453f.
+22. Relecture de src/lib/brand/menu-seo.ts : même SHA 924d60fb45fcc1b8a0f5c73dbce24a895f4fb566.
+23. Relecture de src/components/security/po-poulet-fraud-alert.tsx : même SHA f5cfeb0634edbd168ea92f30dcb107a46ee0780e.
+24. Relecture de src/components/home/locations-section.tsx : même SHA d6a035c9bb3508276b9222faad9aff1281e4e3c3; placeholder photo vide toujours présent.
+25. Nouvelle recherche de Google Drive : même état DISABLED_BY_ADMIN / NOT_AVAILABLE / installed=false.
+26. Relecture complète du journal du job Coolify #552 : les deux chaînes exactes d'erreur et d'écart SHA rapportées plus haut sont toujours présentes.
+27. Nouvelle lecture de la page d'accueil : mêmes contradictions (NDG/Somerled/BMBD et compteurs).
+28. Nouvelle lecture de /locations : mêmes deux emplacements, titre BMBD.
+29. Nouvelle lecture de /locations/saint-leonard : même titre/sous-titre BMBD malgré l'adresse Po Poulet correcte.
+30. Nouvelle lecture de /menu : même titre anglais, 17 catégories et 196 produits.
+31. Relecture du lien d'itinéraire NDG : destination littérale Bin Molle & Bin Dure, 6280 Av. Somerled, Montréal QC H3X 2B6.
+32. Relecture du lien d'itinéraire Saint-Léonard : destination 5839 Rue Jean-Talon E, Saint-Léonard QC H1S 1M4.
+33. Relecture de /support : les messages et l'historique des commandes ne sont pas reliés à cette marque.
+34. Relecture de /faq : les réponses propres à cette franchise sur commandes, prix, fidélité et cartes-cadeaux ne sont pas confirmées.
+35. Relecture de /gift-cards : disponibilité et conditions non confirmées; aucun achat/émission/envoi disponible sur cette page.
+
+**Changement documentaire intercurrent observé :** pendant cette seconde passe, le HEAD partagé BMBD est passé à 4a721eb8e683ec62bc5b5e6798c9f414d70c51fb, commit « docs(bmbd): record angle C second-pass verification results ». Le nouveau compare compte maintenant 12 commits doc-only depuis 187046c6; le fichier supplémentaire PUBLIC-AUDIT-ANGLE-C-2026-12-14.md est documentaire. C'est une modification du dépôt partagé par son propre suivi BMBD, constatée seulement; aucune partie de ce travail n'est revendiquée comme livraison Po Poulet, aucun document BMBD n'a été touché dans cette reprise.
+
+**Limites et erreurs garées :**
+- Le batch trop large de la vérification a retourné exactement « Code Mode exceeded the maximum number of tool calls. » Ce batch n'a pas produit de résultat; les lectures ont été reprises en lots plus petits et les résultats ci-dessus proviennent des lectures complétées.
+- Aucun Coolify HTTP 503 n'a été observé dans les runs consultés; le blocage actuel de cette relève reste la preuve historique du run #552 (secret manquant + SHA public ancien), et les workflows #559–#561 sont SKIPPED.
+- Le journal historique #558 mentionné dans les anciennes notes rapportait « Clover menu HTTP 503 » et « /terms HTTP 404 » à une date antérieure. Ceci concerne le feed Clover / les conditions sur une ancienne observation, pas un nouveau Coolify 503; ni Clover ni /terms n'ont reçu de statut HTTP frais dans cette passe.
+- Les erreurs de lecteur web sur /robots.txt, /sitemap.xml et /healthz ne révèlent pas de statut HTTP; ne pas les transformer en preuve de panne.
+- Aucune décision de Matt ni autorisation de déployer n'a été observée ou supposée.
+
+**Verdict après seconde passe : NON FINALISÉ.** Les constats publics restent incompatibles avec la configuration Saint-Léonard seulement; PR #2 reste draft/dirty; l'app runtime a une CI documentaire verte, mais pas de déploiement Coolify confirmé ni de preuve d'exact-SHA public. Drive toujours bloqué par politique admin. La note Po Poulet n'établit ni 100% LIVE ni un pourcentage inventé.
+
+— Taktak | Refill successor second verification | Po Poulet only | 14 décembre 2026
