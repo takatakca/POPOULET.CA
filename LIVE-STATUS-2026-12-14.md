@@ -191,3 +191,13 @@ No external email, purchase, customer order, payment, DNS change, manual Coolify
 - Chevauchement confirmé avec le workstream BMBD `successor slot 5/15 — angle A`; aucune action de ce workstream n'a été répétée ici. L'angle Po Poulet reste slot 3/15 et se termine à la mise à jour documentaire de ce dépôt, PR #2 toujours OPEN/DRAFT et CI #178/#179 toujours SUCCESS sur `1b0a4b0...`.
 - État des notes après ce delta : Drive reste `DISABLED_BY_ADMIN / NOT_AVAILABLE / installed=false`; aucune synchro possible. Pas de mutation production/Coolify, pas de merge Po Poulet, pas de workflow manuel, email, achat, paiement, commande, reset, accès secret ou changement DNS.
 - **Final du checkpoint : NON FINALIZED.** Au prochain passage, lire d'abord `BMBD.CA/main` et le résultat de CI #614 (ou le run du tip courant si main avance encore); garder le déploiement bloqué tant que l'administrateur n'a pas résolu le credential gate par la voie autorisée; ne pas déployer `POPOULET.CA`; relire PR #2 et comparer sa base `e28d883...` à main avant toute décision.
+
+
+## Dernier delta BMBD observé avant clôture (14 décembre 2026)
+
+- La dernière lecture du runtime partagé a trouvé BMBD.CA/main à 1d514f368af514a1f5084d9b382d7429e353ea7f, commit documentaire « docs(bmbd): clarify superseded mobile PR scope ». Il précise la portée des PR mobiles superseded dans les notes BMBD; aucun code applicatif Po Poulet ni déploiement n'est contenu dans ce diff.
+- CI exact du tip 1d514f3... : run #615 / 49300645970, PUSH / main, QUEUED. Les runs #613 / 49300238535 sur 9e1e90b... et #614 / 49300486839 sur 7fbf5cc... sont CANCELLED après les avancées successives de main.
+- Workflow release #554 / 49300666478 sur 1d514f3... : COMPLETED / SKIPPED; aucun déploiement. #553 sur le parent documentaire a également été SKIPPED. L'échec exact du gate credential reste celui du run #552 et n'est pas résolu par ces notes.
+- BMBD PR #55 reste CLOSED / MERGED (beb82694f5e6848d0394cd25641eba28e87f2320). Aucun résultat de CI n'est encore disponible sur le tip BMBD courant; le seul succès CI #612 cité plus haut est sur un SHA antérieur.
+- La branche Po Poulet taktak/site-v1 reste à 1b0a4b0770989a38c81ce522733cb02e73ae50a5; PR #2 demeure OPEN/DRAFT/non fusionnée et ses runs #178/#179 demeurent SUCCESS sur ce HEAD. Le tip de POPOULET.CA/main après cet append sera un commit de documentation uniquement.
+- NON FINALIZED. La prochaine lecture doit reprendre sur le tip BMBD exact et attendre CI #615 ou un run du tip qui le remplace; ne pas inférer LIVE du merge BMBD #55, d'un CI précédent, ou d'un workflow de release SKIPPED.
