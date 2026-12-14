@@ -1,79 +1,81 @@
-# Po Poulet — live status and production handoff
+# Po Poulet — live status and release handoff
 
-**Checkpoint:** 14 December 2026, 07:50 EST (12:50 UTC)  
-**Verdict:** **NOT 100% LIVE — source fix merged; production release not yet proven.**
+**Checkpoint:** 14 December 2026, 08:11 EST (13:11 UTC)  
+**Current verdict:** **NOT 100% LIVE — fixes are in the production source branch, but deployment and exact-SHA production proof have not completed.**
 
-## Correct production source
+## 1. Production architecture
 
-This repository (takatakca/POPOULET.CA) is the brand information/handoff repository. It is **not** the source repository currently serving the public site.
+- Public domain: https://popoulet.ca/
+- Brand documentation repository: https://github.com/takatakca/POPOULET.CA
+- Actual production runtime repository: https://github.com/takatakca/BMBD.CA
+- The public domain is served by a shared multi-brand Coolify application in BMBD.CA. Do not deploy this documentation repo as a runtime, repoint the domain, or change DNS.
+- Po Poulet is configured in the shared runtime for Saint-Léonard only: 5839 Rue Jean-Talon E, Montréal, QC H1S 1M4. Do not present the NDG kitchen for Po Poulet.
 
-The public domain https://popoulet.ca/ is served from the shared application in takatakca/BMBD.CA. Do not deploy this repository as a replacement runtime or change domain routing.
+## 2. Source changes completed
 
-## Change delivered to GitHub
+### PR #55 — initial Po Poulet isolation
 
-- Po Poulet brand-isolation PR: https://github.com/takatakca/BMBD.CA/pull/55
-- PR #55 merged on 14 December 2026.
-- Merge commit / current main at merge: beb82694f5e6848d0394cd25641eba28e87f2320.
-- Source branch head: 9577e81d550167c71e460e616bf990e52b1d5c5f.
-- Exact-head CI: run #358 / 49193576250, **SUCCESS 2/2**. Both jobs succeeded: typecheck/lint/tests/server build and PostgreSQL schema/tenant isolation.
-- Fix scope: Po Poulet location allowlist (Saint-Léonard only), per-brand phone/support/metadata, remove inherited BMBD offers and labels, hide unsupported direct checkout/cart paths, server-side order-creation guard, Po Poulet brand artwork, and regression tests.
-- The merge did not itself prove a production deployment.
+- PR: https://github.com/takatakca/BMBD.CA/pull/55
+- Merged commit: `beb82694f5e6848d0394cd25641eba28e87f2320`
+- PR head: `9577e81d550167c71e460e616bf990e52b1d5c5f`
+- Exact PR-head CI #358 / run ID `49193576250`: **SUCCESS 2/2** (application build/type/lint/tests and PostgreSQL schema/tenant isolation).
+- Work included Po Poulet location allowlist, brand-specific contact and support copy, isolation from BMBD promotions and metadata, disabled unsupported checkout/cart paths and server-side order guards.
 
-## Fresh public page review
+### Follow-up main commits
 
-Anonymous page reads on 14 December 2026:
+The branch has advanced through these exact commits; the current `main` SHA is **`ea0730f84643012bea1a12ac115064512f0cf053`**.
 
-| URL | Result |
+- `52e9f4291d7209abf4e059a1712e9a63d6741cb4`: aligns category product-card read-only behavior with the actual integrated-cart gate; updates the source-derived menu verifier; extends release proof to Po Poulet apex/www homepage and location index.
+- `078bed7fe86898a259e8f88eebf4d9f104251b7f`: adds one shared `brandCanViewLocation` allowlist predicate to the direct location-detail route; adds tests that Po Poulet allows Saint-Léonard but rejects NDG; adds live checks that Po Poulet NDG detail is HTTP 404 and Saint-Léonard detail is Po Poulet-branded HTTP 200.
+- `c79be63e153b4a35eba2a2442f053993853388f1`: fixes title-regex escaping in the live proof and adds unknown-location rejection coverage.
+- `ea0730f84643012bea1a12ac115064512f0cf053`: fixes raw-string anchors in the Python deployment-safety tests and adds a fail-closed test for a brand with no declared public kitchen.
+
+The current release workflow requires exact `/healthz` commit proof on BMBD apex/www and Po Poulet apex/www, plus Po Poulet homepage/index/detail-route identity checks. It continues to use the existing fail-closed Coolify secret guard.
+
+## 3. Fresh public production evidence — 14 December 2026, ~08:11 EST
+
+Public page reads are successful, but the content is still the old build and does not reflect the merged source fixes.
+
+| URL | Fresh public observation |
 |---|---|
-| https://popoulet.ca/ | Page readable. H1 is Po Poulet; header says Saint-Léonard, but the page still exposes a “Po Poulet NDG” selector, says direct ordering is from the NDG/Somerled kitchen, lists two open locations including NDG, and shows BMBD-derived support wording. The fix is not yet reflected in LIVE. |
-| https://popoulet.ca/locations | Page readable, but still lists Notre-Dame-de-Grâce / 6280 Av. Somerled and Saint-Léonard / 5839 Rue Jean-Talon E; page title still says “Bin Molle & Bin Dure Locations”. |
-| https://popoulet.ca/menu | Page readable; 17 categories and 196 products. |
-| Homepage catalogue counter | 193 products — discrepancy versus the menu page's 196. |
+| https://popoulet.ca/ | Homepage is readable. Still displays “Po Poulet NDG” in the location selector and mobile app preview, and says pickup/delivery is directly from the NDG/Somerled kitchen. Header also displays Saint-Léonard. |
+| https://popoulet.ca/locations | Page title is still “Bin Molle & Bin Dure Locations”. It lists Notre-Dame-de-Grâce / 6280 Av. Somerled and Saint-Léonard / 5839 Rue Jean-Talon E. |
+| https://popoulet.ca/locations/ndg | Direct route is still reachable and returns a BMBD-branded NDG page for 6280 Av. Somerled. For Po Poulet this route must be 404. |
+| https://popoulet.ca/locations/saint-leonard | Direct route is readable but title/body still say “Bin Molle & Bin Dure — Saint-Léonard”; expected brand is Po Poulet. |
+| https://popoulet.ca/menu | Page is readable and advertises 17 categories / 196 products. |
+| Homepage counter | Displays 193 products, a three-product discrepancy versus the menu page. |
 
-The domain is rendering pages, but these are content observations, not an exact-SHA health proof.
+These are content observations from the public reader, not HTTP-status/health/SHA certification. The production site is reachable; it is simply still serving stale cross-brand content. Do not interpret this as a global site outage.
 
-## Health, API and deployment evidence
+## 4. CI and deployment state
 
-- The latest recorded independent anonymous probe in the shared repository (14 Dec, 07:41 EST; CI test-only run #558 / 49288416942) reported the following **at that earlier checkpoint only**: bmbd.ca/healthz and www.bmbd.ca/healthz HTTP 200 but serving old SHA 2d547be0f50e200a4da926d0d208ee5696ef772a; mobile catalog HTTP 200 / 193 items / 17 categories / 18 brands; checkout flags onlineOrdering=false, card=false, interac=false; public Clover menu HTTP 503; /terms HTTP 404. This is not a measurement taken after the merge.
-- Current merged main SHA: beb82694f5e6848d0394cd25641eba28e87f2320.
-- Main CI run #582 / 49289993920: push on the merge SHA, currently **PENDING with zero jobs exposed**. A prior main CI run #573 / 49289756922 on SHA f33a54fb708f92f96de0397436737697b004af33 still had a PostgreSQL job in progress and occupied the shared main-branch concurrency slot when checked.
-- Coolify workflow runs #518 / 49290002878 and #519 / 49290064253: both **SKIPPED**. The deploy job was skipped before the credential check; these runs do not establish whether the Coolify secret currently exists.
-- Historical credential proof in the shared release notes: run #323 / 49212454408 failed with “Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.” This is historical; current secret status is unknown. Never read, request, copy, or bypass the secret gate.
-- This execution environment currently cannot resolve popoulet.ca, www.popoulet.ca, or bmbd.ca via curl (DNS resolution error before HTTP). The web reader can still read public pages but cannot expose current API status codes. Do not interpret this local resolver failure as a global outage.
+- Main CI #598 / run ID `49291729756` on `52e9f429...`: **FAILURE** in the offline deployment-safety Python tests because two tests expected the old workflow step name and had incorrectly escaped newline delimiters. The app build, TypeScript and lint passed; the main application test suite passed **401 tests** (54 test files passed, 4 test files / 14 tests skipped); PostgreSQL/schema/tenant-isolation passed, including durable Clover-order and courier-dispatch tests under a limited DB role.
+- Main CI #606 and #607 were superseded/cancelled as follow-up changes were pushed.
+- Current main CI #608 / run ID `49294035166`, exact SHA `ea0730f84643012bea1a12ac115064512f0cf053`: **PENDING / jobs queued** at this checkpoint. No successful exact-main CI result has been observed for this SHA yet.
+- Coolify workflow runs #543–#545 were **SKIPPED** before steps on preceding revisions; they do not prove the current credential state and do not indicate that the deployment was attempted.
+- Historical Coolify run #323 / ID `49212454408` had the explicit error: “Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.” This is historical only. Current secret presence is not established until the current successful main-push workflow reaches that step. Do not read, request, copy or bypass any secret.
 
-## Drive status
+## 5. Other operational and acceptance gates
 
-Google Drive connector google-drive is DISABLED_BY_ADMIN, installation policy NOT_AVAILABLE, installed=false. No Drive document was read, written, synchronized, or read back. No mirror is claimed. This is an administrator-controlled access blocker, not a reason to send email or use another account.
+- Historical CI test-only run #558 / `49288416942` recorded BMBD health endpoints as HTTP 200 but serving old SHA `2d547be0f50e200a4da926d0d208ee5696ef772a`, mobile catalogue HTTP 200 / 193 items / 17 categories / 18 brands, checkout flags all false, Clover menu HTTP 503, and `/terms` HTTP 404. These observations predate the new source commits; current health/Clover status has not been proven.
+- Keep direct card/Interac/online checkout disabled until provider configuration, exact location mapping, durable order store, webhook verification, migrations, backup/restore and rollback are proved. No real order or payment is permitted for testing.
+- The 193-vs-196 product discrepancy needs reconciliation against the exact Clover/catalogue source; do not change products or prices just to force matching counts.
+- Terms/Loi 25: `/terms` was previously 404. Do not publish draft legal copy as final without approved content and responsible-party signoff.
+- A deployment must prove all four host health endpoints serve the exact verified commit; Po Poulet homepage and `/locations` must exclude NDG/BMBD residue; `/locations/ndg` must return 404; `/locations/saint-leonard` must return a Po Poulet title and Saint-Léonard address. Also confirm no regression on BMBD hosts.
 
-## Remaining acceptance gates
+## 6. Google Drive
 
-1. Allow main CI for exact merge SHA beb82694f5e6848d0394cd25641eba28e87f2320 to complete; require success on that exact SHA.
-2. Ensure the controlled Coolify workflow runs on the successful current-main push. Keep the workflow's fail-closed secret guard; if credential check fails, document the exact step and stop before any alternate/bypass route.
-3. After an actual deployment, perform anonymous GET verification on popoulet.ca and www.popoulet.ca, capture exact health response/SHA, and confirm the home/location pages no longer mention NDG or BMBD for Po Poulet. Also check the BMBD hosts to ensure the shared release did not regress them.
-4. Resolve Clover inventory/API availability, the catalogue 193-vs-196 mismatch, and the current 503 recorded by the earlier probe. Do not create a real order or payment to test it.
-5. Keep checkout disabled until the server/provider, durable order storage, location mapping, backup/restore, and rollback gates pass. Validate only with safe read-only or sandbox methods.
-6. Obtain the approved legal/terms and Loi 25 requirements before publishing a real /terms page. Do not publish an internal draft as final legal terms.
-7. After an administrator enables Google Drive and makes the connector installable, sync the project handoff/status/worklog and perform a Drive read-back.
+Google Drive connector `google-drive` is `DISABLED_BY_ADMIN`, policy `NOT_AVAILABLE`, `installed=false`. No Drive document could be read, updated, synced or read back. This is an administrator-controlled access blocker; no alternate account or sign-in change was attempted.
 
-**Completion accounting:** the source-code brand-isolation change is merged and passed its exact-branch CI. Production certification is still **NOT COMPLETE**. No agreed weighting exists for a defensible whole-project percentage; 100% LIVE must not be claimed until the exact-SHA deployment and remaining acceptance gates are verified.
+## 7. Remaining work / completion accounting
 
-No email was sent; no purchase, payment, customer order, DNS edit, Coolify mutation, Clover mutation, account reset, sign-out, or secret access/change was performed in this checkpoint.
+1. Get CI #608 to success on exact SHA `ea0730f84643012bea1a12ac115064512f0cf053`.
+2. Verify the official Coolify workflow starts for that successful **main push**. If it reaches the credential guard and the token is missing, record the exact current job/log proof and do not bypass it.
+3. Verify actual deployment UUID/status and exact SHA across `bmbd.ca`, `www.bmbd.ca`, `popoulet.ca`, and `www.popoulet.ca`.
+4. Verify Po Poulet home/index/detail routes and BMBD non-regression. In particular NDG must be inaccessible on Po Poulet, Saint-Léonard must be branded Po Poulet.
+5. Investigate current Clover API/inventory availability, product-count mismatch, legal terms, and full operational readiness without creating an order/payment.
+6. When Drive is enabled by the administrator, sync this handoff and perform a Drive read-back.
 
+**Percentage:** no approved weighted acceptance model exists, so a single whole-project completion percentage would be invented. The Po Poulet source corrections are committed on main; production deployment, exact-SHA health proof, provider/checkout readiness, legal acceptance and Drive sync remain unverified. **100% LIVE is not achieved.**
 
-## Follow-up checkpoint — 14 December 2026, 07:59 EST
-
-- The first Po Poulet app change is already merged: PR #55 / merge commit `beb82694f5e6848d0394cd25641eba28e87f2320`. Its exact PR-head CI #358 passed both jobs.
-- Main CI #592 on `ed1680abb5649f3ac9a0ca603cfd5cd0df15045e` found a stale offline release-verifier assertion: the source-derived BMBD menu proof expected the old unconditional phone-offer expression. Build, TypeScript, lint, app tests and PostgreSQL tenant checks passed; only the offline Coolify/deployment-safety step failed.
-- Correction and safety work committed to the shared app at `52e9f4291d7209abf4e059a1712e9a63d6741cb4`:
-  - source-derived verifier now expects phone offers to be gated to BMBD;
-  - all menu category product cards are read-only whenever the integrated cart is unavailable;
-  - release proof now checks exact-SHA health on BMBD apex/www and Po Poulet apex/www;
-  - release proof checks Po Poulet homepage and `/locations` for Saint-Léonard / 5839 Rue Jean-Talon E and rejects NDG, 6280 Av. Somerled and BMBD brand residue;
-  - offline regression test requires the Po Poulet domain/location proof.
-- Main CI #598 / `49291729756` is queued on exact SHA `52e9f4291d7209abf4e059a1712e9a63d6741cb4` (checkpoint 07:59 EST). No deployment was triggered or verified yet.
-- Previous live page evidence is unchanged until a deployment succeeds: public homepage still displayed Po Poulet NDG / NDG pickup / BMBD support, and `/locations` still had the old BMBD title and the NDG card.
-- Coolify stays fail-closed. Historical credential error remains known from run #323; current token presence is not established until a future deployment job actually reaches the credential step.
-- Google Drive remains `DISABLED_BY_ADMIN` / `NOT_AVAILABLE` / not installed. No Drive document can be updated or read back in this session.
-- No orders, payments, purchases, emails, reset, sign-out, secret reads or credential changes were made.
-
-**Current verdict:** source fixes merged, exact-main CI pending, production not deployed / not certified. No whole-project percentage is asserted because the acceptance checklist has no approved weighting and Clover/terms/checkout/legal gates remain outstanding.
+No external email, purchase, customer order, payment, DNS change, manual Coolify mutation, Clover mutation, account reset, sign-out, secret access or secret change was performed.
