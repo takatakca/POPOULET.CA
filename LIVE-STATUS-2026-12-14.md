@@ -58,3 +58,22 @@ Google Drive connector google-drive is DISABLED_BY_ADMIN, installation policy NO
 **Completion accounting:** the source-code brand-isolation change is merged and passed its exact-branch CI. Production certification is still **NOT COMPLETE**. No agreed weighting exists for a defensible whole-project percentage; 100% LIVE must not be claimed until the exact-SHA deployment and remaining acceptance gates are verified.
 
 No email was sent; no purchase, payment, customer order, DNS edit, Coolify mutation, Clover mutation, account reset, sign-out, or secret access/change was performed in this checkpoint.
+
+
+## Follow-up checkpoint — 14 December 2026, 07:59 EST
+
+- The first Po Poulet app change is already merged: PR #55 / merge commit `beb82694f5e6848d0394cd25641eba28e87f2320`. Its exact PR-head CI #358 passed both jobs.
+- Main CI #592 on `ed1680abb5649f3ac9a0ca603cfd5cd0df15045e` found a stale offline release-verifier assertion: the source-derived BMBD menu proof expected the old unconditional phone-offer expression. Build, TypeScript, lint, app tests and PostgreSQL tenant checks passed; only the offline Coolify/deployment-safety step failed.
+- Correction and safety work committed to the shared app at `52e9f4291d7209abf4e059a1712e9a63d6741cb4`:
+  - source-derived verifier now expects phone offers to be gated to BMBD;
+  - all menu category product cards are read-only whenever the integrated cart is unavailable;
+  - release proof now checks exact-SHA health on BMBD apex/www and Po Poulet apex/www;
+  - release proof checks Po Poulet homepage and `/locations` for Saint-Léonard / 5839 Rue Jean-Talon E and rejects NDG, 6280 Av. Somerled and BMBD brand residue;
+  - offline regression test requires the Po Poulet domain/location proof.
+- Main CI #598 / `49291729756` is queued on exact SHA `52e9f4291d7209abf4e059a1712e9a63d6741cb4` (checkpoint 07:59 EST). No deployment was triggered or verified yet.
+- Previous live page evidence is unchanged until a deployment succeeds: public homepage still displayed Po Poulet NDG / NDG pickup / BMBD support, and `/locations` still had the old BMBD title and the NDG card.
+- Coolify stays fail-closed. Historical credential error remains known from run #323; current token presence is not established until a future deployment job actually reaches the credential step.
+- Google Drive remains `DISABLED_BY_ADMIN` / `NOT_AVAILABLE` / not installed. No Drive document can be updated or read back in this session.
+- No orders, payments, purchases, emails, reset, sign-out, secret reads or credential changes were made.
+
+**Current verdict:** source fixes merged, exact-main CI pending, production not deployed / not certified. No whole-project percentage is asserted because the acceptance checklist has no approved weighting and Clover/terms/checkout/legal gates remain outstanding.

@@ -20,6 +20,8 @@
 - [État LIVE du 14 décembre 2026](LIVE-STATUS-2026-12-14.md)
 - Correctif source intégré : [PR #55](https://github.com/takatakca/BMBD.CA/pull/55)
 - Commit de fusion : beb82694f5e6848d0394cd25641eba28e87f2320
+- Follow-up source/release-proof commit on shared main: `52e9f4291d7209abf4e059a1712e9a63d6741cb4` (menu read-only consistency, source-derived verifier correction, Po Poulet apex/www health and homepage/location acceptance checks).
+- Latest exact-main CI: #598 / `49291729756`, queued as of 07:59 EST; no live deploy is certified yet.
 - Statut : **correctif source fusionné; production non certifiée et déploiement non prouvé**.
 
 > L'ancien tableau des emplacements ne doit pas servir à produire des liens ou des fiches Po Poulet. Utiliser uniquement la configuration de marque et les preuves de production récentes.
