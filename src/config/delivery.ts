@@ -1,11 +1,9 @@
 /**
- * Website delivery (owner decision 2026-10-31): popoulet.ca takes delivery orders for a flat fee; once Clover confirms
+ * Website delivery (owner decision 2026-10-31): pppmtl.com takes delivery orders for a flat fee; once Clover confirms
  * the payment, the restaurant books a courier (DoorDash, Uber or its own driver) from its back end.
  *
  * Isomorphic and pure: the checkout uses it to guide the customer, the server re-checks every rule.
- * Zones et frais confirmés par Matt le 2026-12-10 (oui à tout, loi catalogue maître v3 : même menu,
- * mêmes prix partout) : valeurs héritées de PPP, vérifiées identiques à pppmtl.com main le 2026-12-10
- * (frais fixe 5,00 $, 12 FSA autour de NDG, rayon 6 km, succursale NDG seulement).
+ * The served area is a list of postal-code areas (FSA, the first 3 characters) around NDG — TO CONFIRM WITH THE OWNER.
  */
 import { restaurantLocations } from "@/config/locations";
 
@@ -21,7 +19,7 @@ export function websiteDeliveryAt(locationId: string | null | undefined): boolea
   return Boolean(slug && DELIVERY_LOCATION_SLUGS.includes(slug));
 }
 
-/** Po Poulet NDG, 6280 Av. Somerled — OpenStreetMap node 4368685572 (nominatim.openstreetmap.org, 2026-10-31). */
+/** PPP NDG, 6280 Av. Somerled — OpenStreetMap node 4368685572 (nominatim.openstreetmap.org, 2026-10-31). */
 export const RESTAURANT_COORDS = { lat: 45.47059, lng: -73.63531 };
 
 /** Postal-code areas served from NDG (about 6 km). */

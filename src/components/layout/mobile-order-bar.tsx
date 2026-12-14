@@ -1,13 +1,23 @@
-import { BadgePercent, ShoppingBag, User, Utensils } from "lucide-react";
+import { BadgePercent, MapPin, ShoppingBag, User, Utensils } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import { usePPP } from "@/context/ppp-store";
+import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
+import { useIsPPP } from "@/context/brand";
+import { canOrder } from "@/config/locations";
 
 /**
  * The single app-quality bottom dock: Order, Menu, Offers, Account.
  * Nothing else floats on mobile so ordering stays the dominant target.
  */
-export function MobileOrderBar() {
+export function MobileOrderBar({ locationDetails = false }: { locationDetails?: boolean }) {
   const { mode, t } = usePPP();
+  const selectedLocation = useSelectedRestaurantLocation();
+  const isPPP = useIsPPP();
+  const linkToLocation = isPPP && !locationDetails && !canOrder(selectedLocation);
+  const destination = locationDetails
+    ? ({ to: ".", hash: "location-options" } as const)
+    : linkToLocation
+      ? ({ to: "/locations/$slug", params: { slug: selectedLocation.slug } } as const)
+      : ({ to: "/order" } as const);
 
   const tabs = [
     { to: "/menu", label: t("Menu", "Menu"), icon: Utensils },
@@ -22,12 +32,16 @@ export function MobileOrderBar() {
     >
       <div className="flex items-stretch">
         <Link
-          to="/order"
+          {...destination}
           className="press-tap flex min-h-11 min-w-[8.5rem] flex-col items-center justify-center gap-0.5 bg-primary px-4 py-2 text-primary-foreground focus-ppp"
         >
-          <ShoppingBag className="h-4 w-4" />
-          <span className="font-display text-base uppercase leading-none">
-            {mode === "pickup" ? t("Order pickup", "Cueillette") : t("Order delivery", "Livraison")}
+          {linkToLocation ? <MapPin className="h-4 w-4" /> : <ShoppingBag className="h-4 w-4" />}
+          <span className="max-w-32 text-center font-display text-base uppercase leading-none">
+            {locationDetails || linkToLocation
+              ? t("Restaurant details", "Infos du restaurant", "Datos del restaurante")
+              : mode === "pickup"
+                ? t("Order pickup", "Cueillette", "Pedir para recoger")
+                : t("Order delivery", "Livraison", "Pedir a domicilio")}
           </span>
         </Link>
         {tabs.map((tab) => (

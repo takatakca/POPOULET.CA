@@ -12,7 +12,6 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AccountRouteImport } from './routes/account'
-import { Route as AllergensRouteImport } from './routes/allergens'
 import { Route as AroundTheWebRouteImport } from './routes/around-the-web'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as CheckoutRouteImport } from './routes/checkout'
@@ -29,7 +28,6 @@ import { Route as OffersRouteImport } from './routes/offers'
 import { Route as OrderRouteImport } from './routes/order'
 import { Route as OrdersRouteImport } from './routes/orders'
 import { Route as PhoneOrderRouteImport } from './routes/phone-order'
-import { Route as RewardsRouteImport } from './routes/rewards'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SupportRouteImport } from './routes/support'
@@ -81,11 +79,6 @@ const AboutRoute = AboutRouteImport.update({
 const AccountRoute = AccountRouteImport.update({
   id: '/account',
   path: '/account',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AllergensRoute = AllergensRouteImport.update({
-  id: '/allergens',
-  path: '/allergens',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AroundTheWebRoute = AroundTheWebRouteImport.update({
@@ -166,11 +159,6 @@ const OrdersRoute = OrdersRouteImport.update({
 const PhoneOrderRoute = PhoneOrderRouteImport.update({
   id: '/phone-order',
   path: '/phone-order',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RewardsRoute = RewardsRouteImport.update({
-  id: '/rewards',
-  path: '/rewards',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
@@ -365,7 +353,6 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
-  '/allergens': typeof AllergensRoute
   '/around-the-web': typeof AroundTheWebRoute
   '/careers': typeof CareersRoute
   '/checkout': typeof CheckoutRoute
@@ -382,7 +369,6 @@ export interface FileRoutesByFullPath {
   '/order': typeof OrderRoute
   '/orders': typeof OrdersRouteWithChildren
   '/phone-order': typeof PhoneOrderRoute
-  '/rewards': typeof RewardsRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/support': typeof SupportRouteWithChildren
@@ -425,7 +411,6 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
-  '/allergens': typeof AllergensRoute
   '/around-the-web': typeof AroundTheWebRoute
   '/careers': typeof CareersRoute
   '/checkout': typeof CheckoutRoute
@@ -441,7 +426,6 @@ export interface FileRoutesByTo {
   '/offers': typeof OffersRoute
   '/order': typeof OrderRoute
   '/phone-order': typeof PhoneOrderRoute
-  '/rewards': typeof RewardsRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/track': typeof TrackRoute
@@ -484,7 +468,6 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
-  '/allergens': typeof AllergensRoute
   '/around-the-web': typeof AroundTheWebRoute
   '/careers': typeof CareersRoute
   '/checkout': typeof CheckoutRoute
@@ -501,7 +484,6 @@ export interface FileRoutesById {
   '/order': typeof OrderRoute
   '/orders': typeof OrdersRouteWithChildren
   '/phone-order': typeof PhoneOrderRoute
-  '/rewards': typeof RewardsRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/support': typeof SupportRouteWithChildren
@@ -546,7 +528,6 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
-    | '/allergens'
     | '/around-the-web'
     | '/careers'
     | '/checkout'
@@ -563,7 +544,6 @@ export interface FileRouteTypes {
     | '/order'
     | '/orders'
     | '/phone-order'
-    | '/rewards'
     | '/robots.txt'
     | '/sitemap.xml'
     | '/support'
@@ -606,7 +586,6 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
-    | '/allergens'
     | '/around-the-web'
     | '/careers'
     | '/checkout'
@@ -622,7 +601,6 @@ export interface FileRouteTypes {
     | '/offers'
     | '/order'
     | '/phone-order'
-    | '/rewards'
     | '/robots.txt'
     | '/sitemap.xml'
     | '/track'
@@ -664,7 +642,6 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
-    | '/allergens'
     | '/around-the-web'
     | '/careers'
     | '/checkout'
@@ -681,7 +658,6 @@ export interface FileRouteTypes {
     | '/order'
     | '/orders'
     | '/phone-order'
-    | '/rewards'
     | '/robots.txt'
     | '/sitemap.xml'
     | '/support'
@@ -725,7 +701,6 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AccountRoute: typeof AccountRoute
-  AllergensRoute: typeof AllergensRoute
   AroundTheWebRoute: typeof AroundTheWebRoute
   CareersRoute: typeof CareersRoute
   CheckoutRoute: typeof CheckoutRoute
@@ -742,7 +717,6 @@ export interface RootRouteChildren {
   OrderRoute: typeof OrderRoute
   OrdersRoute: typeof OrdersRouteWithChildren
   PhoneOrderRoute: typeof PhoneOrderRoute
-  RewardsRoute: typeof RewardsRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SupportRoute: typeof SupportRouteWithChildren
@@ -799,13 +773,6 @@ declare module '@tanstack/react-router' {
       path: '/account'
       fullPath: '/account'
       preLoaderRoute: typeof AccountRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/allergens': {
-      id: '/allergens'
-      path: '/allergens'
-      fullPath: '/allergens'
-      preLoaderRoute: typeof AllergensRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/around-the-web': {
@@ -918,13 +885,6 @@ declare module '@tanstack/react-router' {
       path: '/phone-order'
       fullPath: '/phone-order'
       preLoaderRoute: typeof PhoneOrderRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/rewards': {
-      id: '/rewards'
-      path: '/rewards'
-      fullPath: '/rewards'
-      preLoaderRoute: typeof RewardsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/robots.txt': {
@@ -1219,7 +1179,6 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AccountRoute: AccountRoute,
-  AllergensRoute: AllergensRoute,
   AroundTheWebRoute: AroundTheWebRoute,
   CareersRoute: CareersRoute,
   CheckoutRoute: CheckoutRoute,
@@ -1236,7 +1195,6 @@ const rootRouteChildren: RootRouteChildren = {
   OrderRoute: OrderRoute,
   OrdersRoute: OrdersRouteWithChildren,
   PhoneOrderRoute: PhoneOrderRoute,
-  RewardsRoute: RewardsRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SupportRoute: SupportRouteWithChildren,

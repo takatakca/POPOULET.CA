@@ -13,7 +13,7 @@ import { Rewards } from "@/components/home/rewards";
 import { DealBanner } from "@/components/marketing/deal-banner";
 import { StickyOrderCTA } from "@/components/layout/sticky-order-cta";
 import { AccountModule } from "@/components/home/account-module";
-import { AppPreview } from "@/components/home/app-preview";
+import { AppMenu } from "@/components/home/app-preview";
 import { GiftCardBlock } from "@/components/home/gift-card-block";
 import { OrderYourWay } from "@/components/home/order-your-way";
 import { FreshFromPPP } from "@/components/home/fresh-from-ppp";
@@ -58,7 +58,7 @@ function franchiseHomeHead(brand: Brand) {
 export const Route = createFileRoute("/")({
   head: () => {
     const brand = currentBrand();
-    return brand.id === "popoulet" ? pppHomeHead() : franchiseHomeHead(brand);
+    return brand.id === "ppp" ? pppHomeHead() : franchiseHomeHead(brand);
   },
   component: Index,
 });
@@ -66,28 +66,20 @@ export const Route = createFileRoute("/")({
 function pppHomeHead() {
   return {
     meta: [
-      // French first (Québec), English kept for the anglophone NDG clientele.
-      { title: "Po Poulet | Poulet frit · Fried Chicken — NDG & Saint-Léonard" },
+      { title: "PPP Pizzeria Montreal | Pizza, Chicken & Poutine in NDG" },
       {
         name: "description",
         content:
-          "Poulet frit, ailes, croquettes, burgers et menu complet — fried chicken, wings and burgers. 6280 av. Somerled (NDG) et 5839 Jean-Talon E (Saint-Léonard). Tous les jours, 11 h à 23 h.",
+          "Order pickup or delivery from PPP Pizzeria Montreal in Notre-Dame-de-Grâce, 6280 Av. Somerled. Pizza, rotisserie chicken, poutine, shawarma and combo deals.",
       },
-      { property: "og:title", content: "Po Poulet | Poulet frit · NDG · Saint-Léonard" },
+      { property: "og:title", content: "PPP Pizzeria NDG | Poulet · Pizza · Poutine" },
       {
         property: "og:description",
         content:
-          "Poulet frit, ailes, trios et menu complet à emporter — NDG et Saint-Léonard, tous les jours de 11 h à 23 h.",
+          "Explore the PPP Pizzeria menu, prices and pickup or delivery options at 6280 Av. Somerled, Notre-Dame-de-Grâce.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:locale", content: "fr_CA" },
-      { property: "og:locale:alternate", content: "en_CA" },
-      { property: "og:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
-      { property: "og:image:alt", content: "Po Poulet" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
       { property: "og:url", content: canonicalUrl("/") },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/") }],
@@ -97,7 +89,7 @@ function pppHomeHead() {
 
 function Index() {
   const brand = useBrand();
-  if (brand.id !== "popoulet") {
+  if (brand.id !== "ppp") {
     return (
       <FranchiseShell>
         <BrandStorePage brand={brand} origin={currentOrigin()} />
@@ -121,6 +113,7 @@ function PPPIndex() {
         <OrderYourWay />
         <Rewards />
         <AccountModule />
+        <AppMenu />
         <GiftCardBlock />
         <LocationsSection />
         <LocationStrip />
@@ -128,6 +121,7 @@ function PPPIndex() {
         <WhatPeopleSay />
         <FreshFromPPP />
         <NeedHelp />
+        <FranchiseCareers />
       </main>
       <PPPFooter />
       <MobileOrderBar />

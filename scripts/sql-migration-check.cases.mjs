@@ -12,7 +12,7 @@ $$;
 COMMIT;
 `;
 
-describe("POPOULET PostgreSQL migration integrity", () => {
+describe("PPPMTL PostgreSQL migration integrity", () => {
   it("accepts balanced transactional functions", () => {
     assert.deepEqual(migrationStructuralErrors(valid), []);
   });
