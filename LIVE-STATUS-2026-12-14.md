@@ -321,3 +321,141 @@ P2 — SEO, sécurité, accessibilité, performance :
 - Les deux jobs sont SUCCESS : PostgreSQL schema/tenant isolation; Typecheck, lint, tests and server build. Dans le second job, génération du serveur Nitro, TypeScript, lint, tests sécurité/commande/marque/intégration et contrôles offline des garde-fous Coolify ont tous terminé SUCCESS.
 - Ce résultat est une réussite CI sur la tête partagée (compare confirme les commits entre le code 187046c6 et cette tête uniquement documentaires); il ne change pas le code de production et ne remplace pas la preuve d'un déploiement. Les workflows Coolify #559, #560 et #561 restent SKIPPED; aucun SHA LIVE exact n'est prouvé.
 - Le garde-fou credential du run #552 et son erreur exacte restent non résolus. Statut final Po Poulet : NON FINALISÉ.
+
+
+## Refill successor — 14 décembre 2026, ~08:52 EST — NON FINALISÉ
+
+**Claim et anti-duplication.** Refill successor propre à cette reprise Po Poulet. Recherche du terme refill dans la note complète avant ajout : aucune occurrence antérieure. Les angles/slots déjà consignés ci-dessus sont conservés; aucun numéro de slot ni angle nouveau n'est supposé. Claim consigné une seule fois dans cette section. Périmètre strict : Po Poulet, son dépôt de marque et les surfaces Po Poulet du runtime partagé nécessaires à cette vérification.
+
+### Références canoniques / architecture
+
+- Dépôt de marque et continuité : takatakca/POPOULET.CA, public, non archivé, branche par défaut main. HEAD observé avant cette écriture : 3af7e96ffdf02e1ce2c0548aa9f44044f6a81a80.
+- Note lue avant écriture : LIVE-STATUS-2026-12-14.md, blob 6445b3642a392bddc34b1995ca089cbadfdaf9f4; README : 646bd555e88749011ccce2be5520a654ab17ebfc.
+- Le domaine popoulet.ca est servi par l'application multi-marque du dépôt runtime takatakca/BMBD.CA, et non par ce dépôt de marque. Ne pas déployer POPOULET.CA, ne pas repointer le domaine et ne pas changer DNS.
+- Le code de marque runtime lu sur BMBD.CA/main (HEAD doc-only 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9; dernier SHA applicatif 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0) déclare explicitement Po Poulet avec la seule cuisine st-leonard, aucune cuisine NDG, et une référence DoorDash inactive 34494017. La configuration, non une page publique périmée, établit l'intention de marque : Saint-Léonard seulement. Adresse publique utilisée dans les notes : 5839 rue Jean-Talon E, Montréal QC H1S 1M4.
+
+### Première passe — cycles read-only indépendants
+
+Les contrôles suivants ont été effectués en lectures séparées (GET / recherche; aucune mutation de code, de branche, de workflow ou de production) :
+
+1. Recherche globale du dépôt par popoulet.
+2. Recherche du dépôt parmi les dépôts accessibles à l'installation GitHub.
+3. Lecture des métadonnées du dépôt, visibilité, archive, branche par défaut et permissions.
+4. Lecture de la référence main.
+5. Lecture du commit courant main et de son message.
+6. Lecture de la racine du dépôt.
+7. Vérification distincte du chemin docs/ sur main (404; aucun dossier ne doit être présumé).
+8. Inventaire des pull requests du dépôt.
+9. Inventaire des issues du dépôt.
+10. Inventaire des branches et de leurs SHAs.
+11. Inventaire des GitHub Actions runs récents.
+12. Lecture de la liste des releases (aucune release retournée).
+13. Lecture des labels du dépôt.
+14. Lecture intégrale de LIVE-STATUS-2026-12-14.md, avant écriture.
+15. Lecture de README.md.
+16. Lecture de COMPANY-INFORMATION.md comme document maître (aucune donnée non nécessaire recopiée).
+17. Lecture de la PR #2 et de ses métadonnées.
+18. Lecture distincte des revues de la PR #2.
+19. Lecture du run CI #179 et de son SHA exact.
+20. Lecture distincte des étapes du job CI #179.
+21. Lecture du commit BMBD.CA/main et comparaison du dernier SHA applicatif au HEAD documentaire.
+22. Lecture de la PR runtime BMBD #55.
+23. Lecture du statut combiné du commit courant de POPOULET.CA/main (aucun status reporté).
+24. Lecture ciblée de src/config/brands.ts pour la configuration Po Poulet.
+25. Lecture ciblée du filtre de cuisines src/lib/brand/selected-location.ts.
+26. Lecture de la route d'index des succursales.
+27. Lecture de la route de détail /locations/$slug.
+28. Lecture du générateur sitemap.xml.
+29. Lecture de robots.txt.
+30. Lecture du helper de métadonnées SEO du menu.
+31. Lecture du helper de sécurité des en-têtes HTTP.
+32. Lecture de l'alerte anti-fraude Po Poulet.
+33. Lecture de la section carte/emplacement (placeholder visuel).
+34. Lecture de l'aperçu de l'application web.
+35. Recherche de l'intégration Google Drive et de son état administrateur.
+
+### Résultats GitHub — branche, PR et CI
+
+- Branche marque main = 3af7e96ffdf02e1ce2c0548aa9f44044f6a81a80 avant cette note. La branche taktak/site-v1 = 1b0a4b0770989a38c81ce522733cb02e73ae50a5.
+- PR #2 « Clone pppmtl.com rebrandé Po Poulet (brouillon) » : OPEN / DRAFT / non fusionnée, HEAD 1b0a4b0770989a38c81ce522733cb02e73ae50a5, base historique e28d883b7e9ee34da5e53a526a07e2fc0db1b134, mergeable=false, mergeable_state=dirty, 125 commits et 938 fichiers annoncés. Deux revues observées, toutes deux COMMENTED; aucune approbation formelle observée. La garder en brouillon; aucune autorisation de merge/publication n'est impliquée.
+- CI exacte de la tête PR #2 : run #178 / 49193343857 (push) et run #179 / 49193349281 (pull_request), tous deux COMPLETED / SUCCESS sur le SHA ci-dessus. Le job verify du run #179 rapporte succès pour install Bun, PostgreSQL 16, migrations/rôle à privilèges minimaux, typecheck, tests, intégration durable PostgreSQL, build, serveur Node et smoke test compilé. Cela certifie la branche candidate, pas le runtime public.
+- Sur POPOULET.CA/main, le combined status ne renvoie aucune entrée; le dossier .github/workflows et le dossier docs/ n'existent pas sur ce HEAD (404). Ne pas attribuer au dépôt de marque un workflow de déploiement qui n'y est pas observé.
+- Dans le dépôt runtime BMBD.CA, PR #55 « fix(popoulet): isolate homepage locations and franchise offers » est MERGED le 14 décembre 2026 à 12:49:14Z, merge commit beb82694f5e6848d0394cd25641eba28e87f2320. Son exact-head CI historique #358 / 49193576250 est consigné SUCCESS 2/2 dans les notes projet.
+- HEAD runtime actuel au contrôle : 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9; dernier SHA applicatif 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0. Compare GitHub : 10 commits d'avance, 0 en retard; tous les 10 commits changent uniquement des notes/documents (BLOCKERS.md, HANDOFF.md, NOTES.md, PUBLIC-AUDIT-ANGLE-B-2026-12-14.md, STATUS.md, TASK-QUEUE.md, WORKLOG.md). Pas de nouveau code runtime depuis le SHA applicatif attesté.
+- CI runtime #622 / run 49300919705 sur le HEAD documentaire 9e6c3c7... : COMPLETED / SUCCESS, deux jobs SUCCESS selon le read-back du journal (typecheck/lint/tests/build; PostgreSQL/schema/isolation). Cette CI ne prouve pas une publication.
+- Workflows de publication Coolify #559 / 49300921807, #560 / 49300922907, #561 / 49300934192 : COMPLETED / SKIPPED. Aucun déploiement/refresh/restart observé.
+
+### Blocage Coolify — preuve historique exacte, garée sans contournement
+
+Run runtime Coolify #552 / 49297518670, job deploy (job ID 151680778668), a terminé FAILURE. Le journal contient littéralement :
+
+"Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret."
+
+Le même journal termine la vérification publique par :
+
+"bmbd.ca never served verified SHA 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0; last health={'status': 'ok', 'service': 'bmbd', 'commit': '2d547be0f50e200a4da926d0d208ee5696ef772a'}"
+
+Ces deux lignes décrivent le run historique #552, pas un nouvel essai ni la disponibilité actuelle du secret ou du serveur. Blocage garé à l'admin/autorité Coolify : ne pas chercher, demander, afficher, copier, créer ni remplacer le secret; ne pas bypasser le workflow; ne pas déclencher de redéploiement. Aucun 503 Coolify actuel n'a été prouvé pendant cette reprise. Les erreurs de lecture des URLs de santé dans le navigateur ne sont pas un code HTTP.
+
+### Contrôle des routes publiques et des liens — contenu récupéré aujourd'hui
+
+Lectures du crawler web le 14 décembre 2026; le crawler restitue le contenu et le titre de page, pas le code HTTP ni les en-têtes edge :
+
+- https://popoulet.ca/ (ref web turn754453view0) : en-tête supérieur Po Poulet · Saint-Léonard; la page annonce 193 articles. Pourtant, elle affiche aussi « Po Poulet NDG », affirme une cueillette/livraison de la cuisine NDG sur Somerled, présente un aperçu de démonstration « Po Poulet NDG », puis expose 6280 Av. Somerled, Montréal QC H3X 2B6, deux emplacements ouverts, et « Appeler BMBD ». Le pied de page décrit correctement Po Poulet · Saint-Léonard, 5839 rue Jean-Talon E, H1S 1M4 et 11 h–23 h. Contradiction dans la même page.
+- La destination itinéraire de la carte d'accueil porte explicitement l'identité Bin Molle & Bin Dure et 6280 Av. Somerled (NDG), pas le seul emplacement Po Poulet configuré.
+- https://popoulet.ca/locations (ref turn754453view1) : titre HTML récupéré « Bin Molle & Bin Dure Locations | Montréal & Area »; deux succursales listées comme ouvertes : NDG, 6280 Av. Somerled et Saint-Léonard, 5839 rue Jean-Talon E.
+- https://popoulet.ca/locations/saint-leonard (ref turn754453view2) : titre récupéré « Bin Molle & Bin Dure Saint-Léonard — 5839 Rue Jean-Talon E, Montréal »; adresse, téléphone et heures Saint-Léonard cohérents, mais le sous-titre visible dit Bin Molle & Bin Dure.
+- https://popoulet.ca/menu (ref turn754453view3) : titre récupéré « Full menu | Po Poulet Montréal » malgré le contenu français; 17 catégories, 196 produits. La page d'accueil annonce 193, soit écart de 3. Ne pas supprimer/ajouter produits ni modifier prix pour réconcilier sans source catalogue officielle et décision propriétaire.
+- /locations/ndg : lecture directe non disponible dans ce crawler à ce contrôle; statut HTTP et comportement de route non déterminés. Ne pas revendiquer 404 ou 200 sur la base de cet essai.
+- /robots.txt, /sitemap.xml, /healthz : erreurs d'accès du crawler; aucun statut HTTP ni contenu public certifié. Même prudence pour les hôtes www.
+- /support, /faq, /gift-cards : les pages publiques déclarent encore que support/historique de commande n'est pas relié à Po Poulet, que les réponses propres à la marque sur commandes/prix/fidélité/cartes-cadeaux ne sont pas confirmées, et que disponibilité/conditions de cartes-cadeaux ne sont pas confirmées. Aucun achat/émission/envoi testé.
+
+### Contrôles source ciblés — ce qu'ils démontrent et ne démontrent pas
+
+- src/config/brands.ts, SHA c4280a66245ca61b77cd21d91f7bfab82d5bb28d, entrée Po Poulet : commentaire « Saint-Léonard only », kitchens ne contenant que st-leonard; le lien DoorDash 34494017 est explicitement live:false.
+- src/lib/brand/selected-location.ts, SHA 380666364500c6ea58cd70d1ed0931a98f4c1f32 : helper d'allowlist de cuisine et prédicat brandCanViewLocation.
+- src/routes/locations.index.tsx, SHA b6071973757391b90fd4f3278566aad00028af9b : filtre l'index par les IDs de cuisine déclarés de la marque; cette source contredit le NDG affiché publiquement, signe que la correction de code n'est pas prouvée LIVE.
+- src/routes/locations.$slug.tsx, SHA 0adb97ed04cb1f06d57ee1a537f8098360d3002a : le loader refuse un détail dont l'emplacement n'est pas dans l'allowlist; comportement source, non preuve du code déployé.
+- src/routes/sitemap[.]xml.ts, SHA a547eff847a7e561ae3e93a756f1fff8ab9a29ce : pour les marques non PPP, construit les URLs de succursale avec toutes les locations ouvertes, sans filtre d'allowlist de marque. Défaut source SEO à corriger/revoir; XML public non récupéré.
+- src/routes/robots[.]txt.ts, SHA e8cd4ef9a44e496029f5e379d82ea9c812c3a19e : génération par domaine et référence à son sitemap; résultat servi non vérifié.
+- src/lib/brand/menu-seo.ts, SHA 924d60fb45fcc1b8a0f5c73dbce24a895f4fb566 : titre générique anglais « Full menu » pour toutes les marques sauf Place Afrique; concorde avec le titre anglais observé sur le menu français.
+- src/lib/security/http-response-headers.server.ts, SHA 1d2e13ddf2ffe61c1d7d6c3bcb7996028cde453f : ajoute nosniff, Referrer-Policy, X-Frame-Options, CSP frame-ancestors et protections no-store/noindex des routes privées. HSTS et Permissions-Policy absents de ce helper; en-têtes réellement servis par le proxy/CDN non mesurés.
+- src/components/security/po-poulet-fraud-alert.tsx, SHA f5cfeb0634edbd168ea92f30dcb107a46ee0780e : alertdialog/modal, libellés et Escape présents; pas de gestion explicite de focus initial, piège ni restitution du focus dans ce composant. Validation WCAG/clavier/lecteur d'écran réelle non effectuée.
+- src/components/home/locations-section.tsx, SHA d6a035c9bb3508276b9222faad9aff1281e4e3c3 : image de succursale est encore const storefront = "", placeholder visuel.
+- src/components/home/app-preview.tsx, SHA 7eb561e5a9ad16c724d234ec5ab54d4c63fd34de : aperçu basé sur le menu/localisation et prise en compte de prefers-reduced-motion; l'aperçu public est marqué démo, ce n'est pas une recette tactile de l'application réelle.
+
+### Risques / décision queue
+
+P0 — propriétaire/admin :
+1. L'admin responsable doit traiter le blocage d'identifiants par le processus approuvé dans GitHub/Coolify; ne pas exposer de secret dans un chat, une note ou un journal. Aucune action de l'agent.
+2. Une publication éventuelle doit emprunter uniquement le workflow officiel après CI du HEAD applicatif exact et autorisation propriétaire; ce checkpoint n'autorise pas de publication.
+
+P1 — marque et SEO :
+3. La seule succursale Po Poulet configurée est Saint-Léonard. Retirer NDG du contenu/aperçu/itinéraire/métadonnées publics via revue de code, ne toucher aucune autre marque.
+4. Confirmer après version autorisée que /locations est Po Poulet-only, que /locations/ndg renvoie 404, et que /locations/saint-leonard présente les titres et données structurées Po Poulet.
+5. Filtrer le sitemap par allowlist de la marque; vérifier le XML effectivement servi, canonical, robots, Open Graph et titres trilingues.
+6. Enquêter sur l'écart accueil 193 / menu 196 à partir d'un catalogue autorisé; aucune modification commerciale à l'aveugle.
+7. Confirmer l'itinéraire Google Maps, CTA support, offre téléphonique et liens de plateforme, sans activer la référence DoorDash inactive.
+
+P2 — sécurité, a11y et performance :
+8. Collecter les vrais en-têtes HTTP à l'edge (HSTS, CSP complète, Permissions-Policy, nosniff, Referrer-Policy, X-Frame-Options) et vérifier cache privé; aucune mesure edge n'a été prise.
+9. Effectuer une revue WCAG 2.2 AA manuelle clavier/focus/lecteur d'écran/zoom/contraste/motion réduit et viewport mobile réel; corriger la gestion de focus du modal si confirmée.
+10. Obtenir le visuel officiel autorisé, puis mesurer Lighthouse/PageSpeed mobile (LCP/INP/CLS), poids JS/CSS/images, cache et réseau. Aucune mesure chiffrée n'est affirmée.
+
+P3 — opérations / légal :
+11. Obtenir approbation et propriétaire clair pour support/FAQ/cartes-cadeaux/Rewards et conditions de vente/loi applicable avant toute revendication de fonctionnalité; pas de commande, paiement, remboursement ou achat de test.
+12. Réconciliation du catalogue et toute décision de commerce uniquement avec Matt / propriétaire, sans inventer sa décision.
+
+### Google Drive — tentative documentée
+
+Recherche de plugin Google Drive effectuée dans cette session : google-drive, état DISABLED_BY_ADMIN, politique NOT_AVAILABLE, installed=false. Aucun outil Drive accessible; pas de lecture, écriture, sync ou read-back Drive possible. Aucune tentative de connexion, changement de permission ou compte alternatif. Cette note GitHub est la seule mise à jour effectuée.
+
+### Garde-fous confirmés
+
+Aucun courriel ou brouillon, achat, paiement, vraie commande, connexion à un compte marchand, lecture/modification de secret, changement Clover/DoorDash, DNS, fichier de production, déploiement, restart, suppression, merge de PR ou changement de compte n'a été effectué. Aucune décision Matt n'a été supposée. Aucun pourcentage n'est avancé faute de modèle d'acceptation pondéré approuvé.
+
+### Seconde passe de vérification
+
+À inscrire après l'écriture : relecture immédiate du fichier et des SHAs/PR/CI/déploiement et des routes publiques; aucune revendication ne sera basée uniquement sur le succès CI. **Verdict maintenu : NON FINALISÉ.**
+
+— Taktak | Refill successor | Po Poulet only | 14 décembre 2026
