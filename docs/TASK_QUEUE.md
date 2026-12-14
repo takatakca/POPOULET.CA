@@ -69,3 +69,16 @@ Google Drive reste indisponible (plugin DISABLED_BY_ADMIN / NOT_AVAILABLE); ne p
 7. **Matt — fiches externes et décisions :** Google Business/Apple Maps; PP-02, PP-09, PP-10 et PP-17. PP-11 résolu.
 
 Po Poulet PR #2 reste OPEN/DRAFT et n'est pas la cible de production actuelle. Voir `docs/FINALISATION-2026-12-13.md`. Aucun email, achat, commande, paiement, reset, merge ou déploiement.
+
+## File actualisée — après correctifs PR #55 (2026-12-13)
+
+1. **CI/revue :** obtenir un run CI et statuts complets sur le HEAD BMBD PR #55 `50eb7f87c496da6c118fdb54c71c85e14e103910` (logo + alerte fraude ajoutés); les anciens 2/2 ne couvrent pas ce HEAD. Garder DRAFT tant que CI/revue ne sont pas concluants.
+2. **Release gate :** revue/autorisation écrite de PR #55; administrateur configure le secret Coolify minimalement; CD contrôlé; vérification du SHA exact sur les domaines. Dernier message gate connu inchangé : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.`
+3. **Catalogue :** mettre les 198 produits maîtres sur le clone BMBD, réconcilier les compteurs 193/196, exclure les 3 promos téléphoniques du total Clover; 19 produits Clover déjà présents, 13 variantes à vérifier après MFA, sans doublons.
+4. **Prix :** appliquer le libellé « Dès 10,00 $ » lorsque le format de base n'est pas explicitement nommé; n'inventer aucun format et ne pas changer les prix source Clover.
+5. **PP-02 :** garder Hochelaga non publié jusqu'à preuve officielle; configuration visible = Saint-Léonard seulement. **PP-17 :** API mobile dormante/non liée, pas de CTA app.
+6. **Marketplaces et fiches :** 8 écarts Uber, identifier Skip, ne pas lier DoorDash 27982486; mettre à jour Google Business/Apple Maps via session propriétaire (heures 11–23 approuvées).
+7. **Photos/cuisine :** 60 visuels et 4 photos principales de parts; demander les originaux à la cuisine; matrice allergènes réelle. Pas d'images générées.
+8. **Fraude :** valider CI et comportement du snippet officiel déjà ajouté au PR #55 sur `/account`, `/checkout`, `/orders/:id`; aucun claim de détection d'appel.
+
+Le plugin Windsor.ai a été proposé pour Google Business Profile, GA4 et Google Merchant Center; il n'est pas connecté.

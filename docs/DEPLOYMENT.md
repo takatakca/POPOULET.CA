@@ -137,3 +137,9 @@ La correction de marque la plus récente est BMBD PR #55, HEAD `069c9c5af2e190d3
 Le dernier credential gate actif connu a échoué avant l'appel Coolify : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.` Les contrôles ultérieurs ont été skipped; la présence actuelle du secret est inconnue. Ne jamais lire ni demander sa valeur dans le chat. Après review/autorisation et configuration administrative, exécuter un CD contrôlé puis prouver `status=ok`, `service=bmbd` et le SHA complet approuvé sur chaque domaine Po Poulet. Le dernier SHA santé historiquement observé est `2d547be0f50e200a4da926d0d208ee5696ef772a` le 12 décembre, non une preuve actuelle.
 
 Les contrôles post-déploiement sont GET-only : `/healthz`, `/`, `/menu`, `/order`, `/api/mobile/v1/catalog`, `/api/public/clover-menu`, `/terms`. Aucun paiement, commande, remboursement ou impression réelle dans cette recette.
+
+## Addendum — code de marque et alerte fraude (2026-12-13)
+
+BMBD PR #55 HEAD `50eb7f87c496da6c118fdb54c71c85e14e103910` inclut maintenant les assets Po Poulet approuvés (WebP/PNG 256, Open Graph 1200×630) et le snippet antifraude officiel du paquet Drive sur les routes sensibles `/account`, `/checkout`, `/orders/:id`. Les commits sont `990974b5d92e4384d705809b967dbe5d959d98d4` (logo) et `50eb7f87c496da6c118fdb54c71c85e14e103910` (alerte).
+
+Ce HEAD n'a pas de run CI ni de statut combiné disponible à la vérification; les 2/2 verts du HEAD précédent `069c9c5` ne le certifient pas. Rester OPEN/DRAFT. Aucun déploiement.

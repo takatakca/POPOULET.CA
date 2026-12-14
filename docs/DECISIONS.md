@@ -14,3 +14,12 @@ Source : ordres de Matt. Signé Taktak.
 - 2026-12-10 : GA4 = OUI avec consentement distinct préalable (Loi 25), G-7BFBQEJ4DP, choix horodaté, révocable depuis le pied de page.
 - 2026-12-10 : logo officiel = « Logo Po-Poulet suggestion.png » (Drive, poulet en uniforme bleu) — approuvé par le oui-à-tout ; le provisoire texte « PO POULET » est remplacé.
 - 2026-12-10 : DoorDash magasin 27982486 = INTERDIT de lier (ancienne commande NDG ; test brands.test.ts + interdiction interne). Ne jamais le mettre en lien sur le site.
+
+## Décisions opérationnelles dérivées de l'ordre Matt « OUI À TOUT » (10 décembre 2026)
+
+- **PP-02 — Hochelaga :** ne pas publier ni ajouter cette adresse à Po Poulet pour le moment. La fiche maître indique pause/fermé et les sources donnent deux adresses incompatibles. La configuration BMBD de Po Poulet reste Saint-Léonard seulement; aucun lieu NDG/Hochelaga ne doit être exposé sans preuve officielle plus récente.
+- **PP-09 — Catalogue :** périmètre approuvé = 198 produits du catalogue maître v3. La mise en production BMBD doit réconcilier les compteurs accueil/menu avec ces 198. Les trois promotions téléphoniques restent hors Clover et hors compte produit; ne pas créer de doublons.
+- **PP-10 — Prix sans format de base nommé :** afficher « Dès 10,00 $ » et ne présenter que les formats réellement vérifiés; ne jamais inventer une taille ou modifier un prix Clover sans preuve.
+- **PP-17 — API mobile :** conserver l'API en compatibilité, dormante et non liée depuis le site; ne pas annoncer d'application native ni publier de CTA de téléchargement tant qu'aucune application Po Poulet n'est disponible.
+- **PP-18 — Alerte fraude :** utiliser le snippet officiel `alerte-fraude-popoulet.html` du ZIP du 30 octobre sur les étapes sensibles. Le web ne détecte pas un appel actif; l'avertissement se présente à l'arrivée sur compte/checkout/confirmation.
+- Ces choix exécutent l'ordre « OUI À TOUT » de façon prudente; ils n'autorisent pas à contourner les accès MFA, secrets, contrôles de sécurité ou la revue de code.

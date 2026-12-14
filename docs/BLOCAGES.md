@@ -144,3 +144,15 @@ Signé : Taktak — 2026-12-05. Règle du groupe : conflit entre sources = STOP 
 8. **Fiches/choix Matt :** Google Business et Apple Maps; PP-02 Hochelaga, PP-09 périmètre 198, PP-10 libellé « dès », PP-17 API mobile. PP-11 est résolu (16 desserts exacts après retrait du Cheesecake CHOCOLAT CHIPS).
 
 Aucun courriel, achat, paiement, commande, modification Clover, secret, reset, DNS, merge ou déploiement effectué.
+
+## Reprise complémentaire — blocages actualisés (2026-12-13)
+
+1. **BMBD PR #55 :** HEAD `50eb7f87c496da6c118fdb54c71c85e14e103910`, OPEN/DRAFT/mergeable. Le logo Po Poulet et le snippet antifraude officiel sont ajoutés, mais aucun run/status CI n'existe pour ce HEAD. Les 2/2 verts appartiennent à l'ancien HEAD `069c9c5`; revue et CI à refaire avant merge.
+2. **Coolify :** toujours bloqué par le dernier gate actif connu #230 : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.` Les runs suivants sont skipped; état actuel inconnu.
+3. **Catalogue :** le périmètre maître 198 est autorisé par « OUI À TOUT »; le public affiche 193 à l'accueil et 196 au menu. Les 3 promotions téléphoniques ne sont pas des produits Clover. Reste à intégrer/réconcilier les 198 sans doublons et sans gonfler les compteurs par les promos.
+4. **Clover :** 19 produits déjà présents; 13 variantes/prix/taxes à vérifier par MFA. Ne pas recréer les 19 ni les 3 promotions téléphoniques.
+5. **Photos :** 138/198 dernier mapping; 60 visuels et 4 photos principales de parts manquants. Recherche Drive/Library sans nouveaux fichiers image. Cuisine/originaux requis; pas d'images générées.
+6. **Marketplaces / fiches :** 8 écarts Uber, Skip non identifié; DoorDash 27982486 interdit. Google Business/Apple Maps et heures 11–23 approuvées mais portail/session propriétaire requis.
+7. **Fraude :** snippet officiel intégré au HEAD PR #55, mais non testé/déployé; vérification CI requise. Le navigateur ne peut pas détecter un appel en cours.
+
+Décisions opérationnelles : PP-02 Hochelaga non publié tant que la fiche maître reste en pause/fermée et que l'adresse est contradictoire; PP-09 198 produits approuvés comme périmètre; PP-10 libellé « Dès 10,00 $ » pour base sans format explicite; PP-17 API mobile dormante/non liée. PP-11 reste résolu.

@@ -84,3 +84,11 @@ Le lecteur web public a de nouveau affiché la racine `popoulet.ca` (instantané
 Les GET directs `/healthz`, `/locations`, `/order` et `/privacy.html` n'ont pas été accessibles via le lecteur web; aucune réponse HTTP ni SHA frais n'est revendiqué. La dernière preuve positive exacte conservée reste le 12 décembre à 09:19:43 UTC : `status=ok`, `service=bmbd`, SHA `2d547be0f50e200a4da926d0d208ee5696ef772a`.
 
 Le correctif de séparation de marque est en BMBD PR #55, CI #348 SUCCESS 2/2, mais la PR reste OPEN/DRAFT et non déployée. Le contenu visible ne reflète donc pas encore les corrections de cette branche.
+
+## Reprise de sécurité et d'identité — 2026-12-13
+
+Le paquet Drive officiel du 30 octobre a été récupéré et inspecté : `snippets/alerte-fraude-popoulet.html`. Le texte exact a été intégré à BMBD PR #55 sous `PoPouletFraudAlert`, monté seulement sur `/account`, `/checkout` et `/orders/:id`; snooze 30 jours et Centre antifraude 1-888-495-8501 conservés. La limitation est explicitement documentée : un site web ne détecte pas un appel en cours.
+
+Le logo Po Poulet approuvé (WebP 256, PNG 256, OG 1200×630) a été ajouté à BMBD PR #55 et relié au header, aux cartes, au favicon, à Open Graph et à l'API mobile.
+
+État au nouveau HEAD `50eb7f87c496da6c118fdb54c71c85e14e103910` : OPEN/DRAFT/mergeable, aucun workflow/status disponible. Les anciens 2/2 du HEAD `069c9c5` ne couvrent pas ces changements; pas de merge ni de déploiement.

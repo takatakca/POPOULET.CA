@@ -322,3 +322,17 @@ Reprise sans recommencer de zéro : notes GitHub et les deux notes Drive PENDANT
 Le dernier SHA `/healthz` historiquement prouvé est `2d547be0f50e200a4da926d0d208ee5696ef772a` (12 décembre), pas une preuve fraîche du 13 décembre. Dernier credential gate actif BMBD #230 : `Missing BMBD_COOLIFY_API_TOKEN, COOLIFY_TOKEN or COOLIFY_API_TOKEN Actions secret.` Les contrôles suivants sont skipped; présence actuelle inconnue.
 
 Aucun email, achat, paiement, commande, reset, secret, changement DNS, merge ou déploiement. Ne pas clore comme terminé : les gates P0 et marchand/cuisine restent ouverts.
+
+## Reprise additionnelle — décisions et correctifs préparés (2026-12-13)
+
+La note Drive « 2026-12-10 — Po Poulet — Oui à tout » a été relue intégralement : Matt a autorisé les 11 points et demandé de prendre les meilleures décisions sans revenir poser les questions une par une. Les décisions opérationnelles conservatrices sont maintenant consignées dans `docs/DECISIONS.md`.
+
+Travail autonome supplémentaire : récupération du paquet Drive officiel `2026-10-30 — Alerte fraude appel en cours — TOUS les sites (28 snippets, 18 restaurants).zip`; le snippet exact `snippets/alerte-fraude-popoulet.html` a été intégré au BMBD PR #55 sous forme de composant React, monté uniquement sur `/account`, `/checkout` et `/orders/:id`. Le texte rappelle honnêtement qu'un site web ne détecte pas un appel en cours; snooze local 30 jours et Centre antifraude 1-888-495-8501 conservés.
+
+Le logo Po Poulet approuvé a aussi été ajouté à BMBD PR #55 avec les fichiers optimisés WebP 256, PNG 256 et Open Graph 1200×630; les surfaces header, cartes, favicon, Open Graph et API mobile utilisent maintenant l'artwork de marque. Commit logo `990974b5d92e4384d705809b967dbe5d959d98d4`; commit alerte `50eb7f87c496da6c118fdb54c71c85e14e103910`.
+
+**Important :** BMBD PR #55 est maintenant HEAD `50eb7f87c496da6c118fdb54c71c85e14e103910`, OPEN/DRAFT/mergeable. Les anciens tests 2/2 du HEAD `069c9c5` ne couvrent pas ces deux commits. Aucun workflow ni statut combiné n'est apparu pour le nouveau HEAD; CI = NON VÉRIFIÉ. Ne pas fusionner/déployer avant CI et revue.
+
+Les recherches d'images Po Poulet dans Google Drive et la Library ChatGPT n'ont pas fait remonter de nouveaux fichiers image. Ne pas générer d'images : la consigne projet est d'utiliser les vraies photos. Le déficit de 60 visuels et 4 photos principales de parts reste ouvert.
+
+Windsor.ai a été proposé comme connecteur possible pour Google Business Profile, GA4 et Google Merchant Center; non connecté. Aucune action Google Business/Apple Maps ni portail Clover/Uber/Skip n'a été effectuée.

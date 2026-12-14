@@ -141,3 +141,16 @@ La page publique popoulet.ca affiche encore l’annonce « Notre nouveau site ar
 | Visuels / cuisine | 138/198 avec visuel vérifié au dernier mapping; 60 sans visuel, 4 photos de parts; matrice allergènes absente | Bloqué par originaux et cuisine |
 
 **Verdict : NON FINALISÉ / NON CERTIFIÉ 100 % LIVE.** Voir `docs/FINALISATION-2026-12-13.md` pour les preuves, le benchmark et l'ordre de reprise.
+
+## Mise à jour — 2026-12-13, reprise complémentaire
+
+| Élément | État |
+|---|---|
+| PR #55 BMBD | OPEN/DRAFT, HEAD `50eb7f87c496da6c118fdb54c71c85e14e103910`, mergeable; logo Po Poulet + alerte fraude officielle ajoutés |
+| CI PR #55 | Aucun run/status pour le nouveau HEAD; les anciens 2/2 concernent seulement `069c9c5`; **NON VÉRIFIÉ** |
+| Alerte fraude | Snippet officiel du ZIP Drive intégré en composant React sur `/account`, `/checkout`, `/orders/:id`; pas de détection réelle d'appel |
+| Logo | WebP 256, PNG 256 et OG 1200×630 ajoutés; header, marque, favicon, OG et API mobile adaptés |
+| Catalogue | L'ordre « OUI À TOUT » valide le périmètre maître de 198 produits; la production BMBD affiche encore 193 accueil / 196 menu (3 promos téléphoniques) |
+| Décisions PP-02/10/17 | Hochelaga reste non publié; prix variable affiché « Dès 10,00 $ » sans inventer de format; API mobile gardée dormante et non liée |
+
+Le site public n'a pas changé : les correctifs de PR #55 ne sont ni fusionnés ni déployés. Verdict global : NON FINALISÉ / NON CERTIFIÉ 100 % LIVE.

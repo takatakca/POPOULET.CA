@@ -50,3 +50,19 @@ Compte rendu technique ChatGPT/Taktak; attribution textuelle seulement, aucune s
 ## Prochaine étape exacte
 
 Le mainteneur/propriétaire doit examiner et autoriser PR #55; l'administrateur configure directement le secret Coolify à portée minimale; l'opérateur autorisé réalise le CD et prouve le SHA exact. Ensuite seulement, contrôles GET de `/healthz`, `/`, `/menu`, `/order`, `/api/mobile/v1/catalog`, `/api/public/clover-menu` et `/terms`, sans soumission de commande. Les accès MFA Clover, Google/Apple et les portails de livraison restent à effectuer par Matt dans ses sessions autorisées.
+
+## Addendum — décisions Matt, paquet officiel et nouveau HEAD BMBD (2026-12-13)
+
+La note Drive « 2026-12-10 — Po Poulet — Oui à tout » a été relue intégralement : Matt a autorisé les 11 points et demandé de choisir les meilleures décisions sans questions point par point. Décisions opérationnelles consignées dans `docs/DECISIONS.md` : PP-02 Hochelaga reste non publié tant que la fiche maître est pause/fermée et l'adresse contradictoire; PP-09 périmètre de 198 produits approuvé; PP-10 libellé « Dès 10,00 $ » pour base sans format explicitement nommé; PP-17 API mobile conservée dormante/non liée, sans CTA d'application.
+
+Le paquet Drive `2026-10-30 — Alerte fraude appel en cours — TOUS les sites (28 snippets, 18 restaurants).zip` a été récupéré; le fichier officiel `snippets/alerte-fraude-popoulet.html` est maintenant intégré à BMBD PR #55 sur `/account`, `/checkout`, `/orders/:id`. Le site ne prétend pas détecter les appels actifs. Snooze 30 jours et Centre antifraude conservés.
+
+Le logo approuvé Po Poulet est ajouté à BMBD PR #55 (WebP 256, PNG 256, Open Graph 1200×630), utilisé dans le header, les cartes, favicon, Open Graph et API mobile. Commits `990974b5d92e4384d705809b967dbe5d959d98d4` et `50eb7f87c496da6c118fdb54c71c85e14e103910`.
+
+BMBD PR #55 est maintenant OPEN/DRAFT, HEAD `50eb7f87c496da6c118fdb54c71c85e14e103910`, mergeable. Aucun run CI ni statut combiné n'est apparu pour ce nouveau HEAD; les anciens 2/2 du HEAD `069c9c5` ne couvrent pas les nouveaux changements. Aucun merge ni déploiement.
+
+Recherche d'images Po Poulet dans Google Drive et Library ChatGPT : aucun nouveau fichier image retourné; 60 visuels et 4 photos de parts restent à obtenir des originaux/cuisine. Pas d'images générées.
+
+Windsor.ai a été proposé comme connecteur possible pour Google Business Profile, GA4 et Google Merchant Center; non connecté.
+
+Nouvelle note Drive native créée dans le même dossier, car la note APRÈS existante est un fichier Markdown non éditable via l'API Google Docs : https://docs.google.com/document/d/15fJK-qRu4hUUTxMldHrZmbUkXMW2MxLtioS1ZVy6LJk/edit
