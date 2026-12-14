@@ -79,3 +79,20 @@ Google Drive connector `google-drive` is `DISABLED_BY_ADMIN`, policy `NOT_AVAILA
 **Percentage:** no approved weighted acceptance model exists, so a single whole-project completion percentage would be invented. The Po Poulet source corrections are committed on main; production deployment, exact-SHA health proof, provider/checkout readiness, legal acceptance and Drive sync remain unverified. **100% LIVE is not achieved.**
 
 No external email, purchase, customer order, payment, DNS change, manual Coolify mutation, Clover mutation, account reset, sign-out, secret access or secret change was performed.
+
+
+## Follow-up checkpoint — 14 December 2026, 08:15 EST
+
+- Latest actual production-source branch: `takatakca/BMBD.CA` main = `ef11d255647052bc3abcb5b9a2d224e5212a0e70`.
+- Latest code commit fixes the empty-kitchen test fixture in `src/lib/brand/__tests__/selected-location.test.ts`: it now tests `{ kitchens: [] }`, rather than a configured brand. The prior `dejeuner` config legitimately declares both kitchens and was not a valid empty fixture.
+- Main CI #609 / run `49294797468` on exact SHA `ef11d255647052bc3abcb5b9a2d224e5212a0e70`: **QUEUED**, both jobs (`Typecheck, lint, tests and server build`, `PostgreSQL schema and tenant isolation`) still queued, no runner steps or failure logs.
+- Previous CI #608 on `ea0730f...` was cancelled after the last commit superseded it.
+- Coolify workflow #548 / run `49294811812` is **SKIPPED** with a single skipped deploy job. It did not reach credential verification, Coolify sync, deploy request or exact-SHA public proof. No deployment is confirmed.
+- Cross-repository Actions inventory across the same `takatakca` account shows numerous queued workflows in `pppmtl`, `takatak-v1`, `foodhubca`, `qmaps`, `takatak` and `Alkao.ca`, as well as Po Poulet's run. Several other jobs are in progress. This is consistent with shared Actions runner/concurrency contention, but the exact account concurrency quota is not exposed and must not be stated as proven.
+- GitHub's official status page currently reports all systems operational and no incident on 14 December 2026. Thus a GitHub-wide incident is not supported by current evidence; the per-account job scheduling delay remains unresolved.
+- Source branch retains the fixes: Po Poulet only sees its declared Saint-Léonard kitchen; direct location routes use `brandCanViewLocation`; the live release proof requires NDG detail 404 and Saint-Léonard detail Po Poulet-branded 200, on apex and www, plus exact SHA health on both brands' hosts.
+- Public pages have not changed since the prior audit: Po Poulet homepage still displays NDG residue; `/locations` and both direct detail pages remain BMBD-branded; homepage 193 vs menu 196. The fix is not LIVE until a deployment and exact-SHA proof complete.
+- Current Coolify secret status is unknown. The historical actual failure remains #323 / `49212454408` with exact message that accepted Coolify Actions secret names were missing. Current run #548 did not reach that check.
+- Google Drive still `DISABLED_BY_ADMIN / NOT_AVAILABLE / installed=false`; no Drive read, write or read-back is possible in this session.
+
+**Current verdict:** source fix commits are pushed, but CI #609 is queued and deployment is skipped. **NOT 100% LIVE.** No percentage is asserted without approved acceptance weighting. No email, order, payment, purchase, DNS change, Coolify mutation, credential/secret access or account/service reset was performed.

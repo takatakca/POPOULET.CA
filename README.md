@@ -20,8 +20,8 @@
 - [État LIVE du 14 décembre 2026](LIVE-STATUS-2026-12-14.md)
 - Correctif source intégré : [PR #55](https://github.com/takatakca/BMBD.CA/pull/55)
 - Commit de fusion : beb82694f5e6848d0394cd25641eba28e87f2320
-- Follow-up source/release-proof commits on shared main: `52e9f4291d7209abf4e059a1712e9a63d6741cb4`, `078bed7fe86898a259e8f88eebf4d9f104251b7f`, `c79be63e153b4a35eba2a2442f053993853388f1`, current `ea0730f84643012bea1a12ac115064512f0cf053`.
-- Current exact-main CI: #608 / `49294035166`, pending/queued as of 08:11 EST; no live deploy is certified yet.
+- Follow-up source/release-proof commits on shared main: `52e9f4291d7209abf4e059a1712e9a63d6741cb4`, `078bed7fe86898a259e8f88eebf4d9f104251b7f`, `c79be63e153b4a35eba2a2442f053993853388f1`, `ea0730f84643012bea1a12ac115064512f0cf053`, current `ef11d255647052bc3abcb5b9a2d224e5212a0e70`.
+- Current exact-main CI: #609 / `49294797468`, still queued at 08:15 EST (both jobs queued; no runner steps). Coolify run #548 / `49294811812` skipped before steps; it is not a deployment or credential result.
 - Statut : **correctif source fusionné; production non certifiée et déploiement non prouvé**.
 
 > L'ancien tableau des emplacements ne doit pas servir à produire des liens ou des fiches Po Poulet. Utiliser uniquement la configuration de marque et les preuves de production récentes.
