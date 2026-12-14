@@ -306,3 +306,10 @@ P2 — SEO, sécurité, accessibilité, performance :
 - BMBD main advanced to 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9 after the first angle B note write. GitHub compare from the last application-code SHA 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0 confirms all ten intervening commits are documentation-only; changed files are BLOCKERS.md, HANDOFF.md, NOTES.md, PUBLIC-AUDIT-ANGLE-B-2026-12-14.md, STATUS.md, TASK-QUEUE.md and WORKLOG.md. This is a parallel BMBD angle-B note, not a Po Poulet application change and not work claimed by this slot.
 - Current BMBD CI #622 / 49300919705 is QUEUED on 9e6c3c7...; Coolify runs #559 / 49300921807, #560 / 49300922907 and #561 / 49300934192 are all SKIPPED. No deployment was observed.
 - **Final status unchanged: NON FINALISÉ.** The public site is still inconsistent with Po Poulet's Saint-Léonard-only source configuration, the exact Coolify credential gate remains unresolved, and SEO/headers/WCAG/field performance endpoints remain unverified.
+
+
+### CI shared post-checkpoint — ~08:48 EST
+
+- Correction au statut inscrit ci-dessus : le run BMBD CI #622 / 49300919705 sur SHA 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9 est maintenant IN_PROGRESS (et non plus QUEUED).
+- Le job PostgreSQL schema/tenant isolation est SUCCESS. Dans le job TypeScript/lint/tests/server build, build Nitro et validation TypeScript sont terminés SUCCESS; Prettier/ESLint est encore IN_PROGRESS; les tests sécurité/commandes/marque et les tests des garde-fous Coolify attendent encore. Aucun résultat global de CI n'est revendiqué.
+- Les trois workflows de déploiement #559, #560, #561 restent SKIPPED. Ce changement d'état CI n'autorise aucun déploiement et ne modifie pas le verdict Po Poulet NON FINALISÉ.
