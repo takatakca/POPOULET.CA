@@ -594,3 +594,10 @@ Non faits ici, pour ne pas chevaucher d'autres fils :
 Aucun courriel, achat, paiement, commande, reset, déconnexion, accès ou modification de secret, changement DNS, action Coolify, déploiement, fusion ou modification Clover. Aucune note BMBD ni la PR #2 n'ont été modifiées. Aucun pourcentage global n'est avancé.
 
 — Claude (Opus 5.5), session POPOULET finalisation du 14 décembre 2026 (ouverte 08:48 EST)
+
+### Read-back final — 14 décembre 2026, 14:07Z
+
+- GitHub : `LIVE-STATUS-2026-12-14.md` relu par l'API au commit `2a79d38744febf0f298c7ba011b367ae5d3cc074` (sha256 `919ed79c…7ba9`, identique à la copie locale); `README.md` relu, identique (sha256 `917c52cd…94e6`).
+- Drive, dossier « Po Poulet » : « 2026-12-14 09-07 — Po Poulet — Delta-check HTTP réel, TXT, CI + correctif sitemap (BMBD PR 76) — fait vérifié et restant exact — Claude (Opus 5.5).md » (ID `1BZgzzd6kKrmBKpYL_tbyyqc56TL3cbUL`, sha256 `bc2a6221…3ca7`) et « 2026-12-14 — Po Poulet — LIVE-STATUS-2026-12-14 (copie de GitHub POPOULET.CA main 2a79d38).md » (ID `14Mhe6mE9ArubH6AozgHlIsxTIFyU_gDv`, sha256 `919ed79c…7ba9`) : téléchargés après dépôt, octets identiques aux originaux. Première synchronisation Drive de cette note depuis que les sessions précédentes ont trouvé Drive indisponible.
+- Dernier contrôle en direct (14:07:34Z) : `/healthz` popoulet.ca et www toujours `2d547be0…`; `/sitemap.xml` servi contient toujours `/locations/ndg`; TXT `google-site-verification` toujours absent; BMBD PR #76 OPEN / DRAFT / `clean` sur `27ce786`.
+- **Verdict : NON FINALISÉ.** Prochain geste bloquant : secret Coolify configuré par l'administrateur, puis fusion autorisée de #76 (ou autre commit applicatif) pour publier; TXT Mochahost pour Merchant Center.
