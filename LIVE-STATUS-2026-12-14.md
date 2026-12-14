@@ -296,3 +296,13 @@ P2 — SEO, sécurité, accessibilité, performance :
 5. Quand Drive sera réactivé par l'administrateur, synchroniser cette note et confirmer un read-back. Ce checkpoint n'a pas eu de synchronisation Drive.
 
 — Taktak | Successor slot 8/15 | Angle B | NON FINALISÉ
+
+
+### Fresh post-write re-check — ~08:47 EST
+
+- Read-back confirms the angle B section is present in POPOULET.CA/main. Note blob SHA: e7a8765d3771ea876ca918854d1e685901bf9862. Documentation commit: a9ae7e0f0db4426cf8bde62d6deec1567cbc3b29.
+- Fresh public reads after the write still show the same open issues: https://popoulet.ca/ contains the NDG selector/content and 193 count; /locations keeps both NDG and Saint-Léonard plus the Bin Molle & Bin Dure page title; /locations/ndg remains readable with BMBD naming; /locations/saint-leonard still carries BMBD title; /menu remains 17 categories / 196 products. No public source-SHA proof appeared.
+- PR #2 was re-read: OPEN / DRAFT at head 1b0a4b0770989a38c81ce522733cb02e73ae50a5.
+- BMBD main advanced to 9e6c3c74111e1209e3943e7f72bb6fa1e02d25c9 after the first angle B note write. GitHub compare from the last application-code SHA 187046c6c61ef1856f1e21f04b423d5f8f4ef0e0 confirms all ten intervening commits are documentation-only; changed files are BLOCKERS.md, HANDOFF.md, NOTES.md, PUBLIC-AUDIT-ANGLE-B-2026-12-14.md, STATUS.md, TASK-QUEUE.md and WORKLOG.md. This is a parallel BMBD angle-B note, not a Po Poulet application change and not work claimed by this slot.
+- Current BMBD CI #622 / 49300919705 is QUEUED on 9e6c3c7...; Coolify runs #559 / 49300921807, #560 / 49300922907 and #561 / 49300934192 are all SKIPPED. No deployment was observed.
+- **Final status unchanged: NON FINALISÉ.** The public site is still inconsistent with Po Poulet's Saint-Léonard-only source configuration, the exact Coolify credential gate remains unresolved, and SEO/headers/WCAG/field performance endpoints remain unverified.
