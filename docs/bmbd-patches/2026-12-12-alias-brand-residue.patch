@@ -1,0 +1,216 @@
+From b5fa802093adfed186547251ffd5d94783ef5d34 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 12 Dec 2026 04:37:05 -0500
+Subject: [PATCH] alias brands: no BMBD name, Google listing or reviews on
+ other brands' shared sections
+
+Live audit of popoulet.ca (2026-12-12, served by this app at 2d547be0) found BMBD residue
+on the Po Poulet storefront. Generic, brand-aware fixes; the bmbd brand renders as before.
+
+- home/need-help.tsx: call button names the visited brand (was "Appeler BMBD").
+- home/locations-section.tsx: other brands get a street-only map query and no BMBD
+  Google listing (was "Bin Molle & Bin Dure, 6280 Av. Somerled").
+- home/what-people-say.tsx: the BMBD Google reviews band renders for bmbd only.
+- routes/locations.index.tsx: per-request brand title (was "Bin Molle & Bin Dure
+  Locations" on every host); bmbd title/description unchanged.
+- home/__tests__/alias-brand-residue.test.ts: locks the four points.
+
+Not changed on purpose: online ordering has a single NDG ordering location, so the
+hero chip still reads "<brand> NDG"; which kitchen serves Po Poulet is an owner decision.
+
+Prepared read-only by Taktak (Claude) from the POPOULET.CA session; not pushed, merged or deployed.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01YAyd8oTboDSuxwcZf1rZiZ
+---
+ .../__tests__/alias-brand-residue.test.ts     | 32 +++++++++++++
+ src/components/home/locations-section.tsx     | 16 ++++++-
+ src/components/home/need-help.tsx             |  5 +-
+ src/components/home/what-people-say.tsx       |  5 ++
+ src/routes/locations.index.tsx                | 46 +++++++++++--------
+ 5 files changed, 83 insertions(+), 21 deletions(-)
+ create mode 100644 src/components/home/__tests__/alias-brand-residue.test.ts
+
+diff --git a/src/components/home/__tests__/alias-brand-residue.test.ts b/src/components/home/__tests__/alias-brand-residue.test.ts
+new file mode 100644
+index 0000000..c5e560e
+--- /dev/null
++++ b/src/components/home/__tests__/alias-brand-residue.test.ts
+@@ -0,0 +1,32 @@
++import { readFileSync } from "node:fs";
++import { describe, expect, it } from "vitest";
++
++// Shared home sections are rendered on every alias host (popoulet.ca, *.on2go.ca…).
++// Live audit 2026-12-12 on popoulet.ca found BMBD names in these spots.
++const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
++const needHelp = read("../need-help.tsx");
++const locationsSection = read("../locations-section.tsx");
++const locationsRoute = read("../../../routes/locations.index.tsx");
++const whatPeopleSay = read("../what-people-say.tsx");
++
++describe("alias brands do not show BMBD names in shared sections", () => {
++  it("names the visited brand on the call button", () => {
++    expect(needHelp).not.toContain('"Appeler BMBD"');
++    expect(needHelp).toContain("`Appeler ${brandLabel}`");
++  });
++
++  it("gives other brands a street-only map, without the BMBD Google listing", () => {
++    expect(locationsSection).toMatch(/brand\.id === "bmbd"\s*\?\s*store\.google/);
++    expect(locationsSection).toContain("listingUrl: null");
++    expect(locationsSection).toContain("${store.address}, ${store.city}");
++  });
++
++  it("never sends another brand's visitors to the BMBD Google reviews", () => {
++    expect(whatPeopleSay).toContain('if (brand.id !== "bmbd") return null;');
++  });
++
++  it("titles /locations with the visited brand", () => {
++    expect(locationsRoute).toContain("currentBrand()");
++    expect(locationsRoute).toContain("`${name} Locations | Montréal & Area`");
++  });
++});
+diff --git a/src/components/home/locations-section.tsx b/src/components/home/locations-section.tsx
+index e4e5931..cf03288 100644
+--- a/src/components/home/locations-section.tsx
++++ b/src/components/home/locations-section.tsx
+@@ -36,7 +36,21 @@ export function LocationsSection() {
+   // A shared-kitchen listing does not establish another brand's amenities.
+   const serviceOptions = brand.id === "bmbd" ? pppBusiness.serviceOptions : [];
+   const orderable = canOrder(store);
+-  const google = store.google;
++  // The stored Google entity and its map query carry the BMBD name ("Bin Molle & Bin Dure, 6280…").
++  // Other brands sharing the kitchen get the same street address without that name or listing.
++  const streetQuery = encodeURIComponent(
++    `${store.address}, ${store.city}, ${store.province} ${store.postalCode}`,
++  );
++  const google =
++    brand.id === "bmbd"
++      ? store.google
++      : {
++          ...store.google,
++          listingUrl: null,
++          reviewsUrl: null,
++          directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${streetQuery}`,
++          embedUrl: `https://www.google.com/maps?q=${streetQuery}&output=embed`,
++        };
+   const googleProfile = {
+     // Do not attribute BMBD listing reviews and price bands to another brand.
+     rating: brand.id === "bmbd" ? store.google.rating : null,
+diff --git a/src/components/home/need-help.tsx b/src/components/home/need-help.tsx
+index 10d82ab..13c7956 100644
+--- a/src/components/home/need-help.tsx
++++ b/src/components/home/need-help.tsx
+@@ -1,6 +1,7 @@
+ import { Link } from "@tanstack/react-router";
+ import { LifeBuoy, MessageCircleQuestion, Phone } from "lucide-react";
+ import { usePPP } from "@/context/ppp-store";
++import { useBrand } from "@/context/brand";
+ import { restaurantLocations } from "@/config/locations";
+ 
+ /**
+@@ -9,6 +10,8 @@ import { restaurantLocations } from "@/config/locations";
+  */
+ export function NeedHelp() {
+   const { t } = usePPP();
++  const brand = useBrand();
++  const brandLabel = brand.id === "bmbd" ? "BMBD" : brand.name;
+   const openLocation = restaurantLocations.find((l) => l.lifecycleStatus === "open");
+ 
+   return (
+@@ -44,7 +47,7 @@ export function NeedHelp() {
+               className="press-tap inline-flex items-center gap-2 bg-primary px-4 py-2.5 font-display text-xs uppercase tracking-widest text-primary-foreground focus-ppp"
+             >
+               <Phone className="h-3.5 w-3.5" />
+-              {t("Call BMBD", "Appeler BMBD")}
++              {t(`Call ${brandLabel}`, `Appeler ${brandLabel}`)}
+             </a>
+           )}
+         </div>
+diff --git a/src/components/home/what-people-say.tsx b/src/components/home/what-people-say.tsx
+index 1ad384e..addb028 100644
+--- a/src/components/home/what-people-say.tsx
++++ b/src/components/home/what-people-say.tsx
+@@ -1,5 +1,6 @@
+ import { Star, ArrowUpRight } from "lucide-react";
+ import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
++import { useBrand } from "@/context/brand";
+ import { trackSocialLink } from "@/lib/analytics";
+ import { GoogleGlyph } from "@/components/brand/social-icons";
+ import { Reveal } from "@/components/motion/reveal";
+@@ -11,10 +12,14 @@ import { Reveal } from "@/components/motion/reveal";
+  */
+ export function WhatPeopleSay() {
+   const { t } = usePPP();
++  const brand = useBrand();
+   const location = useSelectedRestaurantLocation();
+   const { rating, reviewCount, listingUrl, reviewsUrl } = location.google;
+   const link = reviewsUrl ?? listingUrl;
+ 
++  // The stored Google listing and its reviews are BMBD's: never present them as another brand's.
++  if (brand.id !== "bmbd") return null;
++
+   return (
+     <section className="mx-auto max-w-[110rem] px-3 py-10 sm:px-6 lg:py-14">
+       <Reveal className="flex flex-col items-start gap-5 border border-border bg-card p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+diff --git a/src/routes/locations.index.tsx b/src/routes/locations.index.tsx
+index 7a2991b..a9e2d79 100644
+--- a/src/routes/locations.index.tsx
++++ b/src/routes/locations.index.tsx
+@@ -15,27 +15,35 @@ import {
+   pastLocations,
+ } from "@/config/locations";
+ import { canonicalUrl } from "@/config/site";
++import { currentBrand } from "@/lib/brand/current";
+ 
+ export const Route = createFileRoute("/locations/")({
+-  head: () => ({
+-    meta: [
+-      { title: "Bin Molle & Bin Dure Locations | Montréal & Area" },
+-      {
+-        name: "description",
+-        content:
+-          "Every Bin Molle & Bin Dure location: open restaurants in Notre-Dame-de-Grâce and Saint-Léonard.",
+-      },
+-      { property: "og:title", content: "Bin Molle & Bin Dure Locations" },
+-      {
+-        property: "og:description",
+-        content: "Find an open BMBD, see what's coming soon, and read our location history.",
+-      },
+-      { property: "og:type", content: "website" },
+-      { property: "og:url", content: canonicalUrl("/locations") },
+-      { name: "twitter:card", content: "summary" },
+-    ],
+-    links: [{ rel: "canonical", href: canonicalUrl("/locations") }],
+-  }),
++  head: () => {
++    // Per-request brand, as on /menu: alias hosts must not show the BMBD name.
++    const brand = currentBrand();
++    const name = brand.id === "bmbd" ? "Bin Molle & Bin Dure" : brand.name;
++    return {
++      meta: [
++        { title: `${name} Locations | Montréal & Area` },
++        {
++          name: "description",
++          content:
++            brand.id === "bmbd"
++              ? "Every Bin Molle & Bin Dure location: open restaurants in Notre-Dame-de-Grâce and Saint-Léonard."
++              : `Every ${name} location in Montréal: open restaurants, what's coming soon and our location history.`,
++        },
++        { property: "og:title", content: `${name} Locations` },
++        {
++          property: "og:description",
++          content: `Find an open ${brand.id === "bmbd" ? "BMBD" : name}, see what's coming soon, and read our location history.`,
++        },
++        { property: "og:type", content: "website" },
++        { property: "og:url", content: canonicalUrl("/locations") },
++        { name: "twitter:card", content: "summary" },
++      ],
++      links: [{ rel: "canonical", href: canonicalUrl("/locations") }],
++    };
++  },
+   component: LocationsPage,
+ });
+ 
+-- 
+2.43.0
+
