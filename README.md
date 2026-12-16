@@ -17,6 +17,7 @@
 
 ## Suivi de la publication
 
+- [État LIVE du 16 décembre 2026](LIVE-STATUS-2026-12-16.md)
 - [État LIVE du 14 décembre 2026](LIVE-STATUS-2026-12-14.md)
 - Correctif source intégré : [PR #55](https://github.com/takatakca/BMBD.CA/pull/55)
 - Commit de fusion : beb82694f5e6848d0394cd25641eba28e87f2320
