@@ -140,3 +140,7 @@ jobs:
           await image.arrayBuffer();
           console.log("Verified compiled SHA, web menu, mobile catalog, disabled card checkout and WebP delivery.");
           JS
+
+          # Every sitemap route (plus the customer routes it omits) must answer 200 with a server-rendered <h1>, and the
+          # server log must stay free of render errors. Catches pages that crash behind an HTTP 200 (see /track, 2026-12-16).
+          node scripts/smoke-routes.mjs http://127.0.0.1:4173 "$server_log"

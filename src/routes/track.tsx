@@ -19,7 +19,12 @@ import { CallbackSheet } from "@/components/support/callback-sheet";
 import { OrderTimeline } from "@/components/order/order-timeline";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { trackExternalOrder, trackProviderSelected } from "@/lib/analytics";
-import { orderingChannels } from "@/config/external-presence";
+import {
+  marketplaceTrackMeta,
+  trackChoices,
+  type MarketplaceProvider,
+  type TrackProvider,
+} from "@/lib/track-providers";
 import { canonicalUrl } from "@/config/site";
 import { listMyOrders, type OrderView } from "@/lib/orders/orders.functions";
 
@@ -45,7 +50,7 @@ export const Route = createFileRoute("/track")({
   component: TrackPage,
 });
 
-type Provider = "ppp_direct" | "phone" | "uber_eats" | "doordash" | "skip" | null;
+type Provider = TrackProvider | null;
 
 const statusLadder = [
   { key: "received", en: "Received", fr: "Reçue", icon: PackageCheck },
@@ -55,26 +60,18 @@ const statusLadder = [
   { key: "delivered", en: "Delivered", fr: "Livrée", icon: CheckCircle2 },
 ] as const;
 
-const marketplaceMeta: Record<
-  "uber_eats" | "doordash" | "skip",
-  { labelEn: string; labelFr: string; appUrl: string }
-> = {
-  uber_eats: {
-    labelEn: "Uber Eats",
-    labelFr: "Uber Eats",
-    appUrl: orderingChannels.find((c) => c.id === "uber_eats")!.trackingUrl,
-  },
-  doordash: {
-    labelEn: "DoorDash",
-    labelFr: "DoorDash",
-    appUrl: orderingChannels.find((c) => c.id === "doordash")!.trackingUrl,
-  },
-  skip: {
-    labelEn: "Skip the Dishes",
-    labelFr: "Skip the Dishes",
-    appUrl: orderingChannels.find((c) => c.id === "skip")!.trackingUrl,
-  },
-};
+// Marketplace choices exist only for confirmed storefronts (none yet for Po Poulet, PP-03): see src/lib/track-providers.ts.
+const choices = trackChoices();
+const marketplaces = marketplaceTrackMeta();
+// Static class names so Tailwind sees them; the grid follows the number of choices (2 today, up to 5).
+const choiceColumns =
+  choices.length >= 5
+    ? "sm:grid-cols-5"
+    : choices.length === 4
+      ? "sm:grid-cols-4"
+      : choices.length === 3
+        ? "sm:grid-cols-3"
+        : "sm:grid-cols-2";
 
 function TrackPage() {
   const { t, lang } = usePPP();
@@ -85,6 +82,9 @@ function TrackPage() {
   const [lookupTried, setLookupTried] = useState(false);
   const [lookupError, setLookupError] = useState<string | null>(null);
   const [foundOrder, setFoundOrder] = useState<OrderView | null>(null);
+  const marketplaceProvider: MarketplaceProvider | null =
+    provider === "uber_eats" || provider === "doordash" || provider === "skip" ? provider : null;
+  const marketplace = marketplaceProvider ? marketplaces[marketplaceProvider] : undefined;
 
   function choose(p: Exclude<Provider, null>) {
     setProvider(p);
@@ -150,16 +150,8 @@ function TrackPage() {
           <p className="mb-3 text-[0.65rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
             {t("How did you order?", "Comment avez-vous commandé?")}
           </p>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
-            {(
-              [
-                { key: "ppp_direct", en: "Po Poulet Direct", fr: "Po Poulet Direct" },
-                { key: "phone", en: "Phone", fr: "Téléphone" },
-                { key: "uber_eats", en: "Uber Eats", fr: "Uber Eats" },
-                { key: "doordash", en: "DoorDash", fr: "DoorDash" },
-                { key: "skip", en: "Skip", fr: "Skip" },
-              ] as const
-            ).map((p) => (
+          <div className={`grid grid-cols-2 gap-2 ${choiceColumns}`}>
+            {choices.map((p) => (
               <button
                 key={p.key}
                 type="button"
@@ -312,28 +304,28 @@ function TrackPage() {
             </div>
           )}
 
-          {(provider === "uber_eats" || provider === "doordash" || provider === "skip") && (
+          {marketplaceProvider && marketplace && (
             <div className="mt-8 border border-border p-5">
               <h2 className="font-display text-2xl uppercase leading-none">
                 {t("Tracked on ", "Suivie sur ")}
-                {marketplaceMeta[provider].labelEn}
+                {marketplace.labelEn}
               </h2>
               <p className="mt-2 max-w-xl text-sm text-muted-foreground">
                 {t(
-                  `Orders placed on ${marketplaceMeta[provider].labelEn} are tracked entirely in that app or on its website — Po Poulet does not have access to live status for marketplace orders.`,
-                  `Les commandes passées sur ${marketplaceMeta[provider].labelFr} sont suivies entièrement dans cette application ou sur son site — Po Poulet n'a pas accès à l'état en direct des commandes de plateformes tierces.`,
+                  `Orders placed on ${marketplace.labelEn} are tracked entirely in that app or on its website — Po Poulet does not have access to live status for marketplace orders.`,
+                  `Les commandes passées sur ${marketplace.labelFr} sont suivies entièrement dans cette application ou sur son site — Po Poulet n'a pas accès à l'état en direct des commandes de plateformes tierces.`,
                 )}
               </p>
               <a
-                href={marketplaceMeta[provider].appUrl}
+                href={marketplace.appUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackExternalOrder(provider, location.id, "/track")}
+                onClick={() => trackExternalOrder(marketplaceProvider, location.id, "/track")}
                 className="press-tap mt-5 inline-flex items-center gap-2 border border-border px-4 py-2.5 font-display text-sm uppercase leading-none hover:border-primary focus-ppp"
               >
                 {t(
-                  `Open ${marketplaceMeta[provider].labelEn} orders`,
-                  `Ouvrir les commandes ${marketplaceMeta[provider].labelFr}`,
+                  `Open ${marketplace.labelEn} orders`,
+                  `Ouvrir les commandes ${marketplace.labelFr}`,
                 )}
                 <ExternalLink className="h-4 w-4" />
               </a>

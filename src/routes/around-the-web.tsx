@@ -62,7 +62,8 @@ export const Route = createFileRoute("/around-the-web")({
   component: AroundTheWebPage,
 });
 
-const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID)!;
+// May be absent if the NDG location is not displayed (open owner decision): never assume it exists.
+const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID);
 
 /** A titled band of platform cards. Renders nothing when it has no records. */
 function PresenceBand({
@@ -132,7 +133,10 @@ function AroundTheWebPage() {
               )}
             </p>
             <div className="mt-6">
-              <GoogleTrustCard summary={googleSummary} placeLabel={ndg.neighborhood} />
+              <GoogleTrustCard
+                summary={googleSummary}
+                placeLabel={ndg?.neighborhood ?? "Po Poulet"}
+              />
             </div>
             {(reviews.length > 0 || directories.length > 0) && (
               <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
