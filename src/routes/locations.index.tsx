@@ -9,6 +9,7 @@ import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
 import { canOrder, comingSoonLocations, openLocations, pastLocations } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
+import { confirmedCentres } from "@/config/locations-72";
 
 export const Route = createFileRoute("/locations/")({
   head: () => ({
@@ -60,6 +61,24 @@ function LocationsPage() {
           locations={comingSoonLocations}
           badgeClass="border-accent text-accent"
         />
+        <section className="mt-10" aria-labelledby="centres-heading">
+          <h2 id="centres-heading" className="font-display text-2xl uppercase leading-none">
+            {t("Shopping centres served", "Centres d'achat desservis")}
+          </h2>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {confirmedCentres.map((c) => (
+              <li key={c.id} className="border border-border bg-card p-4">
+                <h3 className="font-display text-xl uppercase leading-tight">{c.name}</h3>
+                <p className="mt-2 flex items-start gap-2 text-sm text-muted-foreground">
+                  <MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span>
+                    {c.address}, {c.city} ({c.province}) {c.postalCode}
+                  </span>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
         <Section
           title={t("Past locations", "Anciens emplacements")}
           locations={pastLocations}
