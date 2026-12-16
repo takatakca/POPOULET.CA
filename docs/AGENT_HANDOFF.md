@@ -1,3 +1,30 @@
+## Reprise exacte — 2026-12-16 (Taktak / Claude, écran 7)
+
+**Production prouvée (lecture publique, 2026-12-16 ~09:35 HNE).** `https://popoulet.ca/healthz` →
+`{"status":"ok","service":"bmbd","commit":"fea42c0d65ad962fe8734bd994b183201f8bbcb3"}` (inchangé depuis le 14 déc. ;
+l'écran 5 relève les mêmes valeurs sur www.popoulet.ca, popoulet.on2go.ca, bmbd.ca). popoulet.ca est EN LIGNE
+mais servi par l'application BMBD, **pas par ce dépôt** : aucune preuve LIVE pour ce dépôt, le projet n'est pas
+finalisé. L'accueil et `/locations` live n'ont aucun terme BMBD/PPP/Pizzeria/NDG et aucun jeton interne dans leurs
+fichiers JS (vérifié dans Chrome).
+
+**PR nº 2 (DRAFT, non servie).** Ajouts de cette passe : `7c2fae1` (FAQ « Montréal-Nord » retirée + test qui échouait
+avant) et `dd14d1c` (72 adresses de l'ordre de Matt du 2026-12-14 en **version publique** : 67 confirmés affichés,
+5 en attente jamais nommés ; le fichier partagé complet n'est pas copié ici, voir `scripts/build-locations-72.ts`).
+Vérifié en local : `tsc` 0, `eslint` 0, 320 tests réussis / 14 ignorés, build `node-server` OK, 26 pages sans résidu ni
+GA4 avant consentement, aucun jeton interne dans `.output`. CI GitHub : voir WORKLOG.
+
+**PR nº 3 : ne pas fusionner tel quel.** CI rouge (catalogue PPP au lieu du maître v3), texte PPP/Pizzeria sur 29/29
+pages explorées et dans 148 fichiers `src`, JSON complet des 72 adresses (références fiscales, adresses candidates,
+chemins de notes privées) embarqué dans le JS public, décisions du 2026-12-10 supprimées (GA4 avec consentement,
+alerte fraude, suppléments, `/allergens`, règles de prix). Preuves : `docs/REPRISE-2026-12-15.md` §2. Je n'ai écrit
+aucun commit sur sa branche ni commenté le PR.
+
+**Prochaine action exacte (Matt).** Choisir A (PR nº 2 est le véhicule) ou B (terminer PR nº 3) ; faire corriger
+l'import du JSON complet partout où ce module a été copié ; puis les gates déjà listés ci-dessous (build servi,
+Po Poulet NDG affiché ou non, jeton Coolify, Clover MFA, Google/Apple, portails de livraison, photos réelles,
+matrice d'allergènes). **Non fait, par interdiction ou par absence d'accès :** déploiement, fusion, courriel, achat,
+reset, création de comptes, modification de Clover ou de DNS.
+
 ## Reprise exacte — 2026-12-12 04:40 HNE (Taktak / Claude, écran 3)
 
 **Production prouvée.** `https://popoulet.ca/healthz` et `https://www.popoulet.ca/healthz` → HTTP 200
