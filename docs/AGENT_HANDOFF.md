@@ -11,7 +11,7 @@ fichiers JS (vérifié dans Chrome).
 avant) et `dd14d1c` (72 adresses de l'ordre de Matt du 2026-12-14 en **version publique** : 67 confirmés affichés,
 5 en attente jamais nommés ; le fichier partagé complet n'est pas copié ici, voir `scripts/build-locations-72.ts`).
 Vérifié en local : `tsc` 0, `eslint` 0, 320 tests réussis / 14 ignorés, build `node-server` OK, 26 pages sans résidu ni
-GA4 avant consentement, aucun jeton interne dans `.output`. CI GitHub : voir WORKLOG.
+GA4 avant consentement, aucun jeton interne dans `.output`. CI GitHub : **verte** sur `b062c2c` (run 49820500692, fumée du serveur compilé comprise).
 
 **PR nº 3 : ne pas fusionner tel quel.** CI rouge (catalogue PPP au lieu du maître v3), texte PPP/Pizzeria sur 29/29
 pages explorées et dans 148 fichiers `src`, JSON complet des 72 adresses (références fiscales, adresses candidates,
