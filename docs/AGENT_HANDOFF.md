@@ -1,3 +1,13 @@
+## Suivi des commandes selon les plateformes confirmées — 2026-12-20
+
+La route `/track` utilise les plateformes actives de la marque sur le domaine visité. La recette React hors ligne a reproduit les trois choix partenaires affichés sur Po Poulet et vérifié leur retrait. Le vrai formulaire DirectOrderLookup reste accessible. L’option Uber Eats pour BMBD et les trois plateformes enregistrées pour PPP ont également été vérifiées dans cette recette. Quatre tests de rendu couvrent Po Poulet, www, BMBD et PPP.
+
+CI de la PR à consulter pour la vérification du build.
+
+— Codex
+
+---
+
 ## Répertoire public des centres — 2026-12-20
 
 Le fichier d'origine et les quatre consommateurs avaient les mêmes blobs Git que dans Pita Libanais avant [le correctif de confidentialité](https://github.com/takatakca/pitalibanais.ca/commit/ff12bca7aa493f3539a80686c0c240031dbb9e36). Les 67 adresses publiées, leur ordre et leurs indicateurs de vérification correspondent exactement à la source. Le JSON livré contient huit champs par centre et un total de cinq emplacements en attente. Le rendu affiche la mention « Adresse à confirmer » sur les dix adresses partiellement vérifiées.
