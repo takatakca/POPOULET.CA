@@ -40,6 +40,7 @@ import {
 import { DEFAULT_TIP_PERCENT, MAX_TIP_CENTS, QUEBEC_TAX_RATES, TIP_PERCENTS } from "@/lib/pricing";
 import { restaurantLocations } from "@/config/locations";
 import type { MenuItem } from "@/data/menu";
+import approvedPhotos from "@/data/popoulet-approved-photos.json";
 import type { OrderError } from "@/lib/orders/errors";
 import type { InternalOrder } from "@/lib/orders/types";
 
@@ -47,6 +48,7 @@ export const MOBILE_API_VERSION = 1;
 const ORDER_ID = /^ord_[A-Za-z0-9_-]{5,80}$/;
 const DEVICE_ID = /^[a-f0-9]{64}$/;
 const MAX_TOKENS_PER_CALL = 30;
+const poPouletPhotos = new Map(Object.entries(approvedPhotos.photos));
 
 function abs(origin: string, path: string): string {
   if (!path) return "";
@@ -75,7 +77,10 @@ export interface MobileItem {
   search: string;
 }
 
-function toMobileItem(item: MenuItem, origin: string): MobileItem {
+function toMobileItem(item: MenuItem, origin: string, usePoPouletPhotos: boolean): MobileItem {
+  const approvedPhoto =
+    usePoPouletPhotos && item.cloverItemId ? poPouletPhotos.get(item.cloverItemId) : undefined;
+  const image = approvedPhoto ?? item.image;
   return {
     id: item.id,
     categoryId: item.categoryId,
@@ -87,8 +92,8 @@ function toMobileItem(item: MenuItem, origin: string): MobileItem {
     },
     price: item.price,
     compareAtPrice: item.compareAtPrice ?? null,
-    image: abs(origin, item.image),
-    thumb: abs(origin, thumbOf(item.image)),
+    image: abs(origin, image),
+    thumb: abs(origin, thumbOf(image)),
     badges: item.badges,
     orderable: item.isAvailable && item.price !== null && item.cloverItemId !== null,
     modifierGroups: item.modifierGroups ?? [],
@@ -151,10 +156,12 @@ export function mobileCatalog(
   flags: { onlineOrdering: boolean; interac: boolean },
 ) {
   const directory = getBrand("ppp");
+  const host = URL.canParse(origin) ? new URL(origin).hostname : "";
+  const usePoPouletPhotos = host.replace(/^www\./, "") === getBrand("popoulet").domain;
   const items = menuRepository
     .getItems(null)
     .filter((i) => i.isAvailable)
-    .map((i) => toMobileItem(i, origin));
+    .map((i) => toMobileItem(i, origin, usePoPouletPhotos));
   const known = new Set(items.map((i) => i.id));
   const categories = menuRepository
     .getCategories(null)

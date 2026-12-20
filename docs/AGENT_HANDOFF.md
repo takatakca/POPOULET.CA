@@ -1,3 +1,13 @@
+## Photos du catalogue mobile Po Poulet — 2026-12-20
+
+Les deux hôtes Po Poulet affichent les 119 WebP déjà revus dans [la PR nº 2](https://github.com/takatakca/POPOULET.CA/tree/792bcab95c287534a696b6cef677d22234338d76) dans la réponse locale de `GET /api/mobile/v1/catalog`. Les 119 associations ont été rapprochées par identifiant Clover, dont 12 avec un slug de site différent. Chaque fichier a le même blob Git dans les deux branches. La recette a comparé les réponses hors ligne au code de départ sur Po Poulet, PPP et Mythos. Les 173 articles disponibles, leur prix et leurs conditions de commande sont conservés, et les trois articles sans affectation restent indisponibles.
+
+La [CI de départ sur `340498eb`](https://github.com/takatakca/POPOULET.CA/actions/runs/50670711951/job/156353882854) échoue au smoke test sur `Unmapped catalogue item: pizza-vegetarienne` alors que l'article figure dans le catalogue TypeScript et la table Clover. Le workflow reste sous la revue en cours. Preuve locale seulement, sans lecture de production.
+
+— Codex
+
+---
+
 ## Reprise exacte — 2026-12-12 04:40 HNE (Taktak / Claude, écran 3)
 
 **Production prouvée.** `https://popoulet.ca/healthz` et `https://www.popoulet.ca/healthz` → HTTP 200
