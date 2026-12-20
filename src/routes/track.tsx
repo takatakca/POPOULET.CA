@@ -8,9 +8,11 @@ import { SearchOverlay } from "@/components/search/search-overlay";
 import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { DirectOrderLookup } from "@/components/support/direct-order-lookup";
+import { useBrand } from "@/context/brand";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { trackExternalOrder, trackProviderSelected } from "@/lib/analytics";
-import { orderingChannels } from "@/config/external-presence";
+import { liveLinks } from "@/config/brands";
+import { orderingChannels, type OrderingChannelConfig } from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/track")({
@@ -20,7 +22,7 @@ export const Route = createFileRoute("/track")({
       {
         name: "description",
         content:
-          "Find out where to track a PPP Pizzeria order — PPP Direct, phone orders, Uber Eats, DoorDash or Skip the Dishes.",
+          "Find out where to track an order placed directly, by phone or through a participating marketplace.",
       },
       { property: "og:title", content: "Track your PPP order" },
       {
@@ -36,33 +38,37 @@ export const Route = createFileRoute("/track")({
   component: TrackPage,
 });
 
-type Provider = "ppp_direct" | "phone" | "uber_eats" | "doordash" | "skip" | null;
+type Provider = "ppp_direct" | "phone" | OrderingChannelConfig["id"] | null;
 
-const marketplaceMeta: Record<
-  "uber_eats" | "doordash" | "skip",
-  { labelEn: string; labelFr: string; appUrl: string }
-> = {
-  uber_eats: {
-    labelEn: "Uber Eats",
-    labelFr: "Uber Eats",
-    appUrl: orderingChannels.find((c) => c.id === "uber_eats")!.trackingUrl,
-  },
-  doordash: {
-    labelEn: "DoorDash",
-    labelFr: "DoorDash",
-    appUrl: orderingChannels.find((c) => c.id === "doordash")!.trackingUrl,
-  },
-  skip: {
-    labelEn: "Skip the Dishes",
-    labelFr: "Skip the Dishes",
-    appUrl: orderingChannels.find((c) => c.id === "skip")!.trackingUrl,
-  },
-};
+const marketplaceOptions = [
+  { key: "uber_eats", platform: "ubereats", label: "Uber Eats", name: "Uber Eats" },
+  { key: "doordash", platform: "doordash", label: "DoorDash", name: "DoorDash" },
+  { key: "skip", platform: "skip", label: "Skip", name: "Skip the Dishes" },
+] as const;
 
 function TrackPage() {
+  const brand = useBrand();
   const { t, tr } = usePPP();
   const location = useSelectedRestaurantLocation();
   const [provider, setProvider] = useState<Provider>(null);
+  const livePlatforms = new Set(
+    brand.kitchens
+      .flatMap(({ kitchen }) => liveLinks(brand, kitchen))
+      .filter((link) => link.platform !== "ubereats" || !link.menuOnly)
+      .map(({ platform }) => platform),
+  );
+  const marketplaces = marketplaceOptions.flatMap((option) => {
+    const channel = orderingChannels.find(({ id }) => id === option.key);
+    if (!channel?.orderingUrl || !channel.trackingUrl) return [];
+    if (brand.id !== "ppp" && !livePlatforms.has(option.platform)) return [];
+    return [{ ...option, trackingUrl: channel.trackingUrl }];
+  });
+  const marketplace = marketplaces.find(({ key }) => key === provider);
+  const choices = [
+    { key: "ppp_direct", en: "PPP Direct", fr: "PPP Direct", es: "PPP Direct" },
+    { key: "phone", en: "Phone", fr: "Téléphone", es: "Teléfono" },
+    ...marketplaces.map(({ key, label }) => ({ key, en: label, fr: label, es: label })),
+  ] as const;
   function choose(p: Exclude<Provider, null>) {
     setProvider(p);
     trackProviderSelected(p);
@@ -95,15 +101,7 @@ function TrackPage() {
             {t("How did you order?", "Comment avez-vous commandé?", "¿Cómo hiciste el pedido?")}
           </p>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
-            {(
-              [
-                { key: "ppp_direct", en: "PPP Direct", fr: "PPP Direct" },
-                { key: "phone", en: "Phone", fr: "Téléphone" },
-                { key: "uber_eats", en: "Uber Eats", fr: "Uber Eats" },
-                { key: "doordash", en: "DoorDash", fr: "DoorDash" },
-                { key: "skip", en: "Skip", fr: "Skip" },
-              ] as const
-            ).map((p) => (
+            {choices.map((p) => (
               <button
                 key={p.key}
                 type="button"
@@ -115,7 +113,7 @@ function TrackPage() {
                     : "border-border text-muted-foreground hover:text-foreground"
                 }`}
               >
-                {t(p.en, p.fr, p.key === "phone" ? "Teléfono" : p.en)}
+                {t(p.en, p.fr, p.es)}
               </button>
             ))}
           </div>
@@ -177,30 +175,30 @@ function TrackPage() {
             </div>
           )}
 
-          {(provider === "uber_eats" || provider === "doordash" || provider === "skip") && (
+          {marketplace && (
             <div className="mt-8 border border-border p-5">
               <h2 className="font-display text-2xl uppercase leading-none">
                 {t("Tracked on ", "Suivi sur ", "Seguimiento en ")}
-                {marketplaceMeta[provider].labelEn}
+                {marketplace.name}
               </h2>
               <p className="mt-2 max-w-xl text-sm text-muted-foreground">
                 {t(
-                  `Orders placed on ${marketplaceMeta[provider].labelEn} are tracked entirely in that app or on its website — PPP does not have access to live status for marketplace orders.`,
-                  `Les commandes passées sur ${marketplaceMeta[provider].labelFr} se suivent dans l’application ou sur le site de cette plateforme.`,
-                  `Consulta tu pedido de ${marketplaceMeta[provider].labelEn} en la aplicación o el sitio web de esa plataforma.`,
+                  `Orders placed on ${marketplace.name} are tracked entirely in that app or on its website — PPP does not have access to live status for marketplace orders.`,
+                  `Les commandes passées sur ${marketplace.name} se suivent dans l’application ou sur le site de cette plateforme.`,
+                  `Consulta tu pedido de ${marketplace.name} en la aplicación o el sitio web de esa plataforma.`,
                 )}
               </p>
               <a
-                href={marketplaceMeta[provider].appUrl}
+                href={marketplace.trackingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackExternalOrder(provider, location.id, "/track")}
+                onClick={() => trackExternalOrder(marketplace.key, location.id, "/track")}
                 className="press-tap mt-5 inline-flex items-center gap-2 border border-border px-4 py-2.5 font-display text-sm uppercase leading-none hover:border-primary focus-ppp"
               >
                 {t(
-                  `Open ${marketplaceMeta[provider].labelEn} orders`,
-                  `Ouvrir les commandes ${marketplaceMeta[provider].labelFr}`,
-                  `Abrir los pedidos de ${marketplaceMeta[provider].labelEn}`,
+                  `Open ${marketplace.name} orders`,
+                  `Ouvrir les commandes ${marketplace.name}`,
+                  `Abrir los pedidos de ${marketplace.name}`,
                 )}
                 <ExternalLink className="h-4 w-4" />
               </a>

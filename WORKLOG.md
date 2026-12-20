@@ -1,3 +1,5 @@
+2026-12-20 | Codex | codex/popoulet-track-marketplaces | brouillon | /track limite les plateformes aux boutiques confirmées et conserve le suivi Direct | CI standard à suivre.
+
 2026-12-20 | Codex | clone-pppmtl-2026-12-14 → PR #3 | PR #3 | Répertoire public minimal repris de Pita : 67 adresses identiques, dont 10 à confirmer, cinq en attente comptées seulement | CI exacte à suivre.
 
 2026-12-20 | Codex | clone-pppmtl-2026-12-14 → PR #3 | PR #3 | Smoke test catalogue corrigé et deux entrées photo orphelines retirées | 176 fiches source, 173 actives, 3 offres et cas de rejet vérifiés hors ligne. CI du correctif à suivre.
