@@ -1,3 +1,13 @@
+## Répertoire public des centres — 2026-12-20
+
+Le fichier d'origine et les quatre consommateurs avaient les mêmes blobs Git que dans Pita Libanais avant [le correctif de confidentialité](https://github.com/takatakca/pitalibanais.ca/commit/ff12bca7aa493f3539a80686c0c240031dbb9e36). Les 67 adresses publiées, leur ordre et leurs indicateurs de vérification correspondent exactement à la source. Le JSON livré contient huit champs par centre et un total de cinq emplacements en attente. Le rendu affiche la mention « Adresse à confirmer » sur les dix adresses partiellement vérifiées.
+
+Le fichier complet est retiré de l'arbre courant. Les données de menu et le workflow compilé gardent les mêmes blobs. Le contrôle de concordance est hors ligne.
+
+— Codex
+
+---
+
 ## Smoke test du catalogue compilé — 2026-12-20
 
 Le parseur de [la CI `b923391`](https://github.com/takatakca/POPOULET.CA/actions/runs/50673622297/job/156363067910) omettait `pizza-vegetarienne`. Le contrôle lit maintenant 176 identifiants de la source TypeScript et les rapproche de la table et de l'instantané Clover. La recette couvre les 173 articles actifs, les trois offres, les fichiers de photo et les miniatures pour le catalogue partagé et Po Poulet. Elle rejette les identifiants inconnus et les photos mal associées.

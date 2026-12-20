@@ -1,3 +1,5 @@
+2026-12-20 | Codex | clone-pppmtl-2026-12-14 → PR #3 | PR #3 | Répertoire public minimal repris de Pita : 67 adresses identiques, dont 10 à confirmer, cinq en attente comptées seulement | CI exacte à suivre.
+
 2026-12-20 | Codex | clone-pppmtl-2026-12-14 → PR #3 | PR #3 | Smoke test catalogue corrigé et deux entrées photo orphelines retirées | 176 fiches source, 173 actives, 3 offres et cas de rejet vérifiés hors ligne. CI du correctif à suivre.
 
 2026-12-20 | Codex | clone-pppmtl-2026-12-14 → PR #3 | PR #3 | 119 photos WebP approuvées reprises dans le catalogue mobile Po Poulet par identifiant Clover exact, recette isolée verte | CI officielle à suivre. Le parseur du smoke test préexistant échoue sur pizza-vegetarienne (run 50670711951).
