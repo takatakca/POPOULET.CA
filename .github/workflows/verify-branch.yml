@@ -76,13 +76,14 @@ jobs:
           server_pid=$!
           trap 'kill "$server_pid" 2>/dev/null || true; cat "$server_log"' EXIT
 
-          node --input-type=module <<'JS'
+          node --experimental-strip-types --input-type=module <<'JS'
           import assert from "node:assert/strict";
-          import { readFileSync } from "node:fs";
           import { setTimeout as delay } from "node:timers/promises";
+          import { checkMobileCatalog } from "./scripts/check-popoulet-mobile-catalog.mjs";
 
           const origin = "http://127.0.0.1:4173";
-          const get = (path) => fetch(new URL(path, origin), { signal: AbortSignal.timeout(3000) });
+          const get = (path, headers) =>
+            fetch(new URL(path, origin), { headers, signal: AbortSignal.timeout(3000) });
 
           let health;
           for (let attempt = 0; attempt < 25; attempt++) {
@@ -112,56 +113,34 @@ jobs:
           const response = await get("/api/mobile/v1/catalog");
           assert.equal(response.status, 200);
           const catalog = await response.json();
-          assert.equal(catalog.brands[0]?.id, "popoulet");
-          assert.equal(catalog.checkout.card, false);
+          await checkMobileCatalog(catalog, origin, get);
+          await assert.rejects(
+            checkMobileCatalog({
+              ...catalog,
+              items: [{ ...catalog.items[0], id: "unmapped-smoke-fixture" }],
+            }, origin, get),
+            /Unmapped catalogue item: unmapped-smoke-fixture/,
+          );
 
-          // Verify actual Clover photo URLs against the reviewed mapping and photo inventory.
-          // The editorial data/menu.json is not the generated API catalogue.
-          const generated = readFileSync("src/data/catalog.generated.ts", "utf8").split("export const generatedItems:")[1];
-          assert.ok(generated, "Missing committed generated catalogue");
-          const sourceRows = [...generated.matchAll(/^  \{\n    id: "([^"]+)",[\s\S]*?\n    image: (\w+),[\s\S]*?\n  \},/gm)];
-          assert.equal(sourceRows.length, 175, "Expected 175 generated menu entries");
-          const slots = new Map([...readFileSync("src/config/clover-item-map.ts", "utf8")
-            .matchAll(/site:\s*"([^"]+)",\s*clover:\s*"([^"]+)"/g)].map(([, site, clover]) => [site, clover]));
-          const photos = new Set([...readFileSync("src/data/clover/photos.generated.ts", "utf8")
-            .matchAll(/^\s*"([A-Z0-9]+)",?$/gm)].map(([, id]) => id));
-          const expected = new Map(sourceRows.map(([, id, imageAsset]) => [id, {
-            clover: slots.get(id), imageAsset, photo: photos.has(slots.get(id)),
-          }]));
-          assert.equal(expected.size, 175, "Generated IDs must be unique");
-          for (const item of catalog.items) {
-            const row = expected.get(item.id);
-            assert.ok(row?.clover, "Unmapped catalogue item: " + item.id);
-            if (row.photo) {
-              assert.equal(item.image, origin + "/menu/clover/" + row.clover + "-1200.webp", item.id);
-            } else {
-              assert.match(item.image, /^http:\/\/127\.0\.0\.1:4173\/assets\/[a-z0-9_.-]+\.(?:jpg|jpeg|png|webp)$/i, item.id);
-              const fallback = await get(item.image);
-              assert.equal(fallback.status, 200, "Bundled fallback: " + item.id);
-              assert.match(fallback.headers.get("content-type") ?? "", /^image\//i, item.id);
-            }
-            assert.equal(item.thumb, item.image.replace(/-1200\.webp$/, "-400.webp"), item.id);
-          }
-          for (const [offerId, itemId] of [
-            ["off-3mcx", "3-mcx-frites-sauce-salade-de-chou-pepsi"],
-            ["off-4mcx", "4-mcx-frites-sauce-salade-de-chou-pepsi"],
-            ["off-poutine", "poutine-classique"],
-          ]) {
-            const offer = catalog.offers.find((entry) => entry.id === offerId);
-            const row = expected.get(itemId);
-            assert.ok(offer && row?.clover, "Missing reviewed offer/item: " + offerId);
-            if (row.photo) assert.equal(offer.image, origin + "/menu/clover/" + row.clover + "-1200.webp", offerId);
-            else assert.match(offer.image, /^http:\/\/127\.0\.0\.1:4173\/assets\/[a-z0-9_.-]+\.(?:jpg|jpeg|png|webp)$/i, offerId);
-            const item = catalog.items.find((entry) => entry.id === itemId);
-            assert.ok(item, "Missing item: " + offerId);
-            assert.equal(offer.price, item.price, offerId);
-          }
-
-          const branded = catalog.items.find((item) => item.image?.startsWith(origin + "/menu/popoulet/"));
-          assert.ok(branded, "The mobile catalog must expose an approved local image");
-          const image = await get(branded.image);
-          assert.equal(image.status, 200);
-          assert.match(image.headers.get("content-type") ?? "", /^image\/webp\b/i);
-          await image.arrayBuffer();
+          const poPouletOrigin = "https://popoulet.ca";
+          const branded = await get("/api/mobile/v1/catalog", {
+            "x-forwarded-host": new URL(poPouletOrigin).host,
+            "x-forwarded-proto": "https",
+          });
+          assert.equal(branded.status, 200);
+          const brandedCatalog = await branded.json();
+          await checkMobileCatalog(brandedCatalog, poPouletOrigin, get, true);
+          const approved = brandedCatalog.items.find(({ image }) =>
+            image.startsWith(poPouletOrigin + "/menu/popoulet/"),
+          );
+          assert.ok(approved, "Missing approved Po Poulet photo");
+          const wrongPhoto = poPouletOrigin + "/menu/popoulet/unreviewed-smoke-fixture.webp";
+          await assert.rejects(
+            checkMobileCatalog({
+              ...brandedCatalog,
+              items: [{ ...approved, image: wrongPhoto }],
+            }, poPouletOrigin, get, true),
+            { actual: wrongPhoto, expected: approved.image },
+          );
           console.log("Verified compiled SHA, web menu, mobile catalog, disabled card checkout and WebP delivery.");
           JS

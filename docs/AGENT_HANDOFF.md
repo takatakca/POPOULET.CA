@@ -1,3 +1,13 @@
+## Smoke test du catalogue compilé — 2026-12-20
+
+Le parseur de [la CI `b923391`](https://github.com/takatakca/POPOULET.CA/actions/runs/50673622297/job/156363067910) omettait `pizza-vegetarienne`. Le contrôle lit maintenant 176 identifiants de la source TypeScript et les rapproche de la table et de l'instantané Clover. La recette couvre les 173 articles actifs, les trois offres, les fichiers de photo et les miniatures pour le catalogue partagé et Po Poulet. Elle rejette les identifiants inconnus et les photos mal associées.
+
+Les fichiers WebP Clover de `vege-burger` et `tacos-boeuf-viande-hache` sont absents de l'arbre Git. Le retrait des deux entrées obsolètes rétablit les images de secours existantes. Po Poulet conserve la photo approuvée du burger végé. Aucun prix, aucune disponibilité et aucune association Clover n'a été modifié.
+
+— Codex
+
+---
+
 ## Photos du catalogue mobile Po Poulet — 2026-12-20
 
 Les deux hôtes Po Poulet affichent les 119 WebP déjà revus dans [la PR nº 2](https://github.com/takatakca/POPOULET.CA/tree/792bcab95c287534a696b6cef677d22234338d76) dans la réponse locale de `GET /api/mobile/v1/catalog`. Les 119 associations ont été rapprochées par identifiant Clover, dont 12 avec un slug de site différent. Chaque fichier a le même blob Git dans les deux branches. La recette a comparé les réponses hors ligne au code de départ sur Po Poulet, PPP et Mythos. Les 173 articles disponibles, leur prix et leurs conditions de commande sont conservés, et les trois articles sans affectation restent indisponibles.
