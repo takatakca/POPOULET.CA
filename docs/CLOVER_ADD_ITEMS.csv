@@ -1,0 +1,23 @@
+site_id,name,category,price_affiche,formats
+promo-une-pizza-large-14-emporter-seulement,"Promo — Une pizza large 14"" (emporter seulement)",Menu promotionnel,16.99,
+promo-repas-familial-emporter-seulement,Promo — Repas familial (emporter seulement),Menu promotionnel,40.99,
+promo-super-familial-emporter-seulement,Promo — Super familial (emporter seulement),Menu promotionnel,59.99,
+sous-marin-pepperoni-14,"Sous-marin Pepperoni — 14""",Sous-Marins,16.0,
+sous-marin-shawarma-14,"Sous-marin Shawarma — 14""",Sous-Marins,17.5,
+sous-marin-shish-taouk-14,"Sous-marin Shish Taouk — 14""",Sous-Marins,17.5,
+sous-marin-steak-14,"Sous-marin Steak — 14""",Sous-Marins,16.75,
+sous-marin-poulet-14,"Sous-marin Poulet — 14""",Sous-Marins,16.75,
+sous-marin-gyros-14,"Sous-marin Gyros — 14""",Sous-Marins,16.75,
+sous-marin-tacos-14,"Sous-marin Tacos — 14""",Sous-Marins,16.75,
+sous-marin-vegetarienne-14,"Sous-marin Végétarienne — 14""",Sous-Marins,16.0,
+brochette-de-poulet,Brochette de Poulet,Pita / Wrap / Assiette,5.0,Assiette=15.99; Duo (2)=21.99
+brochette-de-porc,Brochette de Porc,Pita / Wrap / Assiette,5.0,Assiette=15.99; Duo (2)=21.99
+gateau-entier-au-choix,Gâteau entier — au choix,Desserts,58.95,
+cheesecake-entier-au-choix,Cheesecake entier — au choix,Desserts,60.0,
+sauce-extra,Sauce extra,EXTRA,1.5,
+extra-garniture-salades,Extra garniture — salades,EXTRA,3.5,
+extra-sauce-burgers,Extra sauce — burgers,EXTRA,1.0,
+extra-pizza-fromage,Extra pizza — Fromage,EXTRA,3.99,"10""=4.99; 12""=6.29; 14""=7.49"
+extra-pizza-garniture,Extra pizza — Garniture,EXTRA,2.0,"10""=3.0; 12""=4.0; 14""=5.0"
+extra-pizza-viande,Extra pizza — Viande,EXTRA,3.99,"10""=4.99; 12""=6.29; 14""=7.49"
+substitution-petite-poutine,Substitution — petite poutine,EXTRA,4.0,

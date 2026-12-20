@@ -1,0 +1,199 @@
+site_id,produit,lot_60,id_clover,etat,id_tps,taux_tps_pct,id_tvq,taux_tvq_pct
+6-mcx-frites-sauce-pepsi-croq-ou-ail,6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL),oui,PQTJ2AABECNZG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+10-mcx-frites-sauce-pepsi-croq-ou-ail,10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL),oui,9M2JQR3HE1VD4,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+15-mcx-frites-2-sauces-pepsi-croq-ou-ail,15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL),oui,EF46DMNY50B54,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+25-mcx-frites-3-sauces-2-pepsi-croq-ou-ail,25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL),oui,GSD85QSS9EY66,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits,3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS),oui,1Z3Q6Z3XD36J8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits,4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS),oui,5632F0AR37HG4,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+9-mcx-frites-2-sauces-2-salades-de-chou-3-pepsi-p-frits,9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS),oui,JE8906EWHC53T,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+15-mcx-2-frites-3-sauces-2-salades-de-chou-4-pepsi-p-frits,15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS),oui,J7ANNVEQHJDKE,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-1-2-hamburgers-frite-breuvage,Trio #1 — 2 hamburgers + frite + breuvage,non,ZR4DKS7XCBB06,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-2-cheeseburger-6-ailes-de-poulet-breuvage,Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage,oui,TXR37X7C4MFQ2,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-3-cheeseburger-double-rondelles-d-oignon-breuvage,Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage,non,V04ZTAZFAJHER,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-4-2-burgers-poulet-frite-breuvage,Trio #4 — 2 burgers poulet + frite + breuvage,non,ZMJFXFG7DZZJ4,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-5-burger-poulet-6-ailes-de-poulet-breuvage,Trio #5 — Burger poulet + 6 ailes de poulet + breuvage,oui,K3GJ1FFGXMXH0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-6-burger-double-poulet-mozza-rondelles-d-oignon-breuvage,Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage,non,1FWV6D7D22ZA8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-7-2-hot-dogs-vapeur-frite-breuvage,Trio #7 — 2 hot-dogs Vapeur + frite + breuvage,non,HAB6C0ZVQCY2E,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-8-2-hot-dogs-michigan-frites-breuvage,Trio #8 — 2 hot-dogs Michigan + frites + breuvage,non,E98EWT00ES3FP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-9-2-hot-dogs-supremes-fromage-bacon-frites-breuvage,Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage,non,XYC8N674P8Q2M,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-10-2-pitas-shish-taouk-shawarma-ou-gyros-2-mini-poutines-2-breuvages,"Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",non,4ZTKJ0YEVXXYP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-11-2-assiettes-shish-taouk-shawarma-ou-gyros-2-breuvages,"Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",non,A9J45QQ10ZFD8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-12-2-assiettes-deux-brochettes-poulet-ou-porc-2-breuvages,Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages,non,H5QAG8XDM7KC0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-13-pizza-ghetti,Trio #13 — Pizza-Ghetti,non,Z44M6DE5VS7PE,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-14-pizza-cesar,Trio #14 — Pizza César,non,BR3EP9BV0MKZR,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-15-pizza-lasagne,Trio #15 — Pizza Lasagne,non,6629T4SSTRBHM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-16-lasagne-salade-du-chef-breuvage,Trio #16 — Lasagne + salade du chef + breuvage,non,KW3N9GGREQF9M,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-17-spaghetti-salade-du-chef-breuvage,Trio #17 — Spaghetti + salade du chef + breuvage,non,V9C01D16JPSS8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+trio-18-deux-salades-proteinees-2-breuvages,Trio #18 — Deux salades protéinées + 2 breuvages,non,KHQHQGJ4A8RH8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+tacos-trio-familiale,Tacos Trio Familiale,oui,MT73HS8BAH52C,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+4-assiettes-libanais-au-choix,4 Assiettes Libanais au Choix,non,G52E2A8PG9WZC,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+4-pita-libanais-trio-au-choix,4 Pita Libanais Trio au Choix,oui,PJE3BX3HBY6XM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-napolitaine,Pizza Napolitaine,oui,9Y4WYNJW8FG3P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-vegetarienne,Pizza Végétarienne,oui,PV7K48EG1460E,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-toute-garnie,Pizza Toute Garnie,oui,FYJ5QXV8R7VT2,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-pepperonata,Pizza Pepperonata,oui,CZKGWVHP85VFT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-poulet,Pizza Poulet,oui,4CPFQG1YBKJZC,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-bacon,Pizza Bacon,oui,KEZWKV1KF0YBW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-shawarma,Pizza Shawarma,oui,3KEZ2GZT59MC2,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-shish-taouk,Pizza Shish Taouk,oui,GQD4RH1JXB79R,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-tacos,Pizza Tacos,oui,PRY82QTTQBCPT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-gyros,Pizza Gyros,oui,GDW759EPRDWHW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pizza-philly-steak,Pizza Philly Steak,oui,BX2FTMCSA82ZE,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pain-magique,Pain Magique,non,1VVFQB0HF3PFG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pain-magique-fromage,Pain Magique Fromage,non,YDFQHHE9JCVEJ,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2x-pizza-petite-10,"2x Pizza Petite 10""",non,4S0M1DB4NDS30,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2x-pizza-moyenne-12,"2x Pizza Moyenne 12""",non,EMNACV94ZBWBM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2x-pizza-large-14,"2x Pizza Large 14""",non,WYEF3AJ5BY34P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-a-pizza-petite-10-petite-poutine,"Combo A — Pizza Petite 10"" + petite poutine",non,YC4VER80RB8HW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-b-pizza-moyenne-12-moyenne-poutine,"Combo B — Pizza Moyenne 12"" + moyenne poutine",non,R7VQ76BQP03Q6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-c-pizza-large-14-grande-poutine,"Combo C — Pizza Large 14"" + grande poutine",non,BEJCK56NNWTQW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-1-pizza-bambino-2-pilons-frit-salade-et-sauce-frite-pepsi,Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi,oui,5DJ702E4C6GGE,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-2-pizza-petite-3-pilons-frit-salade-et-sauce-frite-2-pepsi,Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi,oui,26YJMPP5AB5D0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-3-pizza-moyenne-4-pilons-frit-salade-et-sauce-frite-4-canettes-de-pepsi,Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi,oui,K594K709BHENC,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-4-pizza-large-5-pilons-frit-salade-et-sauce-frite-4-canettes-de-pepsi,Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi,oui,WSB1KXAEQKEBT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-5-pizza-bambino-10-ailes-ou-12-croquettes-1-pepsi,Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi,oui,3AB89W14AEZ1W,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-6-pizza-petite-12-ailes-ou-15-croquettes-2-pepsi,Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi,oui,9RRZNJ8HDF1QT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-7-pizza-moyenne-15-ailes-ou-18-croquettes-4-canettes-de-pepsi,Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi,oui,61C09E56D4CD0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-8-pizza-large-20-ailes-ou-25-croquettes-4-canettes-de-pepsi,Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi,oui,T7RZ6YCXJ1R2A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-9-pizza-bambino-sous-marin-pepsi,Combo #9 — Pizza Bambino + sous-marin + Pepsi,non,F2GA9J2HCS7K6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-10-pizza-petite-sous-marin-pepsi,Combo #10 — Pizza Petite + sous-marin + Pepsi,non,AAY56YXMZ1S3E,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-11-pizza-moyenne-sous-marin-pepsi,Combo #11 — Pizza Moyenne + sous-marin + Pepsi,non,B3R76CK0PVCJP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+combo-12-pizza-large-sous-marin-pepsi,Combo #12 — Pizza Large + sous-marin + Pepsi,non,6Y93X2BBAFSY8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2-pizzas-combo-deluxe-2x-bambino,2 Pizzas COMBO DELUXE — 2x Bambino,oui,XD4QV32907P9P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2-pizzas-combo-deluxe-2x-petite,2 Pizzas COMBO DELUXE — 2x Petite,oui,EK5PAZQZ545RG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2-pizzas-combo-deluxe-2x-moyenne,2 Pizzas COMBO DELUXE — 2x Moyenne,oui,6P1030ABY1X7C,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2-pizzas-combo-deluxe-2x-large,2 Pizzas COMBO DELUXE — 2x Large,oui,N8ZXBTCQ6ZBR0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+promo-une-pizza-large-14-emporter-seulement,"Promo — Une pizza large 14"" (emporter seulement)",oui,696VG01EBK32A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+promo-repas-familial-emporter-seulement,Promo — Repas familial (emporter seulement),oui,MWN740SNJ96GG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+promo-super-familial-emporter-seulement,Promo — Super familial (emporter seulement),oui,ZR8WS5W7FT1NA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-pepperoni-7,"Sous-marin Pepperoni — 7""",non,X2501K0GG3NEM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-pepperoni-14,"Sous-marin Pepperoni — 14""",non,MA94T8HJVCM40,absent de la vitrine relevée,,,,
+sous-marin-shawarma-7,"Sous-marin Shawarma — 7""",non,DMXXWSMB26250,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-shawarma-14,"Sous-marin Shawarma — 14""",non,CH90NGA9NDR7W,absent de la vitrine relevée,,,,
+sous-marin-shish-taouk-7,"Sous-marin Shish Taouk — 7""",non,8QY1VZ96HGJKR,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-shish-taouk-14,"Sous-marin Shish Taouk — 14""",non,1K48X4WH0KPB0,absent de la vitrine relevée,,,,
+sous-marin-steak-7,"Sous-marin Steak — 7""",non,81JCAM9M1V9QJ,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-steak-14,"Sous-marin Steak — 14""",non,QFCRG1Q716GVR,absent de la vitrine relevée,,,,
+sous-marin-poulet-7,"Sous-marin Poulet — 7""",non,0Z5KZ937VXPGW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-poulet-14,"Sous-marin Poulet — 14""",non,55JQW3ETTZRHW,absent de la vitrine relevée,,,,
+sous-marin-gyros-7,"Sous-marin Gyros — 7""",non,YVZKRHA5SZWCP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-gyros-14,"Sous-marin Gyros — 14""",non,XATXFN638RDTT,absent de la vitrine relevée,,,,
+sous-marin-tacos-7,"Sous-marin Tacos — 7""",oui,9CJ0N85E1WPNY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-tacos-14,"Sous-marin Tacos — 14""",oui,F2P3J8SMZ6B2A,absent de la vitrine relevée,,,,
+sous-marin-vegetarienne-7,"Sous-marin Végétarienne — 7""",non,Z2T5680QW33EA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sous-marin-vegetarienne-14,"Sous-marin Végétarienne — 14""",non,BXFGTD1EFK3XC,absent de la vitrine relevée,,,,
+frites-maison,Frites Maison,non,N27C2RAXVV4Y8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-classique,Poutine classique,non,7BF0CQ2WDEY2R,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-tacos,Poutine Tacos,non,BGMKG4QVXZXV2,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-toute-garnie,Poutine Toute Garnie,non,JJRB835A5C4V2,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-gyros,Poutine Gyros,non,H9Q6YDCSNF218,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-italienne,Poutine Italienne,non,V8SW1SPAEYF5P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-steak,Poutine Steak,non,AA5T55NBBQSCM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-shish-taouk,Poutine Shish Taouk,non,TFF125JTRPYZ6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-hot-dog,Poutine Hot-dog,non,GHMMXTN9XTCEW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-bacon,Poutine Bacon,non,0JWAY1VMJ2M2J,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+frites-sauce,Frites Sauce,non,48BQ2M1BCYXWP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+frites-michigan,Frites Michigan,non,A5D88EY1G2B1P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+poutine-shawarma,Poutine Shawarma,non,VNDJXW31BYDV8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+big-matt,Big Matt,non,GEXZQ53GK93C0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+rondelles-d-oignon,Rondelles d'oignon,non,RT6HGTMYT1F6E,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+hot-dog-toaste,Hot-dog Toasté,non,H22MA0YY0R4TW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+samoussa-2-mcx,Samoussa 2(MCX),non,RGHG7YHPHPY1A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+empanadas,Empanadas,non,GRY1026TH1T6M,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+vege-burger,Végé Burger,non,GX9APBAA9SG9W,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+burger-poulet,Burger Poulet,non,HT19ENNG0E2QA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+burger-poisson,Burger Poisson,non,QXSABG94QS1F0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+philly-burger,Philly Burger,non,8RRW243269DSP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sloppy-joe,Sloppy Joe,non,DRWRTRPHWEBSG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+hot-dog-vapeur,Hot-dog Vapeur,non,T2Q5GSGQA9QM6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+hot-dog-michigan,Hot-dog Michigan,non,BCFQM8RZZ9GMP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+hot-dog-supreme,Hot-dog Suprême,non,43472J9YW6ZA0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pate-jamaicain,Pâté jamaïcain,non,0WJWVRF0E30HY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+hamburger,Hamburger,non,TNHW4S2PJPDET,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+cheeseburger,Cheeseburger,non,HM49MB9XYVMWT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-shish-taouk,Pita / Wrap Shish Taouk,non,597X8A3860936,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-viande-tacos,Pita / Wrap Viande Tacos,oui,NN9J8JNZM6F6P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-souvlaki-porc,Pita / Wrap Souvlaki Porc,non,DJY7QBZW0SCCG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-shawarma,Pita / Wrap Shawarma,non,WVP2PV58R83VT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-gyros,Pita / Wrap Gyros,non,R06FJ1J754K70,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-souvlaki-poulet,Pita / Wrap Souvlaki Poulet,non,143A5SF8PBW3G,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-vegetarien,Pita / Wrap Végétarien,oui,2XP0YDZVBPT94,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-shawarma,Assiette Shawarma,non,KAHRY3GB43ZR8,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-shish-taouk,Assiette Shish Taouk,non,4MY54W143VJKA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-viande-tacos,Assiette Viande Tacos,non,XTQBFGSREN6WP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-gyros,Assiette Gyros,non,1JBFM5YK1MSGT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-souvlaki-porc,Assiette Souvlaki Porc,non,93A61ZY15KTWY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-souvlaki-poulet,Assiette Souvlaki Poulet,non,D74FME072WNFE,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-vegetarien,Assiette Végétarien,non,TZJTHVQVKRHBR,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+assiette-mixte-shish-taouk-shawarma,Assiette Mixte — Shish Taouk & Shawarma,non,727Z9F3YVT1HW,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pita-wrap-mixte-shish-taouk-shawarma,Pita / Wrap Mixte — Shish Taouk & Shawarma,non,MKHYNCFYDQXQY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+brochette-de-poulet,Brochette de Poulet,oui,A2NDPMHHJ1HXG,absent de la vitrine relevée,,,,
+brochette-de-porc,Brochette de Porc,oui,KWV4YK19EB2SP,absent de la vitrine relevée,,,,
+salade-grecque,Salade Grecque,non,3X7W15NDS9YK4,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-steak,Salade Steak,non,QE2Q885XFFT0A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-shish-taouk,Salade Shish Taouk,non,9WJ119FVZ9CZG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-shawarma,Salade Shawarma,non,4BZ1WR4YF7QDT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-poulet,Salade Poulet,non,Q0RJH1DDQEEVY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-gyros,Salade Gyros,non,NTAAMAH1JP1YR,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-cesar,Salade César,non,QHACT24KE119P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-maison,Salade Maison,non,WRYSANG402512,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+nachos-steak,Nachos Steak,non,NRZZ3XN458F8E,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+quesadillas-steak,Quesadillas Steak,non,7EF6BC6506X2A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+tacos-boeuf-viande-hache,Tacos Boeuf (Viande Hache),oui,K199BVVZJ3WEP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+quesadillas-buf,Quesadillas Bœuf,non,XN2YG06BHX63W,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+quesadillas-poulet,Quesadillas Poulet,non,G9ZZ2BG8P5J7P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+nachos-buf,Nachos Bœuf,non,43W3XWAZ78VKA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+nachos-poulet,Nachos Poulet,non,DAZQFAT9RX7DY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+tacos-haricots-noir,Tacos Haricots Noir,non,9VT50FXQ4RFA6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+tacos-poulet,Tacos Poulet,non,JDE3K8K9ETDB2,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+tacos-steak,Tacos Steak,non,CC2JG7EYN9QTG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+quesadillas-haricots-noirs,Quesadillas Haricots Noirs,non,TQ3WPBPYVFH20,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+burritos-haricots-noirs,Burritos Haricots Noirs,non,CSH40D9HQ784J,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+burritos-buf,Burritos Bœuf,non,D7D8QVXBP0HSJ,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+burritos-poulet,Burritos Poulet,non,TJFWSWFXW2XDP,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+burritos-steak,Burritos Steak,non,Q8T19M23HZB8P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+nachos-haricots-noirs,Nachos Haricots Noirs,non,PSV66A91RNA7E,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+nachos-fromage-en-sauce,Nachos Fromage en Sauce,non,HY7370H42A8PJ,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+lasagne,Lasagne,non,91C07N6A2VDHA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+spaghetti-gratinee,Spaghetti gratinée,non,1NM1MXQ5QY48P,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+spaghetti-reguliere,Spaghetti régulière,non,G3XSH4PG07478,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-nutella,Gâteau Nutella,non,PKW78B88KZHPY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+cheesecake-oreo,Cheesecake Oreo,non,9BH4C37D32D98,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-skor,Gâteau Skor,non,9VT6C1M23DNAR,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-oreo,Gâteau Oréo,non,9PZ89C9Y5VJA0,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-citron,Gâteau Citron,non,QBQDDD7V8TG68,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-carotte,Gâteau Carotte,non,T12CC1Z7W38ZM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-amaretto,Gâteau Amaretto,non,XG8BV51VSMRG4,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-ferrero-rocher,Gâteau Ferrero Rocher,non,E7T25Y1XPHN3A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-red-velvet,Gâteau Red Velvet,non,Z68DXWMMA7B6W,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+cheesecake-fraise,Cheesecake Fraise,non,7BD48QYNE30F6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+cheesecake-amaretto,Cheesecake Amaretto,non,CN917JJCM514Y,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+cheesecake-pistache,Cheesecake Pistache,non,6JV0JDXBMS79A,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+crepe,Crêpe,oui,FM3GRQBRXJT5M,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gaufre,Gaufre,oui,4RZHQEWZ5EZ8W,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+gateau-entier-au-choix,Gâteau entier — au choix,non,S0FPE1V152D96,absent de la vitrine relevée,,,,
+cheesecake-entier-au-choix,Cheesecake entier — au choix,non,2AGCM8TRCJ4H2,absent de la vitrine relevée,,,,
+slush,Slush,non,XBC44J0XGW846,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+root-beer,Root Beer,non,BMVW3SX774K7G,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+7up,7UP,non,96JJ7KK0059J6,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+orange-crush,Orange Crush,non,SVDF5RFFFHAPY,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+cream-soda,Cream Soda,non,E2D6NW8BY4ZNR,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+ginger-ale,Ginger Ale,non,Z98BT09DS5GRT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+coca-cola-coke,Coca-Cola / Coke,non,6CE1CW5KW31MT,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+bouteille-d-eau,Bouteille d'eau,non,5187NBRCYT454,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+pepsi,Pepsi,non,JX7E4HAPBSHAA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+diet-pepsi,Diet Pepsi,non,NPJQXA39K0QNA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+1-pilon-de-poulet,(1) PILON DE POULET,oui,DMC178ED7GTPC,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+1-ail-de-poulet,(1) AIL DE POULET,oui,9YX4SG4B5KGPC,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+salade-de-choux,SALADE DE CHOUX,non,YR956YC5NHQQG,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+2-fromage-feta,(2) FROMAGE FETA,oui,SH6288Z189A7W,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+sauce-extra,Sauce extra,oui,035CF7FXSVT8M,absent de la vitrine relevée,,,,
+extra-garniture-salades,Extra garniture — salades,oui,NCE8SSAC7AZPM,absent de la vitrine relevée,,,,
+extra-sauce-burgers,Extra sauce — burgers,oui,417DVN1P6BRQ0,absent de la vitrine relevée,,,,
+extra-pizza-fromage,Extra pizza — Fromage,oui,QSDKK3V7G0QVM,absent de la vitrine relevée,,,,
+extra-pizza-garniture,Extra pizza — Garniture,oui,HPQVSR4FMTAYT,absent de la vitrine relevée,,,,
+extra-pizza-viande,Extra pizza — Viande,oui,RFM3JDQDXNE56,absent de la vitrine relevée,,,,
+substitution-petite-poutine,Substitution — petite poutine,oui,0R7QXJAEN3YBE,absent de la vitrine relevée,,,,
+bol-choix-du-chef-salade-reguliere,Bol Choix du Chef — Salade régulière,oui,GC1HT080BVSXA,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+bol-choix-du-chef-salade-cesar,Bol Choix du Chef — Salade César,oui,GK36S0FD949R4,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
+bol-choix-du-chef-salade-grecque,Bol Choix du Chef — Salade grecque,oui,S4ER0SF250TRM,affectation vitrine observée,7XDV026BTCY5J,5,8ZX0Z199ARXDR,9.975
