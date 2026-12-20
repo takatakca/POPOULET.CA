@@ -122,8 +122,8 @@ jobs:
             assert.equal(item.thumb, item.image.replace(/-1200\.webp$/, "-400.webp"), item.id);
           }
           for (const [offerId, itemId] of [
-            ["off-3mcx", "3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
-            ["off-4mcx", "4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
+            ["off-3mcx", "3-mcx-frites-sauce-salade-de-chou-pepsi"],
+            ["off-4mcx", "4-mcx-frites-sauce-salade-de-chou-pepsi"],
             ["off-poutine", "poutine-classique"],
           ]) {
             const offer = catalog.offers.find((entry) => entry.id === offerId);
