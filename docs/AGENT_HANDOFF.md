@@ -1,29 +1,42 @@
-## Reprise exacte — 2026-12-16 (Taktak / Claude, écran 7)
+## Suivi des commandes selon les plateformes confirmées — 2026-12-20
 
-**Production prouvée (lecture publique, 2026-12-16 ~09:35 HNE).** `https://popoulet.ca/healthz` →
-`{"status":"ok","service":"bmbd","commit":"fea42c0d65ad962fe8734bd994b183201f8bbcb3"}` (inchangé depuis le 14 déc. ;
-l'écran 5 relève les mêmes valeurs sur www.popoulet.ca, popoulet.on2go.ca, bmbd.ca). popoulet.ca est EN LIGNE
-mais servi par l'application BMBD, **pas par ce dépôt** : aucune preuve LIVE pour ce dépôt, le projet n'est pas
-finalisé. L'accueil et `/locations` live n'ont aucun terme BMBD/PPP/Pizzeria/NDG et aucun jeton interne dans leurs
-fichiers JS (vérifié dans Chrome).
+La route `/track` utilise les plateformes actives de la marque sur le domaine visité. La recette React hors ligne a reproduit les trois choix partenaires affichés sur Po Poulet et vérifié leur retrait. Le vrai formulaire DirectOrderLookup reste accessible. L’option Uber Eats pour BMBD et les trois plateformes enregistrées pour PPP ont également été vérifiées dans cette recette. Quatre tests de rendu couvrent Po Poulet, www, BMBD et PPP.
 
-**PR nº 2 (DRAFT, non servie).** Ajouts de cette passe : `7c2fae1` (FAQ « Montréal-Nord » retirée + test qui échouait
-avant) et `dd14d1c` (72 adresses de l'ordre de Matt du 2026-12-14 en **version publique** : 67 confirmés affichés,
-5 en attente jamais nommés ; le fichier partagé complet n'est pas copié ici, voir `scripts/build-locations-72.ts`).
-Vérifié en local : `tsc` 0, `eslint` 0, 320 tests réussis / 14 ignorés, build `node-server` OK, 26 pages sans résidu ni
-GA4 avant consentement, aucun jeton interne dans `.output`. CI GitHub : **verte** sur `b062c2c` (run 49820500692, fumée du serveur compilé comprise).
+CI de la PR à consulter pour la vérification du build.
 
-**PR nº 3 : ne pas fusionner tel quel.** CI rouge (catalogue PPP au lieu du maître v3), texte PPP/Pizzeria sur 29/29
-pages explorées et dans 148 fichiers `src`, JSON complet des 72 adresses (références fiscales, adresses candidates,
-chemins de notes privées) embarqué dans le JS public, décisions du 2026-12-10 supprimées (GA4 avec consentement,
-alerte fraude, suppléments, `/allergens`, règles de prix). Preuves : `docs/REPRISE-2026-12-15.md` §2. Je n'ai écrit
-aucun commit sur sa branche ni commenté le PR.
+— Codex
 
-**Prochaine action exacte (Matt).** Choisir A (PR nº 2 est le véhicule) ou B (terminer PR nº 3) ; faire corriger
-l'import du JSON complet partout où ce module a été copié ; puis les gates déjà listés ci-dessous (build servi,
-Po Poulet NDG affiché ou non, jeton Coolify, Clover MFA, Google/Apple, portails de livraison, photos réelles,
-matrice d'allergènes). **Non fait, par interdiction ou par absence d'accès :** déploiement, fusion, courriel, achat,
-reset, création de comptes, modification de Clover ou de DNS.
+---
+
+## Répertoire public des centres — 2026-12-20
+
+Le fichier d'origine et les quatre consommateurs avaient les mêmes blobs Git que dans Pita Libanais avant [le correctif de confidentialité](https://github.com/takatakca/pitalibanais.ca/commit/ff12bca7aa493f3539a80686c0c240031dbb9e36). Les 67 adresses publiées, leur ordre et leurs indicateurs de vérification correspondent exactement à la source. Le JSON livré contient huit champs par centre et un total de cinq emplacements en attente. Le rendu affiche la mention « Adresse à confirmer » sur les dix adresses partiellement vérifiées.
+
+Le fichier complet est retiré de l'arbre courant. Les données de menu et le workflow compilé gardent les mêmes blobs. Le contrôle de concordance est hors ligne.
+
+— Codex
+
+---
+
+## Smoke test du catalogue compilé — 2026-12-20
+
+Le parseur de [la CI `b923391`](https://github.com/takatakca/POPOULET.CA/actions/runs/50673622297/job/156363067910) omettait `pizza-vegetarienne`. Le contrôle lit maintenant 176 identifiants de la source TypeScript et les rapproche de la table et de l'instantané Clover. La recette couvre les 173 articles actifs, les trois offres, les fichiers de photo et les miniatures pour le catalogue partagé et Po Poulet. Elle rejette les identifiants inconnus et les photos mal associées.
+
+Les fichiers WebP Clover de `vege-burger` et `tacos-boeuf-viande-hache` sont absents de l'arbre Git. Le retrait des deux entrées obsolètes rétablit les images de secours existantes. Po Poulet conserve la photo approuvée du burger végé. Aucun prix, aucune disponibilité et aucune association Clover n'a été modifié.
+
+— Codex
+
+---
+
+## Photos du catalogue mobile Po Poulet — 2026-12-20
+
+Les deux hôtes Po Poulet affichent les 119 WebP déjà revus dans [la PR nº 2](https://github.com/takatakca/POPOULET.CA/tree/792bcab95c287534a696b6cef677d22234338d76) dans la réponse locale de `GET /api/mobile/v1/catalog`. Les 119 associations ont été rapprochées par identifiant Clover, dont 12 avec un slug de site différent. Chaque fichier a le même blob Git dans les deux branches. La recette a comparé les réponses hors ligne au code de départ sur Po Poulet, PPP et Mythos. Les 173 articles disponibles, leur prix et leurs conditions de commande sont conservés, et les trois articles sans affectation restent indisponibles.
+
+La [CI de départ sur `340498eb`](https://github.com/takatakca/POPOULET.CA/actions/runs/50670711951/job/156353882854) échoue au smoke test sur `Unmapped catalogue item: pizza-vegetarienne` alors que l'article figure dans le catalogue TypeScript et la table Clover. Le workflow reste sous la revue en cours. Preuve locale seulement, sans lecture de production.
+
+— Codex
+
+---
 
 ## Reprise exacte — 2026-12-12 04:40 HNE (Taktak / Claude, écran 3)
 

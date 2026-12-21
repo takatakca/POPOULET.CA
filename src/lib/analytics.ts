@@ -32,7 +32,6 @@ export type PPPEvent =
   | "external_presence_clicked"
   | "track_provider_selected"
   | "support_route_selected"
-  | "callback_requested"
   | "favourite_added"
   | "favourite_removed"
   | "saved_address_added"
@@ -40,12 +39,6 @@ export type PPPEvent =
   | "reorder_added";
 
 export function track(event: PPPEvent, payload: Record<string, unknown> = {}) {
-  if (typeof window === "undefined") return;
-  try {
-    if (window.localStorage.getItem("popoulet.analytics.consent.v1") !== "granted") return;
-  } catch {
-    return;
-  }
   if (import.meta.env.DEV) {
     console.debug("[ppp:event]", event, payload);
   }
@@ -68,7 +61,7 @@ export function trackSocialLink(
 }
 
 /**
- * Any outbound click to an external Po Poulet profile, listing or storefront.
+ * Any outbound click to an external PPP profile, listing or storefront.
  * Carries the real provider — never a hardcoded one — plus the category and
  * the location the record belongs to. No personal data, ever.
  */
@@ -93,16 +86,8 @@ export function trackProviderSelected(
 
 /** Support routing choice (which contact path a visitor picked). */
 export function trackSupportRouted(
-  route: "location" | "general" | "phone_order" | "track_order" | "callback",
+  route: "location" | "general" | "phone_order" | "track_order",
   sourcePage = typeof window === "undefined" ? "" : window.location.pathname,
 ) {
   track("support_route_selected", { route, sourcePage });
-}
-
-/** Callback request submitted from the CallbackSheet, before/without a live provider. */
-export function trackCallbackRequested(
-  payload: { locationId: string | null; reason: string },
-  sourcePage = typeof window === "undefined" ? "" : window.location.pathname,
-) {
-  track("callback_requested", { ...payload, sourcePage });
 }

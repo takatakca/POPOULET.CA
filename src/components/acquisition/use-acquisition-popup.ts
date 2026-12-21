@@ -1,21 +1,17 @@
 import { useEffect, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { usePPP } from "@/context/ppp-store";
-import { useCustomerSession } from "@/lib/customer/session";
 import { backendEnabled } from "@/lib/customer/repositories";
 
 const DISMISSED_KEY = "ppp.welcome.dismissed.v1";
 /** Survives the session so a second visit gets the returning-customer wording. */
 const SEEN_KEY = "ppp.welcome.seen.v1";
-const MEMBER_KEY = "popoulet.welcome.registered.v1";
 
 /** Routes where a welcome interruption would get in the customer's way (and staff screens: the kitchen tablet). */
 const SUPPRESSED = [
   "/account/sign-in",
   "/account/sign-up",
   "/account/forgot-password",
-  "/checkout",
-  "/orders",
   "/dev",
   "/admin",
 ];
@@ -26,7 +22,7 @@ function isSuppressed(pathname: string) {
 
 function alreadyDismissed() {
   try {
-    return window.sessionStorage.getItem(DISMISSED_KEY) === "1" || window.localStorage.getItem(MEMBER_KEY) === "1";
+    return window.sessionStorage.getItem(DISMISSED_KEY) === "1";
   } catch {
     return true;
   }
@@ -47,7 +43,6 @@ function isReturningVisitor() {
 
 export function useAcquisitionPopup() {
   const { searchOpen, locationSheetOpen, orderSheetOpen, cartOpen } = usePPP();
-  const { status } = useCustomerSession();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [open, setOpen] = useState(false);
   const [navCount, setNavCount] = useState(0);
@@ -57,16 +52,8 @@ export function useAcquisitionPopup() {
     setNavCount((n) => n + 1);
   }, [pathname]);
 
-  useEffect(() => {
-    if (status === "member" || status === "onboarding") {
-      setOpen(false);
-      try { window.localStorage.setItem(MEMBER_KEY, "1"); } catch { /* storage unavailable */ }
-    }
-  }, [status]);
-
   const blocked =
     !backendEnabled ||
-    status !== "signed_out" ||
     isSuppressed(pathname) ||
     searchOpen ||
     locationSheetOpen ||
@@ -115,5 +102,5 @@ export function useAcquisitionPopup() {
     setOpen(false);
   };
 
-  return { open: open && !blocked && !alreadyDismissed(), dismiss, returning };
+  return { open: open && !blocked, dismiss, returning };
 }

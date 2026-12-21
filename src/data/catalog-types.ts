@@ -1,11 +1,10 @@
 /** Shapes shared by the generated NDG catalog and the hand-written menu module. */
 
 export interface ModifierChoice {
-  /** Reviewed photo of this specific option on this item. */
-  image?: string;
   id: string;
   labelEn: string;
   labelFr: string;
+  labelEs?: string;
   /**
    * Dollars added by this option, from Clover. `null` only when no price is
    * published for it (never invented).
@@ -18,6 +17,7 @@ export interface ModifierGroup {
   id: string;
   labelEn: string;
   labelFr: string;
+  labelEs?: string;
   required: boolean;
   /** Options to choose at least (Clover `minRequired`). Absent = 1 when required, else 0. */
   min?: number;
@@ -62,8 +62,6 @@ export interface GeneratedItem {
   aliasesEs?: string[];
   price: number | null;
   compareAtPrice: number | null;
-  /** In-store poster price (catalogue v3). Never displayed; the site price is poster x 1.15 (pickup). */
-  posterPrice?: number | null;
   image: string;
   modifierGroups: ModifierGroup[];
 }

@@ -16,7 +16,7 @@ const dotClass: Record<StoryStatus, string> = {
 };
 
 /**
- * Homepage band: the two Po Poulet kitchens, with an
+ * "From Montréal-Nord to the next chapter" — homepage brand story with an
  * honest, non-operational expansion timeline. No fabricated dates.
  */
 export function StoryBand() {
@@ -34,32 +34,40 @@ export function StoryBand() {
       <div className="relative mx-auto max-w-[80rem] px-3 py-12 sm:px-6 lg:py-16">
         <Reveal className="max-w-2xl">
           <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-            {t("Po Poulet", "Po Poulet")}
+            {t("The PPP story", "L'histoire de PPP")}
           </p>
           <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
-            {t("Two kitchens,", "Deux cuisines,")}
+            {t("Montréal-Nord to", "De Montréal-Nord")}
             <br />
-            <span className="text-flame">{t("one Po Poulet", "un seul Po Poulet")}</span>
+            <span className="text-flame">{t("the next chapter", "au prochain chapitre")}</span>
           </h2>
           <p className="mt-3 max-w-xl text-sm text-muted-foreground">
             {t(
-              "Fried chicken, wings, nuggets and chicken burgers, plus poutine, subs, pitas and pizza — in Notre-Dame-de-Grâce and Saint-Léonard, every day from 11 a.m. to 11 p.m.",
-              "Poulet frit, ailes, croquettes et burgers au poulet, ainsi que poutine, sous-marins, pitas et pizza — à Notre-Dame-de-Grâce et à Saint-Léonard, tous les jours de 11 h à 23 h.",
+              "PPP started as one kitchen in Montréal-Nord. That original store is closed today, but the recipes moved with us — first to NDG, then Sainte-Catherine E, and now toward a handful of new neighbourhoods.",
+              "PPP est né d'une seule cuisine à Montréal-Nord. Ce premier commerce est fermé aujourd'hui, mais les recettes nous ont suivis — d'abord à NDG, puis Sainte-Catherine E, et maintenant vers de nouveaux quartiers.",
             )}
           </p>
           <Link
             to="/about"
             className="cta-motion mt-4 inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
           >
-            {t("About Po Poulet", "À propos de Po Poulet")}
+            {t("Read our story", "Lire notre histoire")}
             <ArrowUpRight className="cta-arrow h-4 w-4" />
           </Link>
         </Reveal>
 
-        <Reveal delay={100} className="mt-10 overflow-x-auto">
-          <ol className="flex min-w-max items-start gap-0">
+        <Reveal delay={100} className="mt-10">
+          <ol
+            tabIndex={0}
+            aria-label={t(
+              "PPP locations over time",
+              "Historique des emplacements PPP",
+              "Historia de las sucursales de PPP",
+            )}
+            className="flex items-start gap-0 overflow-x-auto focus-ppp"
+          >
             {timeline.map((s, i) => (
-              <li key={`${s.place.en}-${i}`} className="flex items-start">
+              <li key={`${s.place.en}-${i}`} className="flex shrink-0 items-start">
                 <div className="flex w-36 flex-col items-start gap-2 sm:w-44">
                   <span
                     className={`h-3 w-3 shrink-0 rounded-full ${dotClass[s.status]}`}

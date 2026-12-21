@@ -1,6 +1,4 @@
-import { priceFor } from "@/lib/price-rules";
-import { menuRepository } from "@/lib/menu-repository";
-import type { MenuItem, OrderMode } from "@/data/menu";
+import type { MenuItem, OrderMode, Lang } from "@/data/menu";
 import {
   checkSelections,
   keepKnownSelections,
@@ -35,6 +33,11 @@ export interface CartTotals {
   itemCount: number;
 }
 
+/** A saved link can resolve to an item that is no longer sold at the current kitchen. */
+export function isItemAvailableAt(item: MenuItem, locationId?: string | null): boolean {
+  return item.isAvailable && (locationId == null || item.locationIds.includes(locationId));
+}
+
 /**
  * The customer cart shares Clover's real min/max modifier rules with server
  * checkout. Reject incomplete or stale lines before they reach the checkout
@@ -47,8 +50,7 @@ export function canAddCartLine(
   locationId?: string | null,
 ): boolean {
   return (
-    item.isAvailable &&
-    (locationId == null || item.locationIds.includes(locationId)) &&
+    isItemAvailableAt(item, locationId) &&
     Number.isSafeInteger(quantity) &&
     quantity >= 1 &&
     quantity <= 50 &&
@@ -149,31 +151,23 @@ export function newLine(
 }
 
 /** Human-readable summary of a line's chosen options, in the active language. */
-export function selectionLabels(item: MenuItem | null, selections: LineSelections, fr: boolean) {
+export function selectionLabels(item: MenuItem | null, selections: LineSelections, lang: Lang) {
   if (!item?.modifierGroups) return [];
-  return selectionSummary(item.modifierGroups, selections, fr);
+  return selectionSummary(item.modifierGroups, selections, lang);
 }
 
 /**
  * Totals are derived only from published prices. Taxes are added on Clover's payment page; the site never shows
  * a number it cannot justify.
  */
-export function channelUnitPrice(line: CartLine, mode?: OrderMode): number | null {
-  if (!mode || line.unitPrice === null) return line.unitPrice;
-  const item = menuRepository.getItem(line.itemId);
-  if (!item || item.price === null) return null;
-  return Math.round((priceFor(item.price, mode) + optionsTotal(item.modifierGroups ?? [], line.selections)) * 100) / 100;
-}
-
-export function cartTotals(lines: CartLine[], mode?: OrderMode): CartTotals {
+export function cartTotals(lines: CartLine[]): CartTotals {
   let knownSubtotal = 0;
   let unpricedLines = 0;
   let itemCount = 0;
   for (const line of lines) {
     itemCount += line.quantity;
-    const price = channelUnitPrice(line, mode);
-    if (price === null) unpricedLines += 1;
-    else knownSubtotal += price * line.quantity;
+    if (line.unitPrice === null) unpricedLines += 1;
+    else knownSubtotal += line.unitPrice * line.quantity;
   }
   return { knownSubtotal, unpricedLines, itemCount };
 }

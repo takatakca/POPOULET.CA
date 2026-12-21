@@ -4,7 +4,6 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
-  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -15,15 +14,12 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { PPPProvider, usePPP } from "../context/ppp-store";
 import { CustomerSessionProvider } from "../lib/customer/session";
 import { AcquisitionPopup } from "../components/acquisition/acquisition-popup";
-import { AnalyticsConsentBanner } from "../components/analytics-consent";
-import { FloatingHelpBubble } from "../components/layout/floating-help-bubble";
-import { FraudAlert } from "../components/fraud-alert";
+import { SupportBubble } from "../components/support/support-bubble";
 import { htmlLangFor } from "../i18n/types";
 import { BrandProvider } from "../context/brand";
 import { currentBrand, currentBrandId, currentIsPreview } from "../lib/brand/current";
 import { brandMarkDataUrl } from "../components/brand/brand-mark";
 import { brandSeo } from "../lib/brand/facts";
-import { canonicalUrl } from "../config/site";
 import type { Brand, BrandId } from "../config/brands";
 
 function NotFoundComponent() {
@@ -86,7 +82,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
-/** Brand colours over the Po Poulet theme (styles.css): buttons, focus ring, gradient words. */
+/** Brand colours over the PPP theme (styles.css): buttons, focus ring, gradient words. */
 function brandCss(brand: Brand): string {
   return (
     `:root{--primary:${brand.primary};--ring:${brand.primary};--accent:${brand.accent};` +
@@ -95,7 +91,7 @@ function brandCss(brand: Brand): string {
   );
 }
 
-/** Head of a franchise brand (Po Poulet keeps its own head, pppHead below). */
+/** Head of a franchise brand (PPP keeps its own head, pppHead below). */
 function franchiseHead(brand: Brand, preview: boolean) {
   const { title, description } = brandSeo(brand);
   return {
@@ -138,7 +134,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient; bran
   headers: () => (currentIsPreview() ? { "X-Robots-Tag": "noindex, nofollow" } : undefined),
   head: () => {
     const brand = currentBrand();
-    if (brand.id !== "popoulet") return franchiseHead(brand, currentIsPreview());
+    if (brand.id !== "ppp") return franchiseHead(brand, currentIsPreview());
     return pppHead();
   },
   shellComponent: RootShell,
@@ -152,32 +148,24 @@ function pppHead() {
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Po Poulet | Poulet frit · Fried Chicken — NDG & Saint-Léonard" },
+      { title: "PPP Pizzeria Montreal NDG | Poulet, Pizza & Poutine" },
       {
         name: "description",
         content:
-          "Poulet frit, ailes, croquettes, burgers et menu complet à Notre-Dame-de-Grâce et Saint-Léonard — fried chicken, wings and burgers. Tous les jours, 11 h à 23 h.",
+          "Order PPP Pizzeria Montreal (Notre-Dame-de-Grâce) for pickup or delivery. Rotisserie chicken, pizza, poutine, shawarma combos, PPP Rewards and gift cards.",
       },
-      { name: "author", content: "Po Poulet" },
-      { property: "og:site_name", content: "Po Poulet" },
-      { property: "og:locale", content: "fr_CA" },
-      { property: "og:locale:alternate", content: "en_CA" },
-      // Default share card for every page that does not set its own picture.
-      { property: "og:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
-      { name: "twitter:image", content: canonicalUrl("/brand/po-poulet-og-1200x630.jpg") },
-      { property: "og:title", content: "Po Poulet | Poulet frit · NDG · Saint-Léonard" },
+      { name: "author", content: "PPP Pizzeria Montreal" },
+      { property: "og:title", content: "PPP Pizzeria Montreal NDG | Poulet, Pizza & Poutine" },
       {
         property: "og:description",
         content:
-          "Order from 6280 Av. Somerled (NDG) or 5839 Jean-Talon E (Saint-Léonard), and earn Po Poulet Rewards.",
+          "Explore the PPP menu, pickup and delivery options at 6280 Av. Somerled in Notre-Dame-de-Grâce.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#0a0a0a" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-title", content: "Po Poulet NDG" },
+      { name: "apple-mobile-web-app-title", content: "PPP NDG" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
     ],
     links: [
@@ -192,17 +180,17 @@ function pppHead() {
         href: appCss,
       },
       { rel: "icon", type: "image/png", href: "/favicon.png" },
-      { rel: "apple-touch-icon", href: "/icons/po-poulet-512.png" },
+      { rel: "apple-touch-icon", href: "/icons/ppp-512.png" },
       { rel: "manifest", href: "/manifest.webmanifest" },
     ],
   };
 }
 
 function RootShell({ children }: { children: ReactNode }) {
-  // French first on the franchise domains (Québec); Po Poulet's site keeps English first.
+  // French first on the franchise domains (Québec); PPP's site keeps English first.
   const { brandId } = Route.useRouteContext();
   return (
-    <html lang={brandId && brandId !== "popoulet" ? "fr-CA" : "en"} suppressHydrationWarning>
+    <html lang={brandId && brandId !== "ppp" ? "fr-CA" : "en"} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
@@ -219,20 +207,15 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <BrandProvider brandId={brandId ?? "popoulet"}>
+      <BrandProvider brandId={brandId ?? "ppp"}>
         <PPPProvider>
           <CustomerSessionProvider>
             <HtmlLangSync />
             {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
             <Outlet />
-            {(brandId ?? "popoulet") === "popoulet" && <FloatingHelpBubble />}
-            {(brandId ?? "popoulet") === "popoulet" && <FraudAlert />}
-            {(brandId ?? "popoulet") === "popoulet" && <AnalyticsConsentBanner />}
-            <div className="mx-auto flex max-w-5xl justify-end px-4 pb-24 pt-3 sm:pb-6">
-              <HelpLink />
-            </div>
-            {/* Po Poulet's own sign-up offer: only on Po Poulet's domain. */}
-            {(brandId ?? "popoulet") === "popoulet" && <AcquisitionPopup />}
+            {(brandId ?? "ppp") === "ppp" && <SupportBubble />}
+            {/* PPP's own sign-up offer: only on PPP's domain. */}
+            {(brandId ?? "ppp") === "ppp" && <AcquisitionPopup />}
           </CustomerSessionProvider>
         </PPPProvider>
       </BrandProvider>
@@ -261,12 +244,4 @@ function HtmlLangSync() {
   }, [lang]);
 
   return null;
-}
-
-function HelpLink() {
-  const { t, cartOpen, orderSheetOpen, searchOpen, locationSheetOpen } = usePPP();
-  const pathname = useRouterState({ select: (s) => s.location.pathname });
-  const safe = pathname === "/" || pathname === "/about" || pathname === "/faq";
-  const floating = safe && !cartOpen && !orderSheetOpen && !searchOpen && !locationSheetOpen;
-  return <Link to="/help" className={`rounded-full border bg-background px-4 py-2 text-sm focus-ppp ${floating ? "lg:fixed lg:bottom-5 lg:right-5 lg:z-30 lg:shadow-md" : ""}`}>{t("Help", "Aide", "Ayuda")}</Link>;
 }

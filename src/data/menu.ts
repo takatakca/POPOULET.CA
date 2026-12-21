@@ -1,3 +1,14 @@
+import { itemCopy, categoryCopy } from "./menu-copy";
+import foodPizza from "@/assets/food-pizza.jpg";
+import foodChicken from "@/assets/food-chicken.jpg";
+import foodPoutine from "@/assets/food-poutine.jpg";
+import foodPita from "@/assets/food-pita.jpg";
+import foodBurger from "@/assets/food-burger.jpg";
+import foodDessert from "@/assets/food-dessert.jpg";
+import comboPita from "@/assets/combo-pita.jpg";
+import comboBurger from "@/assets/combo-burger.jpg";
+import menuRotisserie from "@/assets/menu-rotisserie.jpg";
+
 import { pppBusiness } from "@/config/business";
 import { externalPresence } from "@/config/external-presence";
 import { generatedCategories, generatedItems } from "@/data/catalog.generated";
@@ -109,20 +120,21 @@ export interface Location {
 
 const NDG = "loc-ndg-somerled";
 
-export const categories: MenuCategory[] = generatedCategories.map((c) => ({ ...c }));
+export const categories: MenuCategory[] = generatedCategories.map(categoryCopy);
 
 /**
- * 175 published NDG items across 17 categories, generated from the restaurant's
+ * NDG menu items across 17 categories, generated from the restaurant's
  * live ordering menu. Facts (names, prices, promos, option groups) are real;
- * customer-facing wording is Po Poulet's own.
+ * customer-facing wording is PPP's own.
  */
 const popularSet = new Set(mostOrderedItemIds);
 
 /**
- * Clover supplies prices, options and availability. The catalog supplies the reviewed product images.
+ * Every site item carries its Clover item's real price, options, photo and availability (`withClover`); the
+ * names, categories and placement stay the site's own.
  */
 export const menuItems: MenuItem[] = generatedItems.map((generated) => {
-  const i = withClover(generated);
+  const i = itemCopy(withClover(generated));
   return {
     ...i,
     badges: [
@@ -133,10 +145,10 @@ export const menuItems: MenuItem[] = generatedItems.map((generated) => {
   };
 });
 
-/** Offer cards use the price and approved image of the item they promote. */
-function fromItem(itemId: string) {
+/** Offer cards show the real Clover price and photo of the item they promote. */
+function fromItem(itemId: string, fallbackImage: string) {
   const item = menuItems.find((i) => i.id === itemId);
-  return { price: item?.price ?? null, image: item?.image ?? "" };
+  return { price: item?.price ?? null, image: item?.image ?? fallbackImage };
 }
 
 export const offers: Offer[] = [
@@ -146,7 +158,7 @@ export const offers: Offer[] = [
     titleFr: "3 MCX poulet + frites + salade de chou + Pepsi",
     descriptionEn: "The 3-piece fried chicken combo: fries, sauce, coleslaw and a Pepsi.",
     descriptionFr: "Le combo poulet frit 3 morceaux : frites, sauce, salade de chou et Pepsi.",
-    ...fromItem("3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"),
+    ...fromItem("3-mcx-frites-sauce-salade-de-chou-pepsi", foodChicken),
     compareAtPrice: null,
     locationIds: [NDG],
     modes: ["pickup", "delivery"],
@@ -159,7 +171,7 @@ export const offers: Offer[] = [
     titleFr: "4 MCX poulet + frites + salade de chou + Pepsi",
     descriptionEn: "The 4-piece fried chicken combo: fries, sauce, coleslaw and a Pepsi.",
     descriptionFr: "Le combo poulet frit 4 morceaux : frites, sauce, salade de chou et Pepsi.",
-    ...fromItem("4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"),
+    ...fromItem("4-mcx-frites-sauce-salade-de-chou-pepsi", foodChicken),
     compareAtPrice: null,
     locationIds: [NDG],
     modes: ["pickup", "delivery"],
@@ -172,7 +184,7 @@ export const offers: Offer[] = [
     titleFr: "Poutine classique",
     descriptionEn: "Fries, cheese curds and gravy — mini to large.",
     descriptionFr: "Frites, fromage en grains et sauce — mini à grande.",
-    ...fromItem("poutine-classique"),
+    ...fromItem("poutine-classique", foodPoutine),
     compareAtPrice: null,
     locationIds: [NDG],
     modes: ["pickup", "delivery"],
@@ -185,7 +197,7 @@ export const locations: Location[] = [
   {
     id: NDG,
     slug: "notre-dame-de-grace",
-    name: `Po Poulet ${pppBusiness.shortLocationName}`,
+    name: `PPP ${pppBusiness.shortLocationName}`,
     address: pppBusiness.address.line1,
     city: pppBusiness.address.city,
     province: pppBusiness.address.province,
@@ -194,7 +206,7 @@ export const locations: Location[] = [
     hours: null,
     services: ["Pickup", "Delivery", "Live music", "Sports", "Wi-Fi"],
     channels: [
-      { id: "direct", label: "Po Poulet Direct", kind: "direct" },
+      { id: "direct", label: "PPP Direct", kind: "direct" },
       { id: "ubereats", label: "Uber Eats", kind: "marketplace" },
       { id: "doordash", label: "DoorDash", kind: "marketplace" },
       { id: "skip", label: "SkipTheDishes", kind: "marketplace" },

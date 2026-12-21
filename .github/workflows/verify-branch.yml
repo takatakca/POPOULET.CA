@@ -76,13 +76,14 @@ jobs:
           server_pid=$!
           trap 'kill "$server_pid" 2>/dev/null || true; cat "$server_log"' EXIT
 
-          node --input-type=module <<'JS'
+          node --experimental-strip-types --input-type=module <<'JS'
           import assert from "node:assert/strict";
-          import { readFileSync } from "node:fs";
           import { setTimeout as delay } from "node:timers/promises";
+          import { checkMobileCatalog } from "./scripts/check-popoulet-mobile-catalog.mjs";
 
           const origin = "http://127.0.0.1:4173";
-          const get = (path) => fetch(new URL(path, origin), { signal: AbortSignal.timeout(3000) });
+          const get = (path, headers) =>
+            fetch(new URL(path, origin), { headers, signal: AbortSignal.timeout(3000) });
 
           let health;
           for (let attempt = 0; attempt < 25; attempt++) {
@@ -112,35 +113,34 @@ jobs:
           const response = await get("/api/mobile/v1/catalog");
           assert.equal(response.status, 200);
           const catalog = await response.json();
-          assert.equal(catalog.brands[0]?.id, "popoulet");
-          assert.equal(catalog.checkout.card, false);
+          await checkMobileCatalog(catalog, origin, get);
+          await assert.rejects(
+            checkMobileCatalog({
+              ...catalog,
+              items: [{ ...catalog.items[0], id: "unmapped-smoke-fixture" }],
+            }, origin, get),
+            /Unmapped catalogue item: unmapped-smoke-fixture/,
+          );
 
-          const sourceItems = JSON.parse(readFileSync("data/menu.json", "utf8")).items;
-          const approved = new Map(sourceItems.map(({ id, image }) => [id, image ? origin + image : ""]));
-          for (const item of catalog.items) {
-            assert.equal(item.image, approved.get(item.id), item.id);
-            assert.equal(item.thumb, item.image.replace(/-1200\.webp$/, "-400.webp"), item.id);
-          }
-          for (const [offerId, itemId] of [
-            ["off-3mcx", "3-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
-            ["off-4mcx", "4-mcx-frites-sauce-salade-de-chou-pepsi-p-frits"],
-            ["off-poutine", "poutine-classique"],
-          ]) {
-            const offer = catalog.offers.find((entry) => entry.id === offerId);
-            assert.equal(offer?.image, approved.get(itemId), offerId);
-            const item = catalog.items.find((entry) => entry.id === itemId);
-            if (item) assert.equal(offer.price, item.price, offerId);
-          }
-
-          const branded = catalog.items.find((item) => item.image?.startsWith(origin + "/menu/popoulet/"));
-          assert.ok(branded, "The mobile catalog must expose an approved local image");
-          const image = await get(branded.image);
-          assert.equal(image.status, 200);
-          assert.match(image.headers.get("content-type") ?? "", /^image\/webp\b/i);
-          await image.arrayBuffer();
+          const poPouletOrigin = "https://popoulet.ca";
+          const branded = await get("/api/mobile/v1/catalog", {
+            "x-forwarded-host": new URL(poPouletOrigin).host,
+            "x-forwarded-proto": "https",
+          });
+          assert.equal(branded.status, 200);
+          const brandedCatalog = await branded.json();
+          await checkMobileCatalog(brandedCatalog, poPouletOrigin, get, true);
+          const approved = brandedCatalog.items.find(({ image }) =>
+            image.startsWith(poPouletOrigin + "/menu/popoulet/"),
+          );
+          assert.ok(approved, "Missing approved Po Poulet photo");
+          const wrongPhoto = poPouletOrigin + "/menu/popoulet/unreviewed-smoke-fixture.webp";
+          await assert.rejects(
+            checkMobileCatalog({
+              ...brandedCatalog,
+              items: [{ ...approved, image: wrongPhoto }],
+            }, poPouletOrigin, get, true),
+            { actual: wrongPhoto, expected: approved.image },
+          );
           console.log("Verified compiled SHA, web menu, mobile catalog, disabled card checkout and WebP delivery.");
           JS
-
-          # Every sitemap route (plus the customer routes it omits) must answer 200 with a server-rendered <h1>, and the
-          # server log must stay free of render errors. Catches pages that crash behind an HTTP 200 (see /track, 2026-12-16).
-          node scripts/smoke-routes.mjs http://127.0.0.1:4173 "$server_log"

@@ -80,10 +80,10 @@ describe("BMO request-money messages (pain.013 / camt.005 / pain.014 / pain.002)
     createdAt: new Date("2026-11-02T15:00:00Z"),
     expiresAt: new Date("2026-11-02T16:00:00Z"),
     amountCents: 1949,
-    creditor: { name: "Po Poulet", accountId: "00012-1234567" },
+    creditor: { name: "PPP Pizzeria", accountId: "00012-1234567" },
     debtor: { name: "Marie Tremblay", email: "marie@example.com", phone: "(514) 555-0100" },
-    description: "Po Poulet — commande POP-96F70",
-    returnUrl: "https://popoulet.ca/orders/ord_x",
+    description: "PPP Pizzeria — commande PPP-96F70",
+    returnUrl: "https://pppmtl.com/orders/ord_x",
   };
 
   it("builds one CAD request with the exact amount, our reference, the customer's contacts and no amount change", () => {
@@ -109,10 +109,10 @@ describe("BMO request-money messages (pain.013 / camt.005 / pain.014 / pain.002)
       t.creditorAgent.financialInstitutionIdentification.clearingSystemMemberIdentification
         .memberIdentification,
     ).toBe("001");
-    expect(t.remittanceInformation.unstructured[0]).toContain("POP-96F70");
+    expect(t.remittanceInformation.unstructured[0]).toContain("PPP-96F70");
     expect(m.supplementaryData[0]!.envelope.document).toEqual({
       suppressResponderNotifications: false,
-      returnURL: "https://popoulet.ca/orders/ord_x",
+      returnURL: "https://pppmtl.com/orders/ord_x",
     });
   });
 

@@ -1,18 +1,27 @@
 /**
- * 72 emplacements centres d'achat (ordre de Matt, 2026-12-14).
- * 67 confirmés avec adresse sont affichés; les 5 en attente n'ont pas d'adresse établie
- * et ne sont ni nommés ni localisés (jamais inventer ni publier une adresse candidate).
- * Données : src/data/locations-72.public.json, produit par scripts/build-locations-72.ts.
+ * Centres d'achat desservis — ordre de Matt du 2026-12-14, VERSION PUBLIQUE.
+ *
+ * Seuls les emplacements confirmés avec adresse sont embarqués (67 sur 72), avec sept champs
+ * d'affichage et un indicateur « verified ». Le fichier partagé complet (références fiscales,
+ * notes internes, adresses candidates des 5 emplacements en attente) n'entre jamais dans ce dépôt
+ * ni dans le JavaScript public : aucune adresse candidate n'est inventée ni publiée.
  */
 import data from "@/data/locations-72.public.json";
-import type { CentreLocation, PublicCentres } from "@/config/locations-72-public";
 
-const publicData = data as PublicCentres;
+export interface CentreLocation {
+  id: number;
+  region: string;
+  name: string;
+  address: string;
+  city: string;
+  province: string;
+  postalCode: string;
+  /** false : adresse transmise mais vérification incomplète, à afficher avec « adresse à confirmer ». */
+  verified: boolean;
+}
 
-export type { CentreLocation };
+/** Emplacements confirmés avec adresse, les seuls affichables. */
+export const confirmedCentres: CentreLocation[] = data.centres;
 
-/** Seuls les emplacements confirmés avec adresse sont affichables. */
-export const confirmedCentres: CentreLocation[] = publicData.centres;
-
-/** Nombre d'emplacements en attente (masqués, sans adresse publiée). */
-export const pendingCentresCount: number = publicData.pendingCount;
+/** Nombre d'emplacements en attente : un simple compte, jamais de nom ni d'adresse. */
+export const pendingCentresCount: number = data.pendingCount;

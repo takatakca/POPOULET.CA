@@ -3,12 +3,11 @@ import { Link } from "@tanstack/react-router";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { pppBusiness } from "@/config/business";
 import { orderingChannels } from "@/config/external-presence";
-import { canOrder, locationSocial } from "@/config/locations";
+import { canOrder, locationSocial, type RestaurantLocation } from "@/config/locations";
 import { trackExternalOrder, trackSocialLink } from "@/lib/analytics";
 import { pppSocials } from "@/components/home/follow-ppp";
 import { GoogleGlyph } from "@/components/brand/social-icons";
 import { PPPLogo } from "@/components/brand/ppp-logo";
-import { AnalyticsConsentManageButton } from "@/components/analytics-consent";
 import { useBrand } from "@/context/brand";
 import { BrandFooter } from "@/components/franchise/brand-footer";
 import { LanguageSwitcher } from "@/components/i18n/language-switcher";
@@ -34,21 +33,23 @@ const companyLinks: Array<{ key: TranslationKey; href: string }> = [
 const helpLinks: Array<{ key: TranslationKey; href: string }> = [
   { key: "navigation.help", href: "/help" },
   { key: "footer.faq", href: "/faq" },
-  { key: "footer.allergens", href: "/allergens" },
   { key: "navigation.support", href: "/support" },
   { key: "navigation.trackOrder", href: "/track" },
   { key: "navigation.myOrders", href: "/orders" },
 ];
 
-/** Po Poulet's footer on popoulet.ca; the franchise footer (its own kitchens and links) on a brand domain. */
-export function PPPFooter() {
+/** PPP's footer on pppmtl.com; the franchise footer (its own kitchens and links) on a brand domain. */
+type FooterProps = { pageLocation?: RestaurantLocation | undefined };
+
+export function PPPFooter({ pageLocation }: FooterProps) {
   const brand = useBrand();
-  return brand.id === "popoulet" ? <PPPOwnFooter /> : <BrandFooter />;
+  return brand.id === "ppp" ? <PPPOwnFooter pageLocation={pageLocation} /> : <BrandFooter />;
 }
 
-function PPPOwnFooter() {
+function PPPOwnFooter({ pageLocation }: FooterProps) {
   const { t, tr, openOrderSheet } = usePPP();
-  const location = useSelectedRestaurantLocation();
+  const selectedLocation = useSelectedRestaurantLocation();
+  const location = pageLocation ?? selectedLocation;
   const social = locationSocial(location);
   const orderable = canOrder(location);
 
@@ -69,7 +70,9 @@ function PPPOwnFooter() {
         <div className="grid gap-8 lg:grid-cols-[1fr_2fr]">
           <div>
             <p className="text-[0.55rem] font-bold uppercase tracking-[0.3em] text-muted-foreground">
-              {t("Selected location", "Emplacement sélectionné", "Sucursal seleccionada")}
+              {pageLocation
+                ? t("Restaurant", "Restaurant", "Restaurante")
+                : t("Selected location", "Emplacement sélectionné", "Sucursal seleccionada")}
             </p>
             <p className="mt-1 font-display text-2xl uppercase leading-none">
               {location.neighborhood}
@@ -99,30 +102,30 @@ function PPPOwnFooter() {
               )}
             </address>
 
-            {orderable ? (
-              <button
-                onClick={openOrderSheet}
-                className="mt-4 bg-primary px-6 py-3 font-display text-xl uppercase leading-none text-primary-foreground focus-ppp"
-              >
-                {tr("navigation.orderNow")}
-              </button>
-            ) : (
-              <Link
-                to="/locations/$slug"
-                params={{ slug: location.slug }}
-                className="mt-4 inline-block border border-border px-6 py-3 font-display text-xl uppercase leading-none focus-ppp hover:border-primary"
-              >
-                {location.lifecycleStatus === "coming_soon"
-                  ? t("Ordering coming soon", "Commande bientôt disponible", "Pedidos muy pronto")
-                  : t("View location", "Voir l'emplacement", "Ver sucursal")}
-              </Link>
-            )}
-
-            <p className="mt-6 max-w-sm text-sm text-muted-foreground">
+            {!pageLocation &&
+              (orderable ? (
+                <button
+                  onClick={openOrderSheet}
+                  className="mt-4 bg-primary px-6 py-3 font-display text-xl uppercase leading-none text-primary-foreground focus-ppp"
+                >
+                  {tr("navigation.orderNow")}
+                </button>
+              ) : (
+                <Link
+                  to="/locations/$slug"
+                  params={{ slug: location.slug }}
+                  className="mt-4 inline-block border border-border px-6 py-3 font-display text-xl uppercase leading-none focus-ppp hover:border-primary"
+                >
+                  {location.lifecycleStatus === "coming_soon"
+                    ? t("Ordering coming soon", "Commande bientôt disponible", "Pedidos muy pronto")
+                    : t("View location", "Voir l'emplacement", "Ver sucursal")}
+                </Link>
+              ))}
+            <p className="mt-6 max-w-sm text-xs leading-relaxed text-muted-foreground">
               {t(
-                "Offer emails are not active yet. We will ask for your separate consent before sending marketing messages.",
-                "Les courriels d’offres ne sont pas encore actifs. Nous demanderons votre consentement distinct avant tout message marketing.",
-                "Los correos de ofertas aún no están activos. Pediremos su consentimiento por separado antes de enviar mensajes comerciales.",
+                "Email offers are not available yet.",
+                "Les offres par courriel ne sont pas encore disponibles.",
+                "Las ofertas por correo electrónico aún no están disponibles.",
               )}
             </p>
 
@@ -136,7 +139,7 @@ function PPPOwnFooter() {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => trackSocialLink(s.id)}
-                      aria-label={`Visit Po Poulet on ${s.name}`}
+                      aria-label={`Visit PPP Pizzeria on ${s.name}`}
                       className="inline-flex items-center gap-1.5 border border-border px-3 py-2 text-[0.6rem] font-bold uppercase tracking-widest text-muted-foreground transition-transform duration-200 hover:scale-[1.08] hover:text-foreground focus-ppp"
                     >
                       <s.Icon className="h-3.5 w-3.5 text-primary" aria-hidden />
@@ -151,7 +154,7 @@ function PPPOwnFooter() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackSocialLink("google")}
-                    aria-label="View Po Poulet on Google"
+                    aria-label="View PPP Pizzeria on Google"
                     className="inline-flex items-center gap-1.5 border border-border px-3 py-2 text-[0.6rem] font-bold uppercase tracking-widest text-muted-foreground transition-transform duration-200 hover:scale-[1.08] hover:text-foreground focus-ppp"
                   >
                     <GoogleGlyph className="h-3.5 w-3.5 text-primary" />
@@ -168,15 +171,17 @@ function PPPOwnFooter() {
                 {tr("navigation.order")}
               </h3>
               <ul className="mt-3 space-y-2">
-                <li>
-                  <Link
-                    to="/order"
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
-                  >
-                    {t("Po Poulet Direct", "Po Poulet Direct")}
-                  </Link>
-                </li>
-                {locationChannels.length > 0 ? (
+                {orderable && (
+                  <li>
+                    <Link
+                      to="/order"
+                      className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
+                    >
+                      {t("PPP Direct", "PPP Direct")}
+                    </Link>
+                  </li>
+                )}
+                {locationChannels.length > 0 && location.lifecycleStatus === "open" ? (
                   locationChannels.map((c) => {
                     const meta = channelMeta[c.id];
                     return (
@@ -193,15 +198,15 @@ function PPPOwnFooter() {
                       </li>
                     );
                   })
-                ) : (
+                ) : !orderable ? (
                   <li className="text-sm text-muted-foreground">
                     {t(
-                      "Po Poulet Direct only",
-                      "Po Poulet Direct seulement",
-                      "Solo Po Poulet Direct",
+                      "Online ordering unavailable here",
+                      "Commande en ligne indisponible ici",
+                      "Pedidos en línea no disponibles aquí",
                     )}
                   </li>
-                )}
+                ) : null}
               </ul>
             </div>
 
@@ -264,41 +269,17 @@ function PPPOwnFooter() {
         <div className="mt-10 flex items-center gap-3">
           <PPPLogo variant="footer" />
           <span className="font-display text-sm uppercase tracking-[0.3em] text-muted-foreground">
-            {location.neighborhood} · Montréal
+            {location.neighborhood}
+            {location.neighborhood !== location.city ? ` · ${location.city}` : ""}
           </span>
         </div>
-        <p
-          aria-hidden="true"
-          className="mt-4 select-none font-display text-[18vw] uppercase leading-[0.75] text-muted-foreground lg:text-[13vw]"
-        >
-          Po Poulet
+        <p className="mt-4 select-none font-display text-[18vw] uppercase leading-[0.75] text-muted-foreground lg:text-[13vw]">
+          PPP Pizzeria
         </p>
         <div className="mt-4 flex justify-start">
           <LanguageSwitcher variant="compact" />
         </div>
-        <nav
-          aria-label={t("Legal information", "Renseignements juridiques", "Información legal")}
-          className="flex flex-wrap gap-x-5 gap-y-2 border-t border-border pt-5 text-sm text-muted-foreground"
-        >
-          <a
-            href="/privacy.html"
-            className="underline underline-offset-4 hover:text-foreground focus-ppp"
-          >
-            {t("Privacy policy", "Politique de confidentialité", "Política de privacidad")}
-          </a>
-          <a
-            href="/data-deletion.html"
-            className="underline underline-offset-4 hover:text-foreground focus-ppp"
-          >
-            {t(
-              "Privacy requests and data deletion",
-              "Demandes relatives aux renseignements et suppression",
-              "Solicitudes de privacidad y eliminación de datos",
-            )}
-          </a>
-          <AnalyticsConsentManageButton />
-        </nav>
-        <p className="py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
+        <p className="border-t border-border py-5 text-[0.65rem] uppercase tracking-[0.25em] text-muted-foreground">
           © {new Date().getFullYear()} {pppBusiness.displayName}
         </p>
       </div>

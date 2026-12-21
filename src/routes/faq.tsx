@@ -13,16 +13,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
-      { title: "FAQ | Po Poulet Montréal" },
+      { title: "FAQ | PPP Pizzeria Montréal" },
       {
         name: "description",
         content:
-          "Answers about ordering, pickup, delivery, third-party apps, accounts, rewards, gift cards, locations and careers at Po Poulet.",
+          "Answers about ordering, pickup, delivery, third-party apps, accounts, rewards, gift cards, locations and careers at PPP Pizzeria.",
       },
-      { property: "og:title", content: "Po Poulet FAQ" },
+      { property: "og:title", content: "PPP FAQ" },
       {
         property: "og:description",
-        content: "Searchable answers about ordering, delivery, accounts and Po Poulet locations.",
+        content: "Searchable answers about ordering, delivery, accounts and PPP locations.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -1,4 +1,5 @@
 {
+  "pendingCount": 5,
   "centres": [
     {
       "id": 1,
@@ -7,7 +8,8 @@
       "address": "705, rue Sainte-Catherine Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3B 4G5"
+      "postalCode": "H3B 4G5",
+      "verified": true
     },
     {
       "id": 2,
@@ -16,7 +18,8 @@
       "address": "1500, avenue McGill College",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3A 3J5"
+      "postalCode": "H3A 3J5",
+      "verified": true
     },
     {
       "id": 3,
@@ -25,7 +28,8 @@
       "address": "150, rue Sainte-Catherine Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H2X 3Y2"
+      "postalCode": "H2X 3Y2",
+      "verified": true
     },
     {
       "id": 4,
@@ -34,7 +38,8 @@
       "address": "1555, rue Peel / 1550, rue Metcalfe",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3A 1T5"
+      "postalCode": "H3A 1T5",
+      "verified": true
     },
     {
       "id": 5,
@@ -43,7 +48,8 @@
       "address": "625, rue Sainte-Catherine Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3B 1B7"
+      "postalCode": "H3B 1B7",
+      "verified": true
     },
     {
       "id": 7,
@@ -52,7 +58,8 @@
       "address": "1000, rue De La Gauchetière Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3B 4W5"
+      "postalCode": "H3B 4W5",
+      "verified": true
     },
     {
       "id": 8,
@@ -61,7 +68,8 @@
       "address": "977, rue Sainte-Catherine Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3B 4W3"
+      "postalCode": "H3B 4W3",
+      "verified": true
     },
     {
       "id": 9,
@@ -70,7 +78,8 @@
       "address": "800, rue De La Gauchetière Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H5A 1K6"
+      "postalCode": "H5A 1K6",
+      "verified": true
     },
     {
       "id": 10,
@@ -79,7 +88,8 @@
       "address": "845, rue Sainte-Catherine Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H2L 2E4"
+      "postalCode": "H2L 2E4",
+      "verified": true
     },
     {
       "id": 11,
@@ -88,7 +98,8 @@
       "address": "200, boulevard René-Lévesque Ouest",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H2Z 1X4"
+      "postalCode": "H2Z 1X4",
+      "verified": true
     },
     {
       "id": 12,
@@ -97,7 +108,8 @@
       "address": "1500, avenue Atwater",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3Z 1X5"
+      "postalCode": "H3Z 1X5",
+      "verified": true
     },
     {
       "id": 13,
@@ -106,7 +118,8 @@
       "address": "1, Carré Westmount",
       "city": "Westmount",
       "province": "Québec",
-      "postalCode": "H3Z 2P9"
+      "postalCode": "H3Z 2P9",
+      "verified": true
     },
     {
       "id": 14,
@@ -115,7 +128,8 @@
       "address": "5050, chemin de la Côte-de-Liesse",
       "city": "Mont-Royal",
       "province": "Québec",
-      "postalCode": "H4P 0C9"
+      "postalCode": "H4P 0C9",
+      "verified": true
     },
     {
       "id": 15,
@@ -124,7 +138,8 @@
       "address": "2305, chemin Rockland",
       "city": "Mont-Royal",
       "province": "Québec",
-      "postalCode": "H3P 3E9"
+      "postalCode": "H3P 3E9",
+      "verified": true
     },
     {
       "id": 16,
@@ -133,7 +148,8 @@
       "address": "7999, boulevard des Galeries-d'Anjou",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1M 1W9"
+      "postalCode": "H1M 1W9",
+      "verified": true
     },
     {
       "id": 17,
@@ -142,7 +158,8 @@
       "address": "7500, boulevard Les Galeries-d'Anjou",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1M 3M4"
+      "postalCode": "H1M 3M4",
+      "verified": true
     },
     {
       "id": 18,
@@ -151,7 +168,8 @@
       "address": "7275, rue Sherbrooke Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1N 1E9"
+      "postalCode": "H1N 1E9",
+      "verified": true
     },
     {
       "id": 19,
@@ -160,7 +178,8 @@
       "address": "7077, boulevard Newman",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H8N 1X1"
+      "postalCode": "H8N 1X1",
+      "verified": true
     },
     {
       "id": 20,
@@ -169,7 +188,8 @@
       "address": "2101, avenue Dollard",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H8N 1S2"
+      "postalCode": "H8N 1S2",
+      "verified": true
     },
     {
       "id": 21,
@@ -178,7 +198,8 @@
       "address": "7373, boulevard Langelier",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1S 1V7"
+      "postalCode": "H1S 1V7",
+      "verified": true
     },
     {
       "id": 22,
@@ -187,7 +208,8 @@
       "address": "4270, rue Jean-Talon Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1S 1J7"
+      "postalCode": "H1S 1J7",
+      "verified": true
     },
     {
       "id": 23,
@@ -196,7 +218,8 @@
       "address": "7600 et 7640, boulevard Viau",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1S 2P3"
+      "postalCode": "H1S 2P3",
+      "verified": true
     },
     {
       "id": 24,
@@ -205,7 +228,8 @@
       "address": "6000, boulevard Henri-Bourassa Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1G 2T6"
+      "postalCode": "H1G 2T6",
+      "verified": true
     },
     {
       "id": 25,
@@ -214,7 +238,8 @@
       "address": "10539, boulevard Pie-IX",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1H 4A3"
+      "postalCode": "H1H 4A3",
+      "verified": true
     },
     {
       "id": 26,
@@ -223,7 +248,8 @@
       "address": "6140, boulevard Henri-Bourassa Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1G 5X3"
+      "postalCode": "H1G 5X3",
+      "verified": true
     },
     {
       "id": 27,
@@ -232,7 +258,8 @@
       "address": "12675, rue Sherbrooke Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1A 3W7"
+      "postalCode": "H1A 3W7",
+      "verified": true
     },
     {
       "id": 28,
@@ -241,7 +268,8 @@
       "address": "1300-1400, boulevard Saint-Jean-Baptiste",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1B 4A4"
+      "postalCode": "H1B 4A4",
+      "verified": false
     },
     {
       "id": 29,
@@ -250,7 +278,8 @@
       "address": "12285-12421, boulevard Rodolphe-Forget",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1E 0A2"
+      "postalCode": "H1E 0A2",
+      "verified": true
     },
     {
       "id": 30,
@@ -259,7 +288,8 @@
       "address": "3235, avenue de Granby",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1N 2Z7"
+      "postalCode": "H1N 2Z7",
+      "verified": true
     },
     {
       "id": 31,
@@ -268,7 +298,8 @@
       "address": "2925-3025, rue Sherbrooke Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H1W 1B2"
+      "postalCode": "H1W 1B2",
+      "verified": true
     },
     {
       "id": 33,
@@ -277,7 +308,8 @@
       "address": "9187, boulevard de l'Acadie",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H4N 3K1"
+      "postalCode": "H4N 3K1",
+      "verified": true
     },
     {
       "id": 34,
@@ -286,7 +318,8 @@
       "address": "2510-2886, rue de Salaberry",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3M 1L3"
+      "postalCode": "H3M 1L3",
+      "verified": true
     },
     {
       "id": 35,
@@ -295,7 +328,8 @@
       "address": "1745, rue Fleury Est",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H2C 1T3"
+      "postalCode": "H2C 1T3",
+      "verified": true
     },
     {
       "id": 36,
@@ -304,7 +338,8 @@
       "address": "6700, chemin de la Côte-des-Neiges",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3S 2B2"
+      "postalCode": "H3S 2B2",
+      "verified": true
     },
     {
       "id": 37,
@@ -313,7 +348,8 @@
       "address": "4885, avenue Van Horne",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3W 1J2"
+      "postalCode": "H3W 1J2",
+      "verified": true
     },
     {
       "id": 38,
@@ -322,7 +358,8 @@
       "address": "2615-2865, avenue Van Horne",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H3S 1P7"
+      "postalCode": "H3S 1P7",
+      "verified": true
     },
     {
       "id": 39,
@@ -331,7 +368,8 @@
       "address": "3131, boulevard de la Côte-Vertu",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H4R 1Y8"
+      "postalCode": "H4R 1Y8",
+      "verified": true
     },
     {
       "id": 40,
@@ -340,7 +378,8 @@
       "address": "2103, boul. Marcel-Laurin",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H4R 1K4"
+      "postalCode": "H4R 1K4",
+      "verified": false
     },
     {
       "id": 41,
@@ -349,7 +388,8 @@
       "address": "3600, boulevard de la Côte-Vertu",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H4R 1P8 / H4R 2X7"
+      "postalCode": "H4R 1P8 / H4R 2X7",
+      "verified": false
     },
     {
       "id": 42,
@@ -358,7 +398,8 @@
       "address": "2972, rue Remembrance",
       "city": "Montréal",
       "province": "Québec",
-      "postalCode": "H8S 1X8"
+      "postalCode": "H8S 1X8",
+      "verified": true
     },
     {
       "id": 43,
@@ -367,7 +408,8 @@
       "address": "6801, route Transcanadienne",
       "city": "Pointe-Claire",
       "province": "Québec",
-      "postalCode": "H9R 5J2"
+      "postalCode": "H9R 5J2",
+      "verified": true
     },
     {
       "id": 44,
@@ -376,7 +418,8 @@
       "address": "269, boulevard Saint-Jean",
       "city": "Pointe-Claire",
       "province": "Québec",
-      "postalCode": "H9R 3J1"
+      "postalCode": "H9R 3J1",
+      "verified": true
     },
     {
       "id": 45,
@@ -385,7 +428,8 @@
       "address": "3237, boulevard des Sources",
       "city": "Dollard-des-Ormeaux",
       "province": "Québec",
-      "postalCode": "H9B 1Z6"
+      "postalCode": "H9B 1Z6",
+      "verified": true
     },
     {
       "id": 46,
@@ -394,7 +438,8 @@
       "address": "352, avenue Dorval",
       "city": "Dorval",
       "province": "Québec",
-      "postalCode": "H9S 3H8"
+      "postalCode": "H9S 3H8",
+      "verified": true
     },
     {
       "id": 47,
@@ -403,7 +448,8 @@
       "address": "2867-2939, boulevard Saint-Charles",
       "city": "Kirkland",
       "province": "Québec",
-      "postalCode": "H9H 3B5"
+      "postalCode": "H9H 3B5",
+      "verified": true
     },
     {
       "id": 48,
@@ -412,7 +458,8 @@
       "address": "50, boulevard Saint-Charles",
       "city": "Beaconsfield",
       "province": "Québec",
-      "postalCode": "H9W 2X3"
+      "postalCode": "H9W 2X3",
+      "verified": true
     },
     {
       "id": 49,
@@ -421,7 +468,8 @@
       "address": "7155, chemin de la Côte-Saint-Luc",
       "city": "Côte Saint-Luc",
       "province": "Québec",
-      "postalCode": "H4V 1J2"
+      "postalCode": "H4V 1J2",
+      "verified": true
     },
     {
       "id": 50,
@@ -430,7 +478,8 @@
       "address": "5800, boulevard Cavendish",
       "city": "Côte Saint-Luc",
       "province": "Québec",
-      "postalCode": "H4W 2T5"
+      "postalCode": "H4W 2T5",
+      "verified": true
     },
     {
       "id": 51,
@@ -439,7 +488,8 @@
       "address": "6900, boulevard Décarie",
       "city": "Côte Saint-Luc",
       "province": "Québec",
-      "postalCode": "H3X 2T8"
+      "postalCode": "H3X 2T8",
+      "verified": true
     },
     {
       "id": 52,
@@ -448,7 +498,8 @@
       "address": "3035, boulevard le Carrefour",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7T 1C8"
+      "postalCode": "H7T 1C8",
+      "verified": true
     },
     {
       "id": 53,
@@ -457,7 +508,8 @@
       "address": "1600, boulevard Le Corbusier",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7S 1Y9"
+      "postalCode": "H7S 1Y9",
+      "verified": true
     },
     {
       "id": 54,
@@ -466,7 +518,8 @@
       "address": "1799, avenue Pierre-Péladeau",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7T 2Y5"
+      "postalCode": "H7T 2Y5",
+      "verified": true
     },
     {
       "id": 55,
@@ -475,7 +528,8 @@
       "address": "1350, boulevard Le Corbusier",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7N 0A9"
+      "postalCode": "H7N 0A9",
+      "verified": false
     },
     {
       "id": 56,
@@ -484,7 +538,8 @@
       "address": "1545, boulevard Le Corbusier",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7S 2K6"
+      "postalCode": "H7S 2K6",
+      "verified": true
     },
     {
       "id": 57,
@@ -493,7 +548,8 @@
       "address": "1235, montée du Moulin",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7A 3V6"
+      "postalCode": "H7A 3V6",
+      "verified": true
     },
     {
       "id": 58,
@@ -502,7 +558,8 @@
       "address": "3100, boulevard de la Concorde Est",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7E 2B8"
+      "postalCode": "H7E 2B8",
+      "verified": true
     },
     {
       "id": 59,
@@ -511,7 +568,8 @@
       "address": "965, boulevard Curé-Labelle",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7V 2V7 / H7V 2V6"
+      "postalCode": "H7V 2V7 / H7V 2V6",
+      "verified": false
     },
     {
       "id": 61,
@@ -520,7 +578,8 @@
       "address": "510, autoroute Chomedey Ouest (locataire)",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7X 3S9"
+      "postalCode": "H7X 3S9",
+      "verified": false
     },
     {
       "id": 62,
@@ -529,7 +588,8 @@
       "address": "4975, boulevard Robert-Bourassa (locataire)",
       "city": "Laval",
       "province": "Québec",
-      "postalCode": "H7E 0A4"
+      "postalCode": "H7E 0A4",
+      "verified": false
     },
     {
       "id": 64,
@@ -538,7 +598,8 @@
       "address": "401, boulevard Labelle",
       "city": "Rosemère",
       "province": "Québec",
-      "postalCode": "J7A 3T2"
+      "postalCode": "J7A 3T2",
+      "verified": true
     },
     {
       "id": 65,
@@ -547,7 +608,8 @@
       "address": "900, boulevard Grignon",
       "city": "Saint-Jérôme",
       "province": "Québec",
-      "postalCode": "J7Y 3S7"
+      "postalCode": "J7Y 3S7",
+      "verified": true
     },
     {
       "id": 66,
@@ -556,7 +618,8 @@
       "address": "2801, boulevard des Promenades",
       "city": "Sainte-Marthe-sur-le-Lac",
       "province": "Québec",
-      "postalCode": "J0N 1P0"
+      "postalCode": "J0N 1P0",
+      "verified": true
     },
     {
       "id": 67,
@@ -565,7 +628,8 @@
       "address": "19001, chemin Notre-Dame",
       "city": "Mirabel",
       "province": "Québec",
-      "postalCode": "J7J 0T1"
+      "postalCode": "J7J 0T1",
+      "verified": true
     },
     {
       "id": 69,
@@ -574,7 +638,8 @@
       "address": "367, boulevard Arthur-Sauvé",
       "city": "Saint-Eustache",
       "province": "Québec",
-      "postalCode": "J7P 2B1"
+      "postalCode": "J7P 2B1",
+      "verified": true
     },
     {
       "id": 70,
@@ -583,7 +648,8 @@
       "address": "260, rue Sicard",
       "city": "Sainte-Thérèse",
       "province": "Québec",
-      "postalCode": "J7E 3X4"
+      "postalCode": "J7E 3X4",
+      "verified": false
     },
     {
       "id": 71,
@@ -592,7 +658,8 @@
       "address": "100, avenue Guindon",
       "city": "Saint-Sauveur",
       "province": "Québec",
-      "postalCode": "J0R 1R6"
+      "postalCode": "J0R 1R6",
+      "verified": false
     },
     {
       "id": 72,
@@ -601,8 +668,8 @@
       "address": "18075, chemin Notre-Dame",
       "city": "Mirabel",
       "province": "Québec",
-      "postalCode": "J7J 2V3"
+      "postalCode": "J7J 2V3",
+      "verified": false
     }
-  ],
-  "pendingCount": 5
+  ]
 }

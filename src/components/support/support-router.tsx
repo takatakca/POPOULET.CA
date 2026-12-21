@@ -25,12 +25,7 @@ import { trackSupportRouted } from "@/lib/analytics";
 type Channel = SupportOrderChannel;
 
 const CHANNELS: { id: Channel; labelEn: string; labelFr: string; icon: typeof Store }[] = [
-  {
-    id: "direct",
-    labelEn: "Po Poulet Direct (this site)",
-    labelFr: "Po Poulet Direct (ce site)",
-    icon: Store,
-  },
+  { id: "direct", labelEn: "PPP Direct (this site)", labelFr: "PPP Direct (ce site)", icon: Store },
   { id: "phone", labelEn: "Called it in", labelFr: "Commandé par téléphone", icon: Phone },
   { id: "uber_eats", labelEn: "Uber Eats", labelFr: "Uber Eats", icon: Package },
   { id: "doordash", labelEn: "DoorDash", labelFr: "DoorDash", icon: Package },
@@ -42,6 +37,12 @@ const CHANNELS: { id: Channel; labelEn: string; labelFr: string; icon: typeof St
     icon: HelpCircle,
   },
 ];
+
+const marketplaceById: Record<string, (typeof orderingChannels)[number] | undefined> = {
+  uber_eats: orderingChannels.find((c) => c.id === "uber_eats"),
+  doordash: orderingChannels.find((c) => c.id === "doordash"),
+  skip: orderingChannels.find((c) => c.id === "skip"),
+};
 
 type Issue =
   | "missing_item"
@@ -113,8 +114,8 @@ const THIRD_PARTY_ISSUES: {
 /**
  * Full "Where did you order?" → issue-type decision tree.
  * Marketplace orders are always deep-linked to that marketplace's own
- * support/help destination — Po Poulet never claims it can refund, cancel or
- * track a marketplace order. First-party issues route to Po Poulet phone/contact.
+ * support/help destination — PPP never claims it can refund, cancel or
+ * track a marketplace order. First-party issues route to PPP phone/contact.
  */
 export function SupportRouter() {
   const { t, setSupportContext, lastSupportChannel, lastSupportLocationId } = usePPP();
@@ -132,8 +133,7 @@ export function SupportRouter() {
   const isThirdParty = channel === "uber_eats" || channel === "doordash" || channel === "skip";
   const isFirstParty = channel === "direct" || channel === "phone";
 
-  const marketplace = orderingChannels.find((entry) => entry.id === channel);
-  const marketplaceName = CHANNELS.find((entry) => entry.id === channel)?.labelEn;
+  const marketplace = channel ? marketplaceById[channel] : undefined;
 
   const issueOptions = useMemo(
     () => (isThirdParty ? THIRD_PARTY_ISSUES : FIRST_PARTY_ISSUES),
@@ -239,15 +239,15 @@ export function SupportRouter() {
       )}
 
       {/* Third-party: courier/tracking/payment → provider owns it, no exceptions */}
-      {isThirdParty && issue === "delivery" && marketplaceName && (
+      {isThirdParty && issue === "delivery" && marketplace && (
         <div className="mt-4 border border-border bg-background p-3 sm:p-4">
           <p className="text-sm text-muted-foreground">
             {t(
-              `This order was placed through ${marketplaceName}. Order tracking, courier issues, cancellations and marketplace refunds are handled through ${marketplaceName} — Po Poulet cannot refund, cancel or track an order placed on another platform.`,
-              `Cette commande a été passée via ${marketplaceName}. Le suivi de commande, les problèmes de livreur, les annulations et les remboursements sont gérés par ${marketplaceName} — Po Poulet ne peut pas rembourser, annuler ni suivre une commande passée sur une autre plateforme.`,
+              `This order was placed through ${marketplace.name}. Order tracking, courier issues, cancellations and marketplace refunds are handled through ${marketplace.name} — PPP cannot refund, cancel or track an order placed on another platform.`,
+              `Cette commande a été passée via ${marketplace.name}. Le suivi de commande, les problèmes de livreur, les annulations et les remboursements sont gérés par ${marketplace.name} — PPP ne peut pas rembourser, annuler ni suivre une commande passée sur une autre plateforme.`,
             )}
           </p>
-          {marketplace?.supportUrl ? (
+          {marketplace.supportUrl ? (
             <a
               href={marketplace.supportUrl}
               target="_blank"
@@ -255,7 +255,7 @@ export function SupportRouter() {
               onClick={() => trackSupportRouted("location")}
               className="press-tap mt-3 inline-flex items-center gap-2 bg-primary px-4 py-3 font-display text-lg uppercase leading-none text-primary-foreground focus-ppp"
             >
-              {t(`Open ${marketplaceName} support`, `Ouvrir le support ${marketplaceName}`)}
+              {t(`Open ${marketplace.name} support`, `Ouvrir le support ${marketplace.name}`)}
               <ExternalLink className="h-4 w-4" />
             </a>
           ) : (
@@ -269,24 +269,24 @@ export function SupportRouter() {
         </div>
       )}
 
-      {/* Third-party: food quality → Po Poulet can take feedback, but not refund the marketplace order */}
-      {isThirdParty && issue === "food" && marketplaceName && (
+      {/* Third-party: food quality → PPP can take feedback, but not refund the marketplace order */}
+      {isThirdParty && issue === "food" && marketplace && (
         <div className="mt-4 border border-border bg-background p-3 sm:p-4">
           <p className="text-sm text-muted-foreground">
             {t(
-              `Because this order was placed through ${marketplaceName}, delivery, payment and refunds stay with ${marketplaceName}. Po Poulet can still hear about a food quality issue so the kitchen can fix it going forward.`,
-              `Comme cette commande a été passée via ${marketplaceName}, la livraison, le paiement et les remboursements restent gérés par ${marketplaceName}. Po Poulet peut tout de même recevoir vos commentaires sur la qualité de la nourriture pour que la cuisine s'améliore.`,
+              `Because this order was placed through ${marketplace.name}, delivery, payment and refunds stay with ${marketplace.name}. PPP can still hear about a food quality issue so the kitchen can fix it going forward.`,
+              `Comme cette commande a été passée via ${marketplace.name}, la livraison, le paiement et les remboursements restent gérés par ${marketplace.name}. PPP peut tout de même recevoir vos commentaires sur la qualité de la nourriture pour que la cuisine s'améliore.`,
             )}
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            {marketplace?.supportUrl && (
+            {marketplace.supportUrl && (
               <a
                 href={marketplace.supportUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="press-tap inline-flex items-center gap-2 bg-primary px-4 py-3 font-display text-sm uppercase leading-none text-primary-foreground focus-ppp"
               >
-                {t(`Open ${marketplaceName} support`, `Ouvrir le support ${marketplaceName}`)}
+                {t(`Open ${marketplace.name} support`, `Ouvrir le support ${marketplace.name}`)}
                 <ExternalLink className="h-3.5 w-3.5" />
               </a>
             )}
@@ -294,14 +294,14 @@ export function SupportRouter() {
               to="/contact"
               className="press-tap inline-flex items-center gap-2 border border-border px-4 py-3 font-display text-sm uppercase leading-none text-foreground hover:border-primary focus-ppp"
             >
-              {t("Tell Po Poulet about the food", "Parler de la nourriture à Po Poulet")}
+              {t("Tell PPP about the food", "Parler de la nourriture à PPP")}
               <ArrowUpRight className="h-3.5 w-3.5" />
             </Link>
           </div>
         </div>
       )}
 
-      {/* First-party (direct/phone) resolved issue → Po Poulet phone/contact/callback */}
+      {/* First-party (direct/phone) resolved issue → PPP phone/contact/callback */}
       {isFirstParty && issue !== null && (
         <div className="mt-4 border border-border bg-background p-3 sm:p-4">
           <label className="block">
@@ -333,12 +333,12 @@ export function SupportRouter() {
                 )
               : issue === "account_rewards"
                 ? t(
-                    "Account and rewards questions are best handled through Contact so Po Poulet can look into your account.",
-                    "Les questions de compte et de récompenses sont mieux traitées via Contact afin que Po Poulet puisse consulter votre compte.",
+                    "Account and rewards questions are best handled through Contact so PPP can look into your account.",
+                    "Les questions de compte et de récompenses sont mieux traitées via Contact afin que PPP puisse consulter votre compte.",
                   )
                 : t(
-                    "This order was placed directly with Po Poulet. Call the restaurant with your order details, or send it through Contact.",
-                    "Cette commande a été passée directement chez Po Poulet. Appelez le restaurant avec les détails de votre commande, ou envoyez-les via Contact.",
+                    "This order was placed directly with PPP. Call the restaurant with your order details, or send it through Contact.",
+                    "Cette commande a été passée directement chez PPP. Appelez le restaurant avec les détails de votre commande, ou envoyez-les via Contact.",
                   )}
           </p>
 

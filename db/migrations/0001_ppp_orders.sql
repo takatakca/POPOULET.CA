@@ -1,4 +1,4 @@
--- POPOULET durable transactional order foundation (NOT YET APPLIED).
+-- PPPMTL durable transactional order foundation (NOT YET APPLIED).
 -- Apply only to an authorized PostgreSQL instance through a reviewed migration pipeline.
 -- TAKATAK owns the master customer identity; this schema records tenant-scoped orders only.
 BEGIN;

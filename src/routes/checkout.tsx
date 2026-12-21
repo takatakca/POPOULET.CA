@@ -1,3 +1,5 @@
+import { phoneDigits } from "@/lib/orders/receipt-phone";
+import { localizedName } from "@/lib/search";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
@@ -25,7 +27,9 @@ import {
   missingClass,
 } from "@/components/checkout/styles";
 import { TipPicker } from "@/components/checkout/tip-picker";
-import { usePPP, useSelectedLocation } from "@/context/ppp-store";
+import { usePPP, useSelectedLocation, useSelectedRestaurantLocation } from "@/context/ppp-store";
+import { useIsPPP } from "@/context/brand";
+import { canContinuePPPDirect } from "@/lib/ppp-checkout-location";
 import { placeOrder } from "@/lib/orders/orders.functions";
 import { useCustomerSession } from "@/lib/customer/session";
 import {
@@ -33,7 +37,7 @@ import {
   type CustomerSessionView,
 } from "@/lib/security/takatak-auth.functions";
 import { getInteracOption } from "@/lib/payments/interac.functions";
-import { cartTotals, channelUnitPrice, selectionLabels } from "@/lib/cart";
+import { cartTotals, selectionLabels } from "@/lib/cart";
 import { menuRepository } from "@/lib/menu-repository";
 import {
   DELIVERY_FEE_CENTS,
@@ -50,16 +54,16 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/checkout")({
   head: () => ({
     meta: [
-      { title: "Checkout | Po Poulet NDG" },
+      { title: "Checkout | PPP Pizzeria NDG" },
       {
         name: "description",
         content:
-          "Review your Po Poulet order, choose pickup or delivery and confirm your details before finishing your order with the Notre-Dame-de-Grâce kitchen.",
+          "Review your PPP order, choose pickup or delivery and confirm your details before finishing your order with the Notre-Dame-de-Grâce kitchen.",
       },
-      { property: "og:title", content: "Checkout | Po Poulet NDG" },
+      { property: "og:title", content: "Checkout | PPP Pizzeria NDG" },
       {
         property: "og:description",
-        content: "Review your Po Poulet order and confirm pickup or delivery details.",
+        content: "Review your PPP order and confirm pickup or delivery details.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -73,7 +77,6 @@ export const Route = createFileRoute("/checkout")({
 
 const money = (cents: number) => `$${(cents / 100).toFixed(2)}`;
 /** Digits of a North American number, without the leading 1. */
-const phoneDigits = (v: string) => v.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
 const formatPhone = (v: string) => {
   const d = phoneDigits(v);
   return d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : v;
@@ -84,6 +87,54 @@ type Problem =
   "delivery_closed" | "address" | "outside" | "name" | "phone" | "email" | "email_needed";
 
 function CheckoutPage() {
+  const { selectedLocationId, locationId, openLocationSheet, t } = usePPP();
+  const isPPP = useIsPPP();
+  const selectedRestaurant = useSelectedRestaurantLocation();
+  if (canContinuePPPDirect(isPPP, selectedLocationId, locationId)) {
+    return <CheckoutForm />;
+  }
+
+  return (
+    <div className="min-h-dvh bg-background">
+      <PPPHeader />
+      <main className="mx-auto max-w-3xl px-4 pb-24 pt-24">
+        <h1 className="font-display text-4xl uppercase">
+          {t(
+            "Online ordering is not available here yet",
+            "La commande en ligne n’est pas encore offerte ici",
+            "Los pedidos en línea aún no están disponibles aquí",
+          )}
+        </h1>
+        <p className="mt-4 text-muted-foreground" role="status">
+          {t(
+            "Your basket has not been transferred to another restaurant. Choose its original kitchen or view the other locations.",
+            "Votre panier n’a pas été transféré à une autre succursale. Choisissez sa cuisine d’origine ou consultez les autres succursales.",
+            "Tu carrito no se ha transferido a otro restaurante. Elige su cocina original o consulta las otras sucursales.",
+          )}
+        </p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={openLocationSheet}
+            className="bg-primary px-5 py-3 font-display text-lg uppercase text-primary-foreground focus-ppp"
+          >
+            {t("Choose another location", "Choisir une autre succursale", "Elegir otra sucursal")}
+          </button>
+          <Link
+            to="/locations"
+            className="border border-border px-5 py-3 font-display text-lg uppercase focus-ppp"
+          >
+            {t("View locations", "Voir les succursales", "Ver sucursales")}
+          </Link>
+        </div>
+      </main>
+      <PPPFooter pageLocation={selectedRestaurant} />
+      <LocationSheet />
+    </div>
+  );
+}
+
+function CheckoutForm() {
   const {
     cart,
     mode,
@@ -124,7 +175,7 @@ function CheckoutPage() {
   const delivery = mode === "delivery";
   const deliveryOpen = websiteDeliveryAt(location?.id);
   const area = deliveryAreaStatus(address);
-  const subtotalCents = Math.round(cartTotals(cart, mode).knownSubtotal * 100);
+  const subtotalCents = Math.round(cartTotals(cart).knownSubtotal * 100);
   const totals = checkoutTotals({
     subtotal: subtotalCents,
     deliveryFee: delivery ? DELIVERY_FEE_CENTS : 0,
@@ -356,10 +407,10 @@ function CheckoutPage() {
         return {
           id: line.lineId,
           quantity: line.quantity,
-          name: item ? (lang === "fr" ? item.nameFr : item.nameEn) : line.itemId,
-          options: selectionLabels(item, line.selections ?? {}, lang === "fr"),
+          name: item ? localizedName(item, lang) : line.itemId,
+          options: selectionLabels(item, line.selections ?? {}, lang),
           instructions: line.instructions ?? "",
-          price: channelUnitPrice(line, mode) === null ? null : channelUnitPrice(line, mode)! * line.quantity,
+          price: line.unitPrice === null ? null : line.unitPrice * line.quantity,
         };
       }),
     [cart, lang],
@@ -685,14 +736,14 @@ function CheckoutPage() {
                               <Lock className="mt-px h-3.5 w-3.5 shrink-0" />
                               {m === "card"
                                 ? t(
-                                    "On Clover's secure page, then you come back here. Po Poulet never sees your card.",
-                                    "Sur la page sécurisée de Clover, puis vous revenez ici. Po Poulet ne voit jamais votre carte.",
-                                    "En la página segura de Clover y vuelves aquí. Po Poulet nunca ve tu tarjeta.",
+                                    "On Clover's secure page, then you come back here. PPP never sees your card.",
+                                    "Sur la page sécurisée de Clover, puis vous revenez ici. PPP ne voit jamais votre carte.",
+                                    "En la página segura de Clover y vuelves aquí. PPP nunca ve tu tarjeta.",
                                   )
                                 : t(
-                                    "Po Poulet sends you a money request by email for the exact total. Accept it in your bank app; we start your order when it's paid.",
-                                    "Po Poulet vous envoie une demande de paiement par courriel pour le total exact. Acceptez-la dans votre application bancaire; nous préparons la commande dès le paiement reçu.",
-                                    "Po Poulet te envía una solicitud de pago por correo por el total exacto. Acéptala en tu app bancaria; preparamos tu pedido al recibir el pago.",
+                                    "PPP sends you a money request by email for the exact total. Accept it in your bank app; we start your order when it's paid.",
+                                    "PPP vous envoie une demande de paiement par courriel pour le total exact. Acceptez-la dans votre application bancaire; nous préparons la commande dès le paiement reçu.",
+                                    "PPP te envía una solicitud de pago por correo por el total exacto. Acéptala en tu app bancaria; preparamos tu pedido al recibir el pago.",
                                   )}
                             </span>
                           </span>
@@ -708,7 +759,7 @@ function CheckoutPage() {
               lines={lines}
               totals={totals}
               delivery={delivery}
-              hasUnpriced={cart.some((l) => channelUnitPrice(l, mode) === null)}
+              hasUnpriced={cart.some((l) => l.unitPrice === null)}
             >
               {placeButton()}
               {orderNumber && (
