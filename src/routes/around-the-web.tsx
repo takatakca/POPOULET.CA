@@ -60,7 +60,7 @@ export const Route = createFileRoute("/around-the-web")({
   component: AroundTheWebPage,
 });
 
-const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID)!;
+const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID);
 
 /** A titled band of platform cards. Renders nothing when it has no records. */
 function PresenceBand({
@@ -125,12 +125,12 @@ function AroundTheWebPage() {
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
               {t(
-                "PPP doesn't republish customer reviews here. Read them where they were written, on the platforms customers trust.",
-                "PPP ne republie pas les avis ici. Lisez-les là où ils ont été écrits, sur les plateformes de confiance.",
+                "Po Poulet doesn't republish customer reviews here. Read them where they were written, on the platforms customers trust.",
+                "Po Poulet ne republie pas les avis ici. Lisez-les là où ils ont été écrits, sur les plateformes de confiance.",
               )}
             </p>
             <div className="mt-6">
-              <GoogleTrustCard summary={googleSummary} placeLabel={ndg.neighborhood} />
+              {ndg ? <GoogleTrustCard summary={googleSummary} placeLabel={ndg.neighborhood} /> : null}
             </div>
             {(reviews.length > 0 || directories.length > 0) && (
               <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">

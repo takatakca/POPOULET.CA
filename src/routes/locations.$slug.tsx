@@ -10,7 +10,7 @@ import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
 import { canOrder, locationBySlug, locationSocial, restaurantLocations } from "@/config/locations";
 import { getBrand, orderLinkUrl } from "@/config/brands";
-import { orderingChannels } from "@/config/external-presence";
+import { pppOrderingChannels as orderingChannels } from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/locations/$slug")({

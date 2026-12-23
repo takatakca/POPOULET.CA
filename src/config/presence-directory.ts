@@ -45,9 +45,9 @@ export interface PresenceRecord {
   iconKey: PresenceIconKey;
 }
 
-const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID)!;
-const montrealNord = restaurantLocations.find((l) => l.id === "loc-montreal-nord")!;
-const sainteCatherine = restaurantLocations.find((l) => l.id === "loc-sainte-catherine-e")!;
+const ndg = restaurantLocations.find((l) => l.id === NDG_LOCATION_ID);
+const montrealNord = restaurantLocations.find((l) => l.id === "loc-montreal-nord");
+const sainteCatherine = restaurantLocations.find((l) => l.id === "loc-sainte-catherine-e");
 
 export const presenceDirectory: PresenceRecord[] = [
   // ---------------------------------------------------------------- social
