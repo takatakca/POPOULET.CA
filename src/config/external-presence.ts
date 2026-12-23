@@ -1,3 +1,5 @@
+import { DEFAULT_BRAND_ID, getBrand, orderLinkUrl, type BrandId } from "@/config/brands";
+
 /**
  * Single customer-facing registry of every external PPP destination.
  *
@@ -39,7 +41,7 @@ function clean(url: string) {
   }
 }
 
-export const orderingChannels: OrderingChannelConfig[] = [
+export const pppOrderingChannels: OrderingChannelConfig[] = [
   {
     id: "uber_eats",
     name: "Uber Eats",
@@ -76,12 +78,33 @@ export const orderingChannels: OrderingChannelConfig[] = [
   },
 ];
 
+/** Only confirmed storefronts for the requested brand; never inherit PPP store URLs. */
+export function orderingChannelsForBrand(
+  brandId: BrandId,
+  lang: "en" | "fr" | "es" = "en",
+): OrderingChannelConfig[] {
+  if (brandId === "ppp") return pppOrderingChannels;
+  const result: OrderingChannelConfig[] = [];
+  for (const kitchen of getBrand(brandId).kitchens) {
+    for (const link of kitchen.orderLinks) {
+      if (!link.live || (link.platform === "ubereats" && link.menuOnly)) continue;
+      const id = link.platform === "ubereats" ? "uber_eats" : link.platform;
+      const base = pppOrderingChannels.find((channel) => channel.id === id);
+      if (!base || result.some((channel) => channel.id === id)) continue;
+      result.push({ ...base, orderingUrl: orderLinkUrl(link, lang) });
+    }
+  }
+  return result;
+}
+
+export const orderingChannels = orderingChannelsForBrand(DEFAULT_BRAND_ID);
+
 export const externalPresence = {
   ordering: {
     direct: null as string | null,
-    uberEats: orderingChannels[0]!.orderingUrl,
-    doorDash: orderingChannels[1]!.orderingUrl,
-    skip: orderingChannels[2]!.orderingUrl,
+    uberEats: pppOrderingChannels[0]!.orderingUrl,
+    doorDash: pppOrderingChannels[1]!.orderingUrl,
+    skip: pppOrderingChannels[2]!.orderingUrl,
   },
   social: {
     facebook: clean("https://www.facebook.com/pppmtl.com1?mibextid=ZbWKwL"),

@@ -16,7 +16,7 @@ import { itemForClover } from "@/lib/brand/facts";
 import type { MenuItem } from "@/data/menu";
 
 export { itemForClover };
-import { orderingChannels, type OrderingChannelConfig } from "@/config/external-presence";
+import { orderingChannelsForBrand, type OrderingChannelConfig } from "@/config/external-presence";
 
 const BrandContext = createContext<Brand>(getBrand(DEFAULT_BRAND_ID));
 
@@ -32,7 +32,7 @@ export function useBrand(): Brand {
 
 /** PPP keeps its own home page and links; every other brand uses the franchise front. */
 export function useIsPPP(): boolean {
-  return useBrand().id === DEFAULT_BRAND_ID;
+  return useBrand().id === "ppp";
 }
 
 export function railItems(rail: BrandRail): MenuItem[] {
@@ -62,36 +62,8 @@ export function brandKitchens(brand: Brand, lang: "en" | "fr" | "es"): BrandKitc
   }));
 }
 
-const PLATFORM_TO_CHANNEL = { ubereats: "uber_eats", doordash: "doordash", skip: "skip" } as const;
-
-/**
- * Delivery-app buttons for the order sheet and the mobile menu: PPP's own channels on PPP, the brand's live
- * store pages elsewhere (first kitchen that has one per app).
- */
+/** Delivery-app buttons use only the selected brand's confirmed storefronts. */
 export function useOrderingChannels(lang: "en" | "fr" | "es"): OrderingChannelConfig[] {
   const brand = useBrand();
-  return useMemo(() => {
-    if (brand.id === DEFAULT_BRAND_ID) return orderingChannels;
-    const seen = new Set<string>();
-    const out: OrderingChannelConfig[] = [];
-    for (const { kitchen } of brand.kitchens) {
-      for (const link of liveLinks(brand, kitchen)) {
-        const id = PLATFORM_TO_CHANNEL[link.platform];
-        if (seen.has(id)) continue;
-        seen.add(id);
-        const base = orderingChannels.find((c) => c.id === id);
-        out.push({
-          id,
-          name: PLATFORM_NAMES[link.platform],
-          orderingUrl: orderLinkUrl(link, lang),
-          supportUrl: base?.supportUrl ?? "",
-          trackingUrl: base?.trackingUrl ?? "",
-          logo: base?.logo ?? null,
-          labelEn: `Order on ${PLATFORM_NAMES[link.platform]}`,
-          labelFr: `Commander sur ${PLATFORM_NAMES[link.platform]}`,
-        });
-      }
-    }
-    return out;
-  }, [brand, lang]);
+  return useMemo(() => orderingChannelsForBrand(brand.id, lang), [brand, lang]);
 }
