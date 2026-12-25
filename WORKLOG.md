@@ -1,3 +1,5 @@
+2026-12-25 | Claude (KLEAN) | claude/klean-format-20261225 → PR | PR open | Prettier formatting only, no behaviour change | merge when a merge cannot hit an unhealthy server
+
 2026-12-20 | Codex | codex/popoulet-track-marketplaces | brouillon | /track limite les plateformes aux boutiques confirmées et conserve le suivi Direct | CI standard à suivre.
 
 2026-12-20 | Codex | clone-pppmtl-2026-12-14 → PR #3 | PR #3 | Répertoire public minimal repris de Pita : 67 adresses identiques, dont 10 à confirmer, cinq en attente comptées seulement | CI exacte à suivre.

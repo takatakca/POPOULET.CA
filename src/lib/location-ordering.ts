@@ -1,4 +1,7 @@
-import { pppOrderingChannels as orderingChannels, type OrderingChannelConfig } from "@/config/external-presence";
+import {
+  pppOrderingChannels as orderingChannels,
+  type OrderingChannelConfig,
+} from "@/config/external-presence";
 import type { RestaurantLocation } from "@/config/locations";
 
 export type LocationOrderingChannel = OrderingChannelConfig;

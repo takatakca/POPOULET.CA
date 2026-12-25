@@ -12,7 +12,10 @@ import { useBrand } from "@/context/brand";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { trackExternalOrder, trackProviderSelected } from "@/lib/analytics";
 import { liveLinks } from "@/config/brands";
-import { pppOrderingChannels as orderingChannels, type OrderingChannelConfig } from "@/config/external-presence";
+import {
+  pppOrderingChannels as orderingChannels,
+  type OrderingChannelConfig,
+} from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/track")({
