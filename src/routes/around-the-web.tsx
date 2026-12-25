@@ -130,7 +130,9 @@ function AroundTheWebPage() {
               )}
             </p>
             <div className="mt-6">
-              {ndg ? <GoogleTrustCard summary={googleSummary} placeLabel={ndg.neighborhood} /> : null}
+              {ndg ? (
+                <GoogleTrustCard summary={googleSummary} placeLabel={ndg.neighborhood} />
+              ) : null}
             </div>
             {(reviews.length > 0 || directories.length > 0) && (
               <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">

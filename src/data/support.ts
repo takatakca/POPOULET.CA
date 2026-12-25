@@ -236,7 +236,8 @@ export const faqEntries: FaqEntry[] = [
     questionEn: "Can I earn rewards as a guest?",
     questionFr: "Puis-je accumuler des récompenses en tant qu'invité?",
     answerEn: "No. Po Poulet does not currently issue or track loyalty points.",
-    answerFr: "Non. Po Poulet n’attribue et ne comptabilise aucun point de fidélité pour le moment.",
+    answerFr:
+      "Non. Po Poulet n’attribue et ne comptabilise aucun point de fidélité pour le moment.",
     tags: ["rewards", "loyalty", "points", "guest"],
   },
   {
@@ -339,7 +340,8 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "marketplace-vs-direct",
     category: "ordering",
-    questionEn: "What's the difference between Po Poulet Direct and ordering through a delivery app?",
+    questionEn:
+      "What's the difference between Po Poulet Direct and ordering through a delivery app?",
     questionFr: "Quelle est la différence entre Po Poulet Direct et une application de livraison?",
     answerEn:
       "Po Poulet Direct means you're ordering straight from this website or by phone — Po Poulet handles the whole order. Uber Eats, DoorDash and SkipTheDishes are separate marketplaces: they own the order, the courier and the refund process for anything placed through them.",
