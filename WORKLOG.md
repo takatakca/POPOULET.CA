@@ -1,3 +1,5 @@
+2026-12-25 | Codex | fix/tanstack-release-20261225 → PR | contrôle CI | Dépendances TanStack épinglées sur la base 5bd4b6b6. Contrôle local du verrou et du JSX réussi. | Vérifier la CI et distinguer la livraison publique.
+
 2026-12-25 | Claude (KLEAN) | claude/klean-format-20261225 → PR | PR open | Prettier formatting only, no behaviour change | merge when a merge cannot hit an unhealthy server
 
 2026-12-20 | Codex | codex/popoulet-track-marketplaces | brouillon | /track limite les plateformes aux boutiques confirmées et conserve le suivi Direct | CI standard à suivre.

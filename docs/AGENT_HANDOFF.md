@@ -1,3 +1,7 @@
+## Contrôle TanStack du 25 décembre 2026
+
+Base validée à `5bd4b6b60ceddfcf8108dc9d92c0a49f8a8ace90`. La branche `fix/tanstack-release-20261225` reprend le correctif de dépendances de la famille PPP. Le contrôle local compare les versions, le verrou et le composant d’erreur avant et après retrait de la seule annotation de type. La CI de la PR doit confirmer la compilation. Le déploiement du domaine et la validation commerciale restent séparés.
+
 ## Suivi des commandes selon les plateformes confirmées — 2026-12-20
 
 La route `/track` utilise les plateformes actives de la marque sur le domaine visité. La recette React hors ligne a reproduit les trois choix partenaires affichés sur Po Poulet et vérifié leur retrait. Le vrai formulaire DirectOrderLookup reste accessible. L’option Uber Eats pour BMBD et les trois plateformes enregistrées pour PPP ont également été vérifiées dans cette recette. Quatre tests de rendu couvrent Po Poulet, www, BMBD et PPP.
