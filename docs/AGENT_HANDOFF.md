@@ -1,6 +1,6 @@
 ## CI des tests PostgreSQL — 2026-12-31
 
-Base `73ea6da801399b306b7c2d6d6739c4c16a96e363`. Le workflow de vérification lance maintenant tous les `src/**/*.pg.test.ts`. Preuve locale : 5 fichiers, 35/35, PostgreSQL 16 jetable. CI exacte à lire sur la PR. Aucun déploiement ; version servie non vérifiée.
+Correction : les 5 fichiers `*.pg.test.ts` étaient déjà exécutés par `bun run test`, car le job définit `PPP_TEST_DATABASE_URL`. La PR #11 est redondante et ne doit pas être fusionnée.
 
 ## Contrôle TanStack du 25 décembre 2026
 

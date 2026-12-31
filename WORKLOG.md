@@ -1,4 +1,4 @@
-2026-12-31 | Claude (cloud), Taktak | claude/ci-pg-tests-20261231 → PR brouillon | active | CI : lancer les 5 fichiers de tests PostgreSQL (1 seul avant) ; 35/35 en local sur PostgreSQL 16 jetable | attendre la CI exacte ; aucune fusion ni déploiement
+2026-12-31 | Claude (cloud), Taktak | claude/ci-pg-tests-20261231 → PR #11 | blocked: redondante, ne pas fusionner | Constat erroné : `bun run test` exécutait déjà les 5 fichiers PostgreSQL en CI | fermer la PR sur décision du propriétaire
 
 2026-12-26 | Claude (mission Matt) | claude/search-highlight-20261226 → PR | fusion, aucun déploiement | Surlignage de recherche décalé corrigé + 4 tests | rien à faire côté code
 
