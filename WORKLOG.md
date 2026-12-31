@@ -1,3 +1,4 @@
+2026-12-31 | Claude (cloud) | claude/zod4-20261230 → PR brouillon | revérifié en local (build, typecheck, lint, tests) ; PR ouverte pour la revue | CI, puis oui du propriétaire avant fusion
 2026-12-30 | Claude (cloud) | claude/zod4-20261230 (sans PR) | done, non déployé | zod ^4.6.7 (GHSA-mrhx-c7xc-m3w5, aucun import direct) ; build node-server, typecheck, lint, tests verts ; reste 4 modérées | revue puis fusion par Taktak ; aucun déploiement
 
 2026-12-26 | Claude (mission Matt) | claude/search-highlight-20261226 → PR | fusion, aucun déploiement | Surlignage de recherche décalé corrigé + 4 tests | rien à faire côté code
