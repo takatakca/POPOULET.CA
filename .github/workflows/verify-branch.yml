@@ -61,8 +61,17 @@ jobs:
           SQL
       - run: bun run typecheck
       - run: bun run test
-      - name: Run durable-order integration tests against PostgreSQL
-        run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts
+      - name: Run every PostgreSQL integration test
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s globstar nullglob
+          tests=(src/**/*.pg.test.ts)
+          if (( ${#tests[@]} == 0 )); then
+            echo "::error::No PostgreSQL test files found under src"
+            exit 1
+          fi
+          bunx vitest run "${tests[@]}"
       - run: bun run build
       - name: Build Node server for isolated smoke test
         run: bun run build

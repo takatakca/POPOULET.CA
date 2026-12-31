@@ -1,3 +1,7 @@
+## CI des tests PostgreSQL — 2026-12-31
+
+Base `73ea6da801399b306b7c2d6d6739c4c16a96e363`. Le workflow de vérification lance maintenant tous les `src/**/*.pg.test.ts`. Preuve locale : 5 fichiers, 35/35, PostgreSQL 16 jetable. CI exacte à lire sur la PR. Aucun déploiement ; version servie non vérifiée.
+
 ## Contrôle TanStack du 25 décembre 2026
 
 Base validée à `5bd4b6b60ceddfcf8108dc9d92c0a49f8a8ace90`. La branche `fix/tanstack-release-20261225` reprend le correctif de dépendances de la famille PPP. Le contrôle local compare les versions, le verrou et le composant d’erreur avant et après retrait de la seule annotation de type. La CI de la PR doit confirmer la compilation. Le déploiement du domaine et la validation commerciale restent séparés.
