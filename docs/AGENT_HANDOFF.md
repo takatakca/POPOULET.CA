@@ -380,3 +380,7 @@ Le logo Po Poulet approuvé a aussi été ajouté à BMBD PR #55 avec les fichie
 Les recherches d'images Po Poulet dans Google Drive et la Library ChatGPT n'ont pas fait remonter de nouveaux fichiers image. Ne pas générer d'images : la consigne projet est d'utiliser les vraies photos. Le déficit de 60 visuels et 4 photos principales de parts reste ouvert.
 
 Windsor.ai a été proposé comme connecteur possible pour Google Business Profile, GA4 et Google Merchant Center; non connecté. Aucune action Google Business/Apple Maps ni portail Clover/Uber/Skip n'a été effectuée.
+
+## 2026-12-30 — Claude (cloud) : zod 4
+
+Branche `claude/zod4-20261230`, sans PR, non fusionnée. zod ^4.6.7 (package.json, bun.lock). Build node-server, typecheck, lint et tests verts en local ; CI non lancée ; live non vérifié. Prochaine étape : revue, puis fusion seulement si le déploiement peut être prouvé.
